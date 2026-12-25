@@ -454,7 +454,7 @@ window.BOOKS=[
 명절 | danh tiết | ngày lễ tết truyền thống
 크리스마스 |  | Giáng sinh
 등산 | đăng sơn | leo núi
-수영 | du vịnh | bơi
+수영 | thủy vịnh | bơi
 아르바이트 |  | việc làm thêm
 계획 | kế hoạch | kế hoạch
 계획표 | kế hoạch biểu | bảng kế hoạch
@@ -566,7 +566,7 @@ PC방 |  | quán net (phòng máy tính)
 일기 | nhật ký | nhật ký
 농구 | lung cầu | bóng rổ
 농구장 |  | sân bóng rổ
-수영장 | du vịnh trường | bể bơi
+수영장 | thủy vịnh trường | bể bơi
 일상생활 | nhật thường sinh hoạt | sinh hoạt hằng ngày
 등교하다 | đăng hiệu | đến trường
 연습하다 | luyện tập | luyện tập
@@ -665,7 +665,7 @@ PC방 |  | quán net (phòng máy tính)
 디자인 |  | kiểu dáng, thiết kế
 마트 |  | siêu thị
 문구점 | văn cụ điếm | cửa hàng văn phòng phẩm
-전자상가 | điện tử thương gia | khu bán đồ điện tử
+전자상가 | điện tử thương nhai | khu bán đồ điện tử
 # Tính từ và từ khác
 기쁘다 |  | vui mừng
 아프다 |  | đau, ốm
@@ -775,7 +775,7 @@ PC방 |  | quán net (phòng máy tính)
 남 | nam | phía nam
 북 | bắc | phía bắc
 # Nhà và phòng
-주택 | trụ trạch | nhà ở
+주택 | trú trạch | nhà ở
 단독주택 |  | nhà riêng (một hộ)
 아파트 |  | chung cư
 오피스텔 |  | căn hộ văn phòng (officetel)
@@ -969,7 +969,7 @@ PC방 |  | quán net (phòng máy tính)
 도 | độ | độ
 영상 | linh thượng | trên 0 độ
 영하 | linh hạ | dưới 0 độ
-일기 예보 | nhật ký dự báo | dự báo thời tiết
+일기 예보 | nhật khí dự báo | dự báo thời tiết
 # Quần áo, đồ dùng
 우산 | vũ tán | ô, dù
 코트 |  | áo khoác dài
@@ -1009,7 +1009,7 @@ PC방 |  | quán net (phòng máy tính)
 # Từ bổ sung
 스키장 |  | khu trượt tuyết
 추억 | truy ức | kỷ niệm
-답장 | đáp trương | thư trả lời
+답장 | đáp trạng | thư trả lời
 태양 | thái dương | mặt trời
 멋있다 |  | đẹp, ngầu
 빨간색 |  | màu đỏ
@@ -1431,7 +1431,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 마중 나가다 |  | ra đón
 유의 사항 | lưu ý sự hạng | điều cần lưu ý
 점검 | điểm kiểm | kiểm tra
-개나리 |  | hoa mai vàng Hàn Quốc
+개나리 |  | hoa liên kiều (hoa vàng nở đầu xuân)
 볼펜 |  | bút bi
 고치다 |  | sửa
 재우다 |  | cho ngủ
@@ -2730,7 +2730,7 @@ N일간 | gian | trong N ngày
 버섯 |  | nấm
 피망 |  | ớt chuông
 콩 |  | đậu
-당면 | đường diện | miến
+당면 | đường miến | miến
 어묵 |  | chả cá
 해물 | hải vật | hải sản
 견과 | kiên quả | các loại hạt
@@ -4031,7 +4031,7 @@ MP3 |  | máy nghe nhạc MP3
 물걸레질 |  | lau bằng giẻ ướt
 먼지 |  | bụi
 쓸다 |  | quét
-분리수거 | phân ly thu cử | phân loại rác
+분리수거 | phân ly thu khứ | phân loại rác
 욕실 | dục thất | phòng tắm
 소독제 | tiêu độc tễ | chất khử trùng
 식초 | thực thố | giấm
@@ -4070,7 +4070,7 @@ MP3 |  | máy nghe nhạc MP3
 방지 | phòng chỉ | phòng chống
 브라운관 |  | màn hình (TV đời cũ)
 상상 | tưởng tượng | sự tưởng tượng
-성장하다 | thành trường | lớn lên
+성장하다 | thành trưởng | lớn lên
 전문화 | chuyên môn hóa | chuyên môn hóa
 방해 | phương hại | sự cản trở
 보도 | báo đạo | bản tin, đưa tin
@@ -4251,7 +4251,7 @@ N에 반해 | phản | trái với N
 = 5 | 취직 | Xin việc
 # Thông tin tuyển dụng
 공고문 | công cáo văn | bản thông báo
-채용 정보 | thải dụng | thông tin tuyển dụng
+채용 정보 | thái dụng | thông tin tuyển dụng
 사원 모집 |  | tuyển nhân viên
 직종 | chức chủng | ngành nghề, loại công việc
 유망 직종 | hữu vọng | ngành nghề có triển vọng
@@ -4430,7 +4430,7 @@ A/S를 받다 |  | được bảo hành, sửa
 해당 | cai đương | tương ứng, liên quan
 지연되다 | trì diên | bị chậm trễ
 자발적 | tự phát đích | tự nguyện
-보상 | bồi thường | sự đền bù
+보상 | bổ thường | sự đền bù
 개념 | khái niệm | khái niệm
 정기적 | định kỳ đích | định kỳ
 정비하다 | chỉnh bị | bảo dưỡng
@@ -4900,7 +4900,7 @@ IT 회사 |  | công ty công nghệ thông tin
 차별화되다 | sai biệt hóa | được làm cho khác biệt
 문화권 | văn hóa quyển | vùng văn hóa
 전형적 | điển hình đích | điển hình
-전반적 | toàn bàn đích | nhìn chung, toàn bộ
+전반적 | toàn ban đích | nhìn chung, toàn bộ
 곤란하다 | khốn nan | khó khăn, khó xử
 급증하다 | cấp tăng | tăng vọt
 추세 | xu thế | xu thế
@@ -4985,7 +4985,7 @@ IT 회사 |  | công ty công nghệ thông tin
 # Xử lý, phòng ngừa
 처벌하다 | xử phạt | xử phạt
 부주의하다 | bất chú ý | bất cẩn
-보상하다 | bồi thường | bồi thường
+보상하다 | bổ thường | bồi thường
 대책을 세우다 | đối sách | lập đối sách
 해결책 |  | giải pháp
 대비책 |  | biện pháp phòng bị
@@ -5296,7 +5296,7 @@ IT 회사 |  | công ty công nghệ thông tin
 자원 | tư nguyên | tài nguyên
 재활용하다 | tái hoạt dụng | tái chế, tái sử dụng
 재활용품 |  | đồ tái chế
-재활용 수거함 | thu cử hàm | thùng thu gom đồ tái chế
+재활용 수거함 | thu khứ hàm | thùng thu gom đồ tái chế
 수거하다 |  | thu gom
 재생하다 | tái sinh | tái chế, tái sinh
 폐휴지 | phế hưu chỉ | giấy vụn
