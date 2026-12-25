@@ -21,4 +21,4 @@
 @media(max-width:700px){#nav:has(.ql) a[href="#luyen-tap"]{display:none}.tkn .b.dnv{display:inline-flex!important}#tkd{padding:20px 16px}}
 #app .h+.mute+.gs{margin-top:16px}
 /* theo dạng câu trong trang chi tiết học sinh */
-.tkdg{display:grid;gap:12px}.tkdg>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}.tkdg small{display:block;font-size:14px}.tkdg .bar{grid-column:1/-1;margin:0}
+.tkdg{display:grid;gap:12px}.tkdg>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}.tkdg small{display:block;font-size:14px}.tkdg .bar,.tkdg>div>p{grid-column:1/-1;margin:0}
