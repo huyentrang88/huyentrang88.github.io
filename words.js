@@ -305,6 +305,7 @@ window.BOOKS=[
 운동장 | vận động trường | sân vận động
 강당 | giảng đường | hội trường
 학생 식당 |  | nhà ăn sinh viên
+도서관 | đồ thư quán | thư viện
 학교 시설 | thi thiết | cơ sở vật chất của trường
 # Đồ vật
 책상 | sách sàng | bàn học
@@ -349,6 +350,7 @@ window.BOOKS=[
 산책하다 | tản sách | đi dạo
 쇼핑하다 |  | mua sắm
 여행하다 | lữ hành | đi du lịch
+가다 |  | đi
 # Tính từ (형용사)
 크다 |  | to, lớn
 작다 |  | nhỏ
@@ -385,6 +387,10 @@ window.BOOKS=[
 다음 |  | tiếp theo, sau
 메모 |  | ghi chú
 번호 | phiên hiệu | số
+자다 |  | ngủ
+사다 |  | mua
+놀다 |  | chơi
+음식 | ẩm thực | món ăn
 = 4 | 날짜와 요일 | Ngày và thứ
 # Thứ trong tuần
 월요일 | nguyệt diệu nhật | thứ Hai
@@ -1101,6 +1107,8 @@ PC방 |  | quán net (phòng máy tính)
 주로 | chủ – | chủ yếu
 언제나 |  | lúc nào cũng
 앞으로 |  | từ nay về sau
+여보세요 |  | a lô
+실례지만 | thất lễ | xin lỗi, cho hỏi
 하루 종일 |  | cả ngày
 # Từ bổ sung
 일주일 | nhất chu nhật | một tuần
@@ -1234,6 +1242,7 @@ N에 대해(서) |  | về N
 기초 | cơ sở | cơ bản, cơ sở
 # Động từ, tính từ
 어렵다 |  | khó
+쉽다 |  | dễ
 이해하다 | lý giải | hiểu
 걱정하다 |  | lo lắng
 통역하다 | thông dịch | phiên dịch
@@ -1272,6 +1281,7 @@ N에 대해(서) |  | về N
 고속버스 | cao tốc – | xe buýt cao tốc (đường dài)
 리무진 버스 |  | xe buýt sân bay
 개인택시 | cá nhân – | taxi cá nhân
+택시 |  | taxi
 세옴 |  | xe ôm
 시클로 |  | xích lô
 전차 | điện xa | tàu điện
@@ -2162,6 +2172,8 @@ KTX |  | tàu cao tốc Hàn Quốc
 가마 |  | lò nung
 단군신화 | Đàn Quân thần thoại | thần thoại Dangun
 단군왕검 |  | Dangun Wanggeom (thủy tổ Hàn Quốc)
+동쪽 · 서쪽 |  | phía đông · phía tây
+해마다 |  | hằng năm
 = 14 | 계획 | Kế hoạch tương lai
 # Học tập, nghề nghiệp
 진학 | tiến học | học lên

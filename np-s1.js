@@ -5,8 +5,9 @@
    : cách dùng
    + trường hợp | gắn gì | ví dụ       một dòng trong bảng
    ! chú ý
-   câu có [đáp án] | dịch | gợi ý | sai / sai / sai
-                                       đúng một ngoặc vuông; nhiều cách viết đều đúng thì ghi [cách 1/cách 2] */
+   câu có [đáp án] | dịch | gợi ý | sai / sai / sai | từ: nghĩa; từ: nghĩa
+                                       đúng một ngoặc vuông; nhiều cách viết đều đúng thì ghi [cách 1/cách 2].
+                                       Ô cuối không bắt buộc: chỉ ghi từ mà tới bài đó học sinh chưa được học (từ của bài sau), web hiện nghĩa dưới câu */
 (window.NPT??={}).s1=`
 = 1 | N입니다 / N입니까? | là … / là … phải không?
 : Đuôi câu lịch sự, trang trọng đi với danh từ. 입니다 để kể, 입니까? để hỏi.
@@ -39,7 +40,7 @@ A: 한국 [사람입니까]? B: 아니요, 중국 사람입니다. | A: Bạn l�
 [제] 이름은 남입니다. | Tên của tôi là Nam. | của tôi | 저 / 저는 / 저의는
 [저는] 몽골 사람입니다. | Tôi là người Mông Cổ. | tôi | 제 / 제는 / 저의
 [제] 직업은 요리사입니다. | Nghề của tôi là đầu bếp. | của tôi | 저 / 저는 / 저가
-이것은 마이 [씨의] 사전입니다. | Đây là từ điển của Mai. | 씨 | 씨는 / 씨가 / 씨를
+이것은 마이 [씨의] 사전입니다. | Đây là từ điển của Mai. | 씨 | 씨는 / 씨가 / 씨를 | 사전: từ điển
 [제] 학과는 영문과입니다. | Khoa của tôi là khoa tiếng Anh. | của tôi | 저 / 저는 / 저를
 이 학생증은 박준영 [씨의] 학생증입니다. | Thẻ sinh viên này là của Park Jun Young. | 씨 | 씨는 / 씨가 / 씨에
 = 2 | 여기 · 거기 · 저기 / 어디 | chỗ này · chỗ đó · chỗ kia / đâu
@@ -156,10 +157,10 @@ A: [어디에서] 식사합니까? B: 식당에서 식사합니다. | A: Bạn d
 ! Sai: 살습니다, 사습니다. Đúng: 삽니다.
 저는 하노이에서 [삽니다]. | Tôi sống ở Hà Nội. | 살다 | 살습니다 / 사습니다 / 살입니다
 민준 씨는 어디에서 [삽니까]? | Minjun sống ở đâu? | 살다 | 살습니까 / 사습니까 / 살니까
-김밥을 [만듭니다]. | Tôi làm kimbap. | 만들다 | 만들습니다 / 만드습니다 / 만들니다
+김밥을 [만듭니다]. | Tôi làm kimbap. | 만들다 | 만들습니다 / 만드습니다 / 만들니다 | 김밥: cơm cuộn; 만들다: làm, làm ra
 친구가 공원에서 [놉니다]. | Bạn tôi chơi ở công viên. | 놀다 | 놀습니다 / 노습니다 / 놀니다
-학교가 [멉니다]. | Trường học xa. | 멀다 | 멀습니다 / 머습니다 / 멀니다
-A: 저 사람을 [압니까]? B: 네, 압니다. | A: Bạn có biết người kia không? B: Có, tôi biết. | 알다 | 알습니까 / 아습니까 / 알니까
+학교가 [멉니다]. | Trường học xa. | 멀다 | 멀습니다 / 머습니다 / 멀니다 | 멀다: xa
+A: 저 사람을 [압니까]? B: 네, 압니다. | A: Bạn có biết người kia không? B: Có, tôi biết. | 알다 | 알습니까 / 아습니까 / 알니까 | 알다: biết
 = 4 | Số Hán Hàn (일, 이, 삼 …) | số dùng cho năm, tháng, ngày, tầng, số phòng, số điện thoại, tiền
 : Đọc từ hàng lớn đến hàng nhỏ, giống tiếng Việt: 35 là 삼십오, 365 là 삼백육십오.
 + 100 · 1.000 · 10.000 | 백 · 천 · 만 | không nói 일백, 일천, 일만
@@ -243,7 +244,7 @@ A: 지금 [몇] 시입니까? B: 한 시입니다. | A: Bây giờ là mấy gi�
 A: 지금 뭘 해요? B: [숙제해요]. | A: Bây giờ bạn làm gì? B: Tôi làm bài tập. | 숙제하다 | 숙제하요 / 숙제하아요 / 숙제이에요
 저는 하노이대학교에 [다녀요]. | Tôi học ở Đại học Hà Nội. | 다니다 | 다네요 / 다나요 / 다니요
 주말에 영화를 [봐요]. | Cuối tuần tôi xem phim. | 보다 | 보어요 / 보요 / 봐어요
-날씨가 [좋아요]. | Thời tiết đẹp. | 좋다 | 좋어요 / 조아요 / 좋해요
+날씨가 [좋아요]. | Thời tiết đẹp. | 좋다 | 좋어요 / 조아요 / 좋해요 | 날씨: thời tiết
 = 5 | Bất quy tắc ㄷ | ㄷ → ㄹ khi đuôi bắt đầu bằng nguyên âm
 : Chỉ một số động từ: 듣다 (nghe), 걷다 (đi bộ), 묻다 (hỏi), 싣다 (chất lên), 깨닫다 (nhận ra).
 + gặp nguyên âm | ㄷ → ㄹ | 듣다 → 들어요 · 걷다 → 걸어요
@@ -251,9 +252,9 @@ A: 지금 뭘 해요? B: [숙제해요]. | A: Bây giờ bạn làm gì? B: Tôi
 + không đổi | 받다 · 닫다 · 믿다 · 얻다 | 받아요 · 닫아요 · 믿어요
 음악을 [들어요]. | Tôi nghe nhạc. | 듣다 | 듣어요 / 들아요 / 드러요
 주말에 친구와 공원에서 [걸어요]. | Cuối tuần tôi đi bộ với bạn ở công viên. | 걷다 | 걷어요 / 걸아요 / 걷아요
-친구가 이름을 [물어요]. | Bạn hỏi tên. | 묻다 | 묻어요 / 물아요 / 묻아요
+친구가 이름을 [물어요]. | Bạn hỏi tên. | 묻다 | 묻어요 / 물아요 / 묻아요 | 묻다: hỏi
 생일 선물을 [받아요]. | Tôi nhận quà sinh nhật. | 받다 | 발아요 / 받어요 / 발어요
-창문을 [닫아요]. | Tôi đóng cửa sổ. | 닫다 | 달아요 / 닫어요 / 달어요
+창문을 [닫아요]. | Tôi đóng cửa sổ. | 닫다 | 달아요 / 닫어요 / 달어요 | 닫다: đóng
 아침에 라디오를 [듣습니다]. | Buổi sáng tôi nghe radio. (trang trọng) | 듣다 | 들습니다 / 듭니다 / 들어습니다
 = 5 | N이에요/예요 · 아니에요 | là … · không phải là …
 : Dạng thân mật của 입니다 và 아닙니다.
@@ -286,7 +287,7 @@ A: 보통 몇 시에 [학교에] 가요? B: 일곱 시에 가요. | A: Bạn th�
 오늘은 학교에 [안 가요]. | Hôm nay tôi không đến trường. | 가다 | 가요 안 / 안 가 / 없어요
 지훈 씨는 커피를 [안 마셔요]. | Jihun không uống cà phê. | 마시다 | 마셔요 안 / 없어요 / 안 마시요
 주말에 [운동 안 해요]. | Cuối tuần tôi không tập thể dục. | 운동하다 | 안 운동해요 / 운동해요 안 / 운동이 없어요
-저는 공포 영화를 [안 좋아해요]. | Tôi không thích phim kinh dị. | 좋아하다 | 좋아 안 해요 / 좋아해요 안 / 좋아가 없어요
+저는 공포 영화를 [안 좋아해요]. | Tôi không thích phim kinh dị. | 좋아하다 | 좋아 안 해요 / 좋아해요 안 / 좋아가 없어요 | 공포 영화: phim kinh dị
 시간이 [없어요]. | Tôi không có thời gian. | phủ định của 있다 | 안 있어요 / 아니에요 / 있어요 안
 저는 아침에 신문을 [안 읽어요]. | Buổi sáng tôi không đọc báo. | 읽다 | 읽어요 안 / 안 읽아요 / 읽 안 해요
 오늘 [청소 안 해요]. | Hôm nay tôi không dọn dẹp. | 청소하다 | 안 청소해요 / 청소해요 안 / 청소가 아니에요
@@ -322,7 +323,7 @@ A: [누구하고/누구와] 점심을 먹었어요? B: 선생님하고 먹었어
 + bất quy tắc ㄷ | ㄷ → ㄹ + 읍시다 | 걷다 → 걸읍시다
 같이 영화를 [봅시다]. | Chúng ta cùng xem phim đi. | 보다 | 보읍시다 / 봐시다 / 보시다
 우리 같이 식당에서 비빔밥을 [먹읍시다]. | Chúng ta cùng ăn cơm trộn ở nhà hàng đi. | 먹다 | 먹습시다 / 먹시다 / 먹어시다
-이번 토요일에 같이 산에 [갑시다]. | Thứ Bảy này cùng đi núi nhé. | 가다 | 가읍시다 / 가시다 / 갑습시다
+이번 토요일에 같이 산에 [갑시다]. | Thứ Bảy này cùng đi núi nhé. | 가다 | 가읍시다 / 가시다 / 갑습시다 | 이번: lần này, … này
 집에서 김밥을 [만듭시다]. | Chúng ta làm kimbap ở nhà đi. | 만들다 | 만들읍시다 / 만드읍시다 / 만들시다
 우리 같이 공원에서 [걸읍시다]. | Chúng ta cùng đi bộ ở công viên đi. | 걷다 | 걷읍시다 / 걸습시다 / 걷습시다
 아침 일곱 시에 학교 앞에서 [만납시다]. | Bảy giờ sáng gặp nhau trước trường nhé. | 만나다 | 만나읍시다 / 만나시다 / 만났시다
@@ -403,12 +404,12 @@ A: 커피가 써요? B: 아니요, [쓰지 않아요]. | A: Cà phê có đắng
 + gặp phụ âm | giữ ㅂ | 맵습니다 · 맵지 않아요
 + không đổi | 입다 · 좁다 · 잡다 · 씹다 | 입어요 · 좁아요
 떡볶이가 [매워요]. | Bánh gạo cay thì cay. | 맵다 | 맵어요 / 매와요 / 매우요
-어제 시험이 [어려웠어요]. | Bài thi hôm qua khó. | 어렵다 | 어렵었어요 / 어려왔어요 / 어려웠요
+어제 시험이 [어려웠어요]. | Bài thi hôm qua khó. | 어렵다 | 어렵었어요 / 어려왔어요 / 어려웠요 | 어렵다: khó
 이 국은 [싱거워요]. | Canh này nhạt. | 싱겁다 | 싱겁어요 / 싱거와요 / 싱거우요
 하노이가 [아름다워요]. | Hà Nội đẹp. | 아름답다 | 아름답아요 / 아름다와요 / 아름답워요
-교실이 [좁아요]. | Phòng học chật. | 좁다 | 조와요 / 좁워요 / 조워요
+교실이 [좁아요]. | Phòng học chật. | 좁다 | 조와요 / 좁워요 / 조워요 | 좁다: hẹp
 이 김치는 [맵지] 않아요. | Kim chi này không cay. | 맵다 | 매우지 / 매워지 / 맵어지
-어제 시험이 [쉬웠어요]. | Bài thi hôm qua dễ. | 쉽다 | 쉽었어요 / 쉬왔어요 / 쉽웠어요
+어제 시험이 [쉬웠어요]. | Bài thi hôm qua dễ. | 쉽다 | 쉽었어요 / 쉬왔어요 / 쉽웠어요 | 쉽다: dễ
 = 8 | V-(으)세요 | hãy …, xin mời …
 : Đề nghị, yêu cầu người nghe làm gì một cách lịch sự.
 + nguyên âm | -세요 | 오다 → 오세요 · 기다리다 → 기다리세요
@@ -422,7 +423,7 @@ A: 커피가 써요? B: 아니요, [쓰지 않아요]. | A: Cà phê có đắng
 맛있게 [드세요]. | Chúc anh ngon miệng. | kính ngữ của 먹다 | 먹세요 / 들으세요 / 드으세요
 잘 [들으세요]. | Hãy nghe kỹ. | 듣다 | 듣으세요 / 들세요 / 듣세요
 비빔밥을 [만드세요]. | Hãy làm cơm trộn. | 만들다 | 만들으세요 / 만들세요 / 만들어세요
-다음에 또 [오세요]. | Lần sau lại đến nhé. | 오다 | 오으세요 / 와세요 / 올세요
+다음에 또 [오세요]. | Lần sau lại đến nhé. | 오다 | 오으세요 / 와세요 / 올세요 | 또: lại, thêm nữa
 = 9 | N + 위 · 아래 · 옆 … + 에 있다 | ở trên, ở dưới, ở cạnh …
 : Từ chỉ vị trí đứng ngay sau danh từ: 책상 위에, 의자 아래에, 병원 옆에.
 + vị trí | 위 · 아래 · 앞 · 뒤 · 옆 · 안 · 밖 | trên · dưới · trước · sau · cạnh · trong · ngoài
@@ -431,7 +432,7 @@ A: 커피가 써요? B: 아니요, [쓰지 않아요]. | A: Cà phê có đắng
 가방은 의자 [아래에] 있어요. | Cái túi ở dưới ghế. | dưới | 위에 / 옆에 / 앞에
 책상 [위에] 컴퓨터가 있어요. | Trên bàn có máy tính. | trên | 아래에 / 안에 / 뒤에
 은행은 경찰서하고 우체국 [사이에] 있어요. | Ngân hàng ở giữa đồn cảnh sát và bưu điện. | giữa | 옆에 / 안에 / 위에
-휴대전화는 서랍 [안에] 있어요. | Điện thoại ở trong ngăn kéo. | trong | 밖에 / 위에 / 사이에
+휴대전화는 서랍 [안에] 있어요. | Điện thoại ở trong ngăn kéo. | trong | 밖에 / 위에 / 사이에 | 서랍: ngăn kéo
 병원 [옆에] 슈퍼마켓이 있어요. | Cạnh bệnh viện có siêu thị. | bên cạnh | 사이에 / 안에 / 뒤에
 버스 정류장은 빵집 [앞에] 있어요. | Bến xe buýt ở trước tiệm bánh. | trước | 뒤에 / 안에 / 아래에
 A: 지갑은 [어디에] 있어요? B: 소파 아래에 있어요. | A: Cái ví ở đâu? B: Ở dưới ghế sofa. | đâu | 뭐가 / 어디에서 / 어디를
@@ -491,13 +492,13 @@ A: 뭐 마실래요? B: 저는 녹차 [마실래요]. | A: Bạn muốn uống g
 + 말하다 · 죽다 | 말씀하시다 · 돌아가시다 | 선생님께서 말씀하세요.
 + 이름 · 나이 · 생일 · 집 · 밥 | 성함 · 연세 · 생신 · 댁 · 진지 | 성함이 어떻게 되세요?
 ! Không dùng cho mình và người nhỏ tuổi hơn: 저는 학생이에요, 동생은 학교에 가요.
-할아버지께서 방에서 [주무세요]. | Ông đang ngủ trong phòng. | kính ngữ của 자다 | 자세요 / 자으세요 / 잡수세요
-할머니께서 집에 [계세요]. | Bà ở nhà. | kính ngữ của 있다 | 있으세요 / 있세요 / 계으세요
+할아버지께서 방에서 [주무세요]. | Ông đang ngủ trong phòng. | kính ngữ của 자다 | 자세요 / 자으세요 / 잡수세요 | 주무시다: ngủ (kính ngữ)
+할머니께서 집에 [계세요]. | Bà ở nhà. | kính ngữ của 있다 | 있으세요 / 있세요 / 계으세요 | 계시다: ở, có mặt (kính ngữ)
 [선생님께서] 말씀하세요. | Thầy giáo đang nói. | 선생님 | 선생님께 / 선생님을 / 선생님에서
-할머니 [연세가] 어떻게 되세요? | Bà bao nhiêu tuổi ạ? | kính ngữ của 나이 | 성함이 / 생신이 / 나이를
+할머니 [연세가] 어떻게 되세요? | Bà bao nhiêu tuổi ạ? | kính ngữ của 나이 | 성함이 / 생신이 / 나이를 | 어떻게: như thế nào, bằng cách nào
 아버지께서는 [진지를] 드세요. | Bố tôi dùng cơm. | kính ngữ của 밥 | 말씀을 / 성함을 / 댁을
-외할아버지께서 작년에 [돌아가셨어요]. | Ông ngoại tôi mất năm ngoái. | kính ngữ của 죽다 | 죽으셨어요 / 주무셨어요 / 돌아가요
-[성함이] 어떻게 되세요? | Quý danh của anh là gì ạ? | kính ngữ của 이름 | 연세가 / 생신이 / 댁이
+외할아버지께서 작년에 [돌아가셨어요]. | Ông ngoại tôi mất năm ngoái. | kính ngữ của 죽다 | 죽으셨어요 / 주무셨어요 / 돌아가요 | 돌아가시다: qua đời (kính ngữ)
+[성함이] 어떻게 되세요? | Quý danh của anh là gì ạ? | kính ngữ của 이름 | 연세가 / 생신이 / 댁이 | 어떻게: như thế nào, bằng cách nào
 = 10 | Nói tuổi | 살 / 연세
 : Số thuần Hàn: 열 10 · 스물 20 · 서른 30 · 마흔 40 · 쉰 50 · 예순 60 · 일흔 70 · 여든 80 · 아흔 90.
 + hỏi bạn bè, em nhỏ | 몇 살이에요? | 스물다섯 살이에요.
@@ -508,7 +509,7 @@ A: 오빠가 몇 살이에요? B: [스물다섯] 살이에요. (25) | A: Anh tra
 할아버지 연세는 [일흔이세요]. (70) | Ông tôi 70 tuổi. | số 70 | 여든이세요 / 칠십살이세요 / 예순이세요
 남편은 [서른다섯] 살이에요. (35) | Chồng tôi 35 tuổi. | số 35 | 삼십오 / 마흔다섯 / 서른오
 남동생은 [스무] 살이에요. (20) | Em trai tôi 20 tuổi. | số 20 | 스물 / 이십 / 서른
-A: 아버지 연세가 [어떻게] 되세요? B: 쉰이세요. | A: Bố bạn bao nhiêu tuổi ạ? B: 50 tuổi. | hỏi lịch sự | 몇 / 얼마 / 무엇
+A: 아버지 연세가 [어떻게] 되세요? B: 쉰이세요. | A: Bố bạn bao nhiêu tuổi ạ? B: 50 tuổi. | hỏi lịch sự | 몇 / 얼마 / 무엇 | 어떻게: như thế nào, bằng cách nào
 = 10 | Bất quy tắc ㅅ | bỏ ㅅ khi gặp nguyên âm, không rút gọn
 : Một số động từ: 짓다 (xây, nấu cơm), 낫다 (khỏi bệnh), 붓다 (rót), 잇다 (nối), 젓다 (khuấy).
 + gặp nguyên âm | bỏ ㅅ | 짓다 → 지어요 · 낫다 → 나아요
@@ -516,9 +517,9 @@ A: 아버지 연세가 [어떻게] 되세요? B: 쉰이세요. | A: Bố bạn b
 + không đổi | 벗다 · 씻다 · 웃다 · 빗다 | 벗어요 · 씻어요 · 웃어요
 감기가 [나았어요]. | Tôi đã khỏi cảm. | 낫다 | 낫았어요 / 났어요 / 나왔어요
 할아버지께서 농사를 [지으세요]. | Ông tôi làm nông. | 짓다 | 짓으세요 / 지세요 / 짓세요
-할머니하고 같이 밥을 [지었어요]. | Tôi đã nấu cơm cùng bà. | 짓다 | 짓었어요 / 졌어요 / 지웠어요
+할머니하고 같이 밥을 [지었어요]. | Tôi đã nấu cơm cùng bà. | 짓다 | 짓었어요 / 졌어요 / 지웠어요 | 밥을 짓다: nấu cơm
 신발을 [벗으세요]. | Mời cởi giày. | 벗다 | 버으세요 / 벗세요 / 버세요
-아침에 얼굴을 [씻었어요]. | Buổi sáng tôi đã rửa mặt. | 씻다 | 씨었어요 / 씼어요 / 씻았어요
+아침에 얼굴을 [씻었어요]. | Buổi sáng tôi đã rửa mặt. | 씻다 | 씨었어요 / 씼어요 / 씻았어요 | 씻다: rửa
 작년에 집을 [지었습니다]. | Năm ngoái chúng tôi đã xây nhà. | 짓다 | 짓었습니다 / 졌습니다 / 지웠습니다
 = 11 | V/A-고 | và; rồi
 : Nối hai vế trong một câu. Gắn vào thân từ, không đổi theo patchim.
@@ -563,11 +564,11 @@ A: 아버지 연세가 [어떻게] 되세요? B: 쉰이세요. | A: Bố bạn b
 + danh từ | N인데요 | 학생인데요 · 친구인데요
 ! 네, 그런데요. (Vâng, đúng rồi ạ.) học thuộc.
 A: 흐엉 씨 있어요? B: 지금 [없는데요]. | A: Có Hương ở đó không? B: Bây giờ không có ạ. | 없다 | 없은데요 / 없데요 / 없인데요
-A: 날씨가 어때요? B: 오늘은 조금 [추운데요]. | A: Thời tiết thế nào? B: Hôm nay hơi lạnh ạ. | 춥다 | 춥는데요 / 춥은데요 / 추워는데요
+A: 날씨가 어때요? B: 오늘은 조금 [추운데요]. | A: Thời tiết thế nào? B: Hôm nay hơi lạnh ạ. | 춥다 | 춥는데요 / 춥은데요 / 추워는데요 | 어떻다: như thế nào
 A: 누구세요? B: 저는 [흐엉인데요]. | A: Ai đấy ạ? B: Tôi là Hương ạ. | 흐엉이다 | 흐엉는데요 / 흐엉은데요 / 흐엉데요
 A: 내일 시간 있어요? B: 내일은 조금 [바쁜데요]. | A: Mai bạn có thời gian không? B: Mai thì hơi bận ạ. | 바쁘다 | 바쁘는데요 / 바빠는데요 / 바쁘은데요
 A: 지금 뭐 해요? B: [숙제하는데요]. | A: Bây giờ bạn làm gì? B: Tôi đang làm bài tập ạ. | 숙제하다 | 숙제한데요 / 숙제인데요 / 숙제하은데요
-A: 이 방 어때요? B: 조금 [좁은데요]. | A: Phòng này thế nào? B: Hơi chật ạ. | 좁다 | 좁는데요 / 조운데요 / 좁인데요
+A: 이 방 어때요? B: 조금 [좁은데요]. | A: Phòng này thế nào? B: Hơi chật ạ. | 좁다 | 좁는데요 / 조운데요 / 좁인데요 | 어떻다: như thế nào
 = 11 | Bất quy tắc ㅂ (돕다, 입다 …) | 돕다 → 도와요; 입다, 좁다 giữ ㅂ
 : Phần lớn từ có patchim ㅂ đổi ㅂ → 우. Riêng 돕다, 곱다 gặp 아 thì thành 와.
 + thường gặp | ㅂ → 우 | 덥다 → 더워요 · 고맙다 → 고마워요
@@ -600,7 +601,7 @@ A: 이 방 어때요? B: 조금 [좁은데요]. | A: Phòng này thế nào? B: 
 + quá khứ | -았/었지만 | 힘들었지만 즐거웠어요.
 + danh từ | N(이)지만 | 학생이지만 · 의사지만
 ! 비싸요. 하지만 맛있어요. = 비싸지만 맛있어요.
-한국어는 [어렵지만] 재미있어요. | Tiếng Hàn khó nhưng thú vị. | 어렵다 | 어려워지만 / 어려우지만 / 어렵고지만
+한국어는 [어렵지만] 재미있어요. | Tiếng Hàn khó nhưng thú vị. | 어렵다 | 어려워지만 / 어려우지만 / 어렵고지만 | 어렵다: khó
 방이 [좁지만] 깨끗해요. | Phòng chật nhưng sạch. | 좁다 | 좁아지만 / 조우지만 / 좁으지만
 전화를 [했지만] 친구가 안 받았어요. | Tôi đã gọi điện nhưng bạn không nghe máy. (quá khứ) | 하다 | 하지만 / 해지만 / 하었지만
 저는 베트남 [사람이지만] 김치를 좋아해요. | Tôi là người Việt Nam nhưng thích kim chi. | 사람이다 | 사람지만 / 사람하지만 / 사람이고지만
@@ -661,12 +662,12 @@ A: 이 방 어때요? B: 조금 [좁은데요]. | A: Phòng này thế nào? B: 
 + động từ | 못 + V | 못 가요 · 못 먹었어요
 + N하다 | N(을/를) 못 해요 | 수영을 못 해요 · 숙제 못 했어요
 ! 안 là không làm (không muốn), 못 là không làm được. 못 không đi với tính từ.
-배가 아파서 [못 먹어요]. | Vì đau bụng nên tôi không ăn được. | 먹다 | 먹어요 못 / 못 먹으요 / 먹지 안아요
-약속이 있어서 생일 파티에 [못 가요]. | Vì có hẹn nên tôi không đi dự tiệc sinh nhật được. | 가다 | 가요 못 / 못 간요 / 없어요
-저는 [수영을 못 해요/수영 못 해요]. | Tôi không biết bơi. | 수영하다 | 못 수영해요 / 수영해요 못 / 수영이 못이에요
+배가 아파서 [못 먹어요]. | Vì đau bụng nên tôi không ăn được. | 먹다 | 먹어요 못 / 못 먹으요 / 먹지 안아요 | 못: không (thể)
+약속이 있어서 생일 파티에 [못 가요]. | Vì có hẹn nên tôi không đi dự tiệc sinh nhật được. | 가다 | 가요 못 / 못 간요 / 없어요 | 못: không (thể)
+저는 [수영을 못 해요/수영 못 해요]. | Tôi không biết bơi. | 수영하다 | 못 수영해요 / 수영해요 못 / 수영이 못이에요 | 못: không (thể)
 저는 고기를 싫어해서 [안] 먹어요. | Tôi ghét thịt nên không ăn. | không (không muốn) | 못 / 없 / 아니
-돈이 없어서 선물을 [못] 샀어요. | Vì không có tiền nên tôi không mua được quà. | không … được | 안 / 없 / 아니
-어제 일이 많아서 일찍 [못 잤어요]. | Hôm qua nhiều việc nên tôi không ngủ sớm được. | 자다 | 잤어요 못 / 못 자았어요 / 잠이 못이에요
+돈이 없어서 선물을 [못] 샀어요. | Vì không có tiền nên tôi không mua được quà. | không … được | 안 / 없 / 아니 | 못: không (thể)
+어제 일이 많아서 일찍 [못 잤어요]. | Hôm qua nhiều việc nên tôi không ngủ sớm được. | 자다 | 잤어요 못 / 못 자았어요 / 잠이 못이에요 | 못: không (thể)
 = 13 | V-(으)ㄹ까요? | … nhé? · … nhỉ? · liệu có …?
 : Rủ cùng làm; hỏi ý kiến về việc mình làm (제가 …); hoặc hỏi, đoán về việc khác.
 + nguyên âm | -ㄹ까요? | 가다 → 갈까요? · 만나다 → 만날까요?
@@ -724,11 +725,11 @@ A: 얼마나 자주 운동해요? B: 일주일에 [세] 번 정도 해요. (3번
 : 에서 là nơi xuất phát, 까지 là nơi đến. Hỏi: 얼마나 걸려요? (mất bao lâu?)
 + nơi chốn | 에서 … 까지 | 집에서 학교까지
 + thời gian | 부터 … 까지 | 아홉 시부터 다섯 시까지
-[집에서] 학교까지 이십 분 걸려요. | Từ nhà đến trường mất 20 phút. | 집 | 집부터에 / 집에 / 집까지
-하노이에서 [서울까지] 다섯 시간 걸려요. | Từ Hà Nội đến Seoul mất 5 tiếng. | 서울 | 서울에서 / 서울에 / 서울부터
-A: 집에서 공항까지 시간이 [얼마나] 걸려요? B: 한 시간쯤 걸려요. | A: Từ nhà đến sân bay mất bao lâu? B: Khoảng một tiếng. | bao lâu | 몇 / 어디 / 언제
+[집에서] 학교까지 이십 분 걸려요. | Từ nhà đến trường mất 20 phút. | 집 | 집부터에 / 집에 / 집까지 | 걸리다: mất (thời gian)
+하노이에서 [서울까지] 다섯 시간 걸려요. | Từ Hà Nội đến Seoul mất 5 tiếng. | 서울 | 서울에서 / 서울에 / 서울부터 | 걸리다: mất (thời gian)
+A: 집에서 공항까지 시간이 [얼마나] 걸려요? B: 한 시간쯤 걸려요. | A: Từ nhà đến sân bay mất bao lâu? B: Khoảng một tiếng. | bao lâu | 몇 / 어디 / 언제 | 걸리다: mất (thời gian)
 [학교까지/학교에] 걸어서 가요. | Tôi đi bộ đến trường. | 학교 | 학교까지에 / 학교이 / 학교를까지
-서울역에서 부산역까지 두 시간 삼십 분 [걸려요]. | Từ ga Seoul đến ga Busan mất 2 tiếng 30 phút. | 걸리다 | 걸어요 / 걸리요 / 걸라요
+서울역에서 부산역까지 두 시간 삼십 분 [걸려요]. | Từ ga Seoul đến ga Busan mất 2 tiếng 30 phút. | 걸리다 | 걸어요 / 걸리요 / 걸라요 | 걸리다: mất (thời gian)
 아홉 [시부터] 열두 시까지 수업이 있어요. | Tôi có tiết từ 9 giờ đến 12 giờ. | 시 | 시까지 / 시를 / 시도
 = 15 | N(으)로 (phương tiện) | bằng …
 : Chỉ phương tiện, công cụ, cách thức.
@@ -738,8 +739,8 @@ A: 집에서 공항까지 시간이 [얼마나] 걸려요? B: 한 시간쯤 걸�
 저는 [버스로] 학교에 가요. | Tôi đi học bằng xe buýt. | 버스 | 버스으로 / 버스를 / 버스에서
 [지하철로] 회사에 가요. | Tôi đi làm bằng tàu điện ngầm. | 지하철 | 지하철으로 / 지하철를 / 지하철에
 [젓가락으로] 밥을 먹어요. | Tôi ăn cơm bằng đũa. | 젓가락 | 젓가락로 / 젓가락를 / 젓가락에
-[한국말로] 이야기해요. | Chúng tôi nói chuyện bằng tiếng Hàn. | 한국말 | 한국말으로 / 한국말에 / 한국말에서
-호치민에서 붕따우까지 [배로] 두 시간 걸려요. | Từ TP Hồ Chí Minh đến Vũng Tàu đi tàu thủy mất hai tiếng. | 배 | 배으로 / 배를 / 배에서
+[한국말로] 이야기해요. | Chúng tôi nói chuyện bằng tiếng Hàn. | 한국말 | 한국말으로 / 한국말에 / 한국말에서 | 한국말: tiếng Hàn (= 한국어)
+호치민에서 붕따우까지 [배로] 두 시간 걸려요. | Từ TP Hồ Chí Minh đến Vũng Tàu đi tàu thủy mất hai tiếng. | 배 | 배으로 / 배를 / 배에서 | 걸리다: mất (thời gian)
 학교에 [걸어서] 가요. | Tôi đi bộ đến trường. | 걷다 | 걷어서 / 발로 / 걸으로
 [휴대폰으로] 사진을 찍어요. | Tôi chụp ảnh bằng điện thoại. | 휴대폰 | 휴대폰로 / 휴대폰를 / 휴대폰에
 = 15 | V-(으)러 가다 / 오다 / 다니다 | đi (đến) để …
