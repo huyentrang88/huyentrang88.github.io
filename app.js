@@ -95,6 +95,8 @@ function next(c,g){const now=Date.now(),m=c&&c.iv&&g>1?Math.max(nho(c),Math.roun
   else if(c.iv<1)c.iv=g===2?0:g===3?1:4;
   else{c.iv=Math.min(365,Math.max(c.iv+1,Math.round(c.iv*(g===2?1.2:g===3?c.ef:c.ef*1.3))));c.ef=Math.max(1.3,c.ef+(g===2?-.15:g===4?.1:0))}
   c.due=now+(c.iv?c.iv*DAY-36e5*4:g===1?6e4:6e5);c.t=now;c.m=m;return c}
+/* xem lại khi chưa đến hạn mà vẫn nhớ thì giữ nguyên lịch, để học thẻ nhiều lần trong ngày không đẩy ngày ôn ra xa */
+const som=c=>!!c&&c.iv>0&&c.due>Date.now(),cham=(c,g)=>som(c)&&g>1?c:next(c,g);
 const when=c=>c.iv?c.iv<30?c.iv+' ngày':Math.round(c.iv/30)+' tháng':c.due-c.t<=6e4?'1 phút':'10 phút';
 const setCard=(l,w,c)=>{(srs[l]??={})[w]=c;save('srs-'+l)};
 let voice;function say(t){const s=window.speechSynthesis;if(!s)return toast('Trình duyệt này không hỗ trợ đọc.');s.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,'').replace(/\b[AB]: /g,'').replace(/[·\/~]/g,', '));u.lang='ko-KR';u.rate=.9;voice=s.getVoices().find(v=>/^ko/i.test(v.lang));if(voice)u.voice=voice;else if(s.getVoices().length)toast('Máy chưa có giọng đọc tiếng Hàn. Hãy cài trong phần cài đặt giọng nói.');s.speak(u)}
@@ -263,8 +265,8 @@ function cards(){if(!S)return location.replace('#'+last);const x=S.q[0];
   const c=card(x.l,x.k),f=x.r?`<span class="f v">${esc(x.v)}</span>`:`<span class="f" lang="ko">${esc(x.k)}</span>`,b=x.r?`<span class="g" lang="ko">${esc(x.k)}</span>`:`<span class="g">${esc(x.v)}</span>`,hv=x.h?`<span class="mute">Hán Việt: ${esc(x.h)}</span>`:'';
   app.innerHTML=`<div class="fx">${top1(S.done,S.n,`<span class="mute tn">Còn ${S.q.length}</span>`)}<div class="mid1"><h1>${S.open?'Bạn nhớ từ này chứ?':'Nhớ lại rồi lật thẻ'}</h1>
   <button class="card" data-a="flip">${f}${S.open?b+hv:'<span class="mute">Bấm để xem đáp án</span>'}</button><div class="row" style="justify-content:center">${!x.r||S.open?spk(x.k):''}</div><p class="mute key">Phím cách để lật, phím 1 đến 4 để chấm.</p></div>
-  <div class="fb"><div class="fi">${S.open?`<div class="gr">${['Chưa thuộc','Khó','Nhớ','Dễ'].map((t,i)=>`<button class="b g${i+1}" data-a="grade" data-v="${i+1}">${t}<small>${when(next(c,i+1))}</small></button>`).join('')}</div>`:'<span></span><button class="b p" data-a="flip">Lật thẻ</button>'}</div></div></div>`}
-function grade(g){if(!S?.open||!S.q.length)return;const x=S.q.shift(),old=card(x.l,x.k),c=next(old,g);setCard(x.l,x.k,c);if(old)S.rv=(S.rv||0)+1;else gain({w:1});if(c.iv)S.done++;else S.q.splice(Math.min(S.q.length,g===1?3:8),0,x);S.open=false;cards()}
+  <div class="fb"><div class="fi">${S.open?`<div class="gr">${['Chưa thuộc','Khó','Nhớ','Dễ'].map((t,i)=>`<button class="b g${i+1}" data-a="grade" data-v="${i+1}">${t}<small>${i&&som(c)?'giữ lịch cũ':when(next(c,i+1))}</small></button>`).join('')}</div>`:'<span></span><button class="b p" data-a="flip">Lật thẻ</button>'}</div></div></div>`}
+function grade(g){if(!S?.open||!S.q.length)return;const x=S.q.shift(),old=card(x.l,x.k),c=cham(old,g);if(c!==old)setCard(x.l,x.k,c);if(!old)gain({w:1});else if(!som(old))S.rv=(S.rv||0)+1;if(c.iv)S.done++;else S.q.splice(Math.min(S.q.length,g===1?3:8),0,x);S.open=false;cards()}
 
 /* ================= màn hình làm bài ================= */
 /* P = {id,kind:'hoc'|'on'|'kt',t,back,qs,i,n,done,st:''|'ok'|'no',a,bad:[],sai,t0,nh} ; mỗi câu q.t: moi chon ko nghe ghep cau viet noi */
@@ -279,11 +281,13 @@ const tieng=v=>new Set(mean(v).join(' ').split(/\s+/)),gan=(a,b)=>{const A=tieng
 function others(x,pool,n=3){const m=mean(x.v),o=[],lay=(L,d)=>{for(const y of L){if(o.length>=d)return;if(y.k===x.k||y.v===x.v||mean(y.v).some(t=>m.includes(t))||gan(x.v,y.v)||o.some(z=>z.v===y.v||z.k===y.k||gan(z.v,y.v)))continue;o.push(y)}},da=y=>y.k.endsWith('다')===x.k.endsWith('다'),c=shuf(pool),D=c.filter(da);
   lay(D.filter(y=>y.o===x.o),Math.min(2,n));lay(D,n);lay(c,n);return o}
 const plain=k=>/^[가-힣]+( [가-힣]+)*$/.test(k),nsyl=k=>k.replace(/ /g,'').length;
+/* các từ viết khác mà đọc giống nhau: không để chung trong một câu nghe */
+const AMG='가치 같이|개 게|결재 결제|곧 곳|교재 교제|기재 기제|널다 넓다|닮다 담다|드리다 들이다|막다 맑다|매다 메다|목 몫|무늬 문의|박 밖|배다 베다|분리 불리|붓다 붙다|삶 삼|새 세|새로 세로|시키다 식히다|실재 실제|유가 육아|익다 읽다|입 잎|잇다 있다 잊다|장내 장래|장녀 장려|재고 제고|재정 제정|저녁 전역|젓다 젖다|팬 펜|화재 화제'.split('|').map(g=>g.split(' ')),amG=(a,b)=>AMG.some(g=>g.includes(a)&&g.includes(b));
 function mk(t,x,pool){
   if(t==='ghep'&&!(plain(x.k)&&nsyl(x.k)>1&&nsyl(x.k)<9))t='ko';if(t==='nghe'&&!hasKo())t='ko';if(t==='viet'&&!plain(x.k))t='ko';
   if(t==='ghep'){const s=[...x.k.replace(/ /g,'')],ex=[];for(const y of shuf(pool)){if(ex.length>=(s.length<4?3:2))break;const c=plain(y.k)&&[...y.k.replace(/ /g,'')].find(c=>!s.includes(c)&&!ex.includes(c));if(c)ex.push(c)}return{t,x,b:shuf([...s,...ex])}}
   if(t==='viet')return{t,x};
-  const o=shuf([x,...others(x,pool)]);return{t,x,o:o.map(y=>t==='chon'?y.v:y.k)}}
+  const o=shuf([x,...others(x,t==='nghe'?pool.filter(y=>!amG(x.k,y.k)):pool)]);return{t,x,o:o.map(y=>t==='chon'?y.v:y.k)}}
 const tok=k=>k.replace(/[.,?!“”"‘’]/g,'').split(/\s+/).filter(Boolean);
 const SENT=GRAMMAR.flatMap(g=>g.e.map(([k,v])=>({k,v,b:g.b,g:g.t}))).filter(s=>{const n=tok(s.k).length;return n>2&&n<9&&!/[:()\/~]/.test(s.k)&&!/[.?!] ./.test(s.k)});
 function mkCau(s){const w=tok(s.k),ex=[];for(const y of shuf(SENT)){if(ex.length>=(w.length<6?3:2))break;const c=tok(y.k).find(c=>!w.includes(c)&&!ex.includes(c));if(c)ex.push(c)}return{t:'cau',k:s.k,v:s.v,g:s.g,b:shuf([...w,...ex])}}
@@ -341,7 +345,7 @@ const ready1=q=>xem(q)||(go1(q)?!!P.a?.trim():q.t==='ghep'||q.t==='cau'?!!P.a?.l
 /* cả câu: bỏ 저는 ở đầu vẫn đúng, viết cả lời thoại cũng được */
 const rutC=s=>norm(s).replace(/^(저는|나는)/,''),dungC=(q,a)=>[...q.p.k,q.K].some(k=>rutC(k)===rutC(a.replace(/\b[AB]:/g,'')));
 const isOk=q=>q.t==='ca'?dungC(q,P.a):q.t==='np'||q.t==='cm'?q.o[P.a]===q.d:q.t==='cd'?q.o[P.a]===q.ds[0]:q.t==='dien'?[...q.ds,q.k].some(k=>norm(k)===norm(P.a)):q.t==='chon'?q.o[P.a]===q.x.v:q.t==='ko'||q.t==='nghe'?q.o[P.a]===q.x.k:q.t==='viet'?same(P.a,q.x.k)||(SYN[q.x.v]||[]).some(k=>same(P.a,k)):q.t==='ghep'?P.a.map(i=>q.b[i]).join('')===q.x.k.replace(/ /g,''):P.a.map(i=>q.b[i]).join(' ')===tok(q.k).join(' ');
-const rate=(x,ok)=>{const key=x.l+' '+x.k,c=card(x.l,x.k),g=P.go?.[key];let n=c;if(!P.rated[key]){P.rated[key]=ok?1:2;if(!ok)n=next(c,1);else if(!c||c.iv<1||c.due<=Date.now())n=next(c,3);if(c)P.rv=(P.rv||0)+1}
+const rate=(x,ok)=>{const key=x.l+' '+x.k,c=card(x.l,x.k),g=P.go?.[key];let n=c;if(!P.rated[key]){P.rated[key]=ok?1:2;if(!ok)n=next(c,1);else if(!c||c.iv<1||c.due<=Date.now())n=next(c,3);if(c&&!som(c))P.rv=(P.rv||0)+1}
   if(n&&g!==undefined&&(n.g||0)!==g)n={...n,g};if(n&&n!==c)setCard(x.l,x.k,n)};
 function check(sk){const q=P.qs[P.i];if(P.st)return cont();if(xem(q))return cont();if(q.t==='noi')return;if(!sk&&!ready1(q))return;
   if(q.t==='dien'&&!sk&&!q.gy&&!isOk(q)&&!q.ds.some(k=>k[0]===P.a.trim()[0]))return moG('Chưa đúng từ. Bạn xem gợi ý rồi viết lại nhé.');

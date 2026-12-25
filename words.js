@@ -250,10 +250,10 @@ window.BOOKS=[
 은행원 | ngân hàng viên | nhân viên ngân hàng
 공무원 | công vụ viên | công chức
 약사 | dược sư | dược sĩ
-간호사 | khán hộ sĩ | y tá
+간호사 | khán hộ sư | y tá
 요리사 | liệu lý sư | đầu bếp
 주부 | chủ phụ | nội trợ
-운전기사 | vận chuyển kỹ sư | tài xế
+운전기사 | vận chuyển kỹ sĩ | tài xế
 관광 가이드 | quan quang | hướng dẫn viên du lịch
 # Lời chào
 안녕하십니까? |  | Xin chào. (trang trọng)
@@ -285,7 +285,7 @@ window.BOOKS=[
 백화점 | bách hóa điếm | trung tâm thương mại
 서점 | thư điếm | hiệu sách
 약국 | dược cục | hiệu thuốc
-우체국 | bưu thể cục | bưu điện
+우체국 | bưu đệ cục | bưu điện
 호텔 |  | khách sạn
 사무실 | sự vụ thất | văn phòng
 경찰서 | cảnh sát thự | đồn cảnh sát
@@ -637,10 +637,10 @@ PC방 |  | quán net (phòng máy tính)
 망고 |  | quả xoài
 음료수 | ẩm liệu thủy | đồ uống
 신발 |  | giày dép
-운동화 | vận động hoa | giày thể thao
+운동화 | vận động ngoa | giày thể thao
 양말 | dương miệt | tất
 티셔츠 |  | áo phông
-소설책 | tiểu thuyết – | sách tiểu thuyết
+소설책 | tiểu thuyết sách | sách tiểu thuyết
 종이 |  | giấy
 자동차 | tự động xa | ô tô
 신다 |  | đi, mang (giày, tất)
@@ -979,7 +979,7 @@ PC방 |  | quán net (phòng máy tính)
 # Quần áo, đồ dùng
 우산 | vũ tán | ô, dù
 코트 |  | áo khoác dài
-장갑 | chưởng giáp | găng tay
+장갑 | chưởng hạp | găng tay
 목도리 |  | khăn quàng cổ
 반팔 |  | áo cộc tay
 긴팔 |  | áo dài tay
@@ -1040,17 +1040,17 @@ PC방 |  | quán net (phòng máy tính)
 = 12 | 전화 | Điện thoại
 # Điện thoại
 집 전화 |  | điện thoại nhà
-공중전화 | công chúng – | điện thoại công cộng
+공중전화 | công chúng điện thoại | điện thoại công cộng
 휴대폰 |  | điện thoại di động (= 휴대전화)
 인터넷 전화 |  | điện thoại internet
-국내 전화 | quốc nội – | điện thoại trong nước
-국제전화 | quốc tế – | điện thoại quốc tế
+국내 전화 | quốc nội điện thoại | điện thoại trong nước
+국제전화 | quốc tế điện thoại | điện thoại quốc tế
 국가 번호 | quốc gia phiên hiệu | mã quốc gia
-지역 번호 | địa vực – | mã vùng
+지역 번호 | địa vực phiên hiệu | mã vùng
 연락처 | liên lạc xứ | thông tin liên lạc
-전화 요금 | – liệu kim | cước điện thoại
+전화 요금 | điện thoại liệu kim | cước điện thoại
 전화 카드 |  | thẻ điện thoại
-전화 통화 | – thông thoại | cuộc gọi
+전화 통화 | điện thoại thông thoại | cuộc gọi
 수신자 부담 | thu tín giả phụ đảm | người nhận trả tiền
 문자메시지 | văn tự – | tin nhắn
 소리 |  | âm thanh, tiếng
@@ -1148,7 +1148,7 @@ N에 대해(서) |  | về N
 귀걸이 |  | hoa tai, khuyên tai
 목걸이 |  | dây chuyền
 반지 |  | nhẫn
-금반지 | kim – | nhẫn vàng
+금반지 | kim bán chỉ | nhẫn vàng
 꽃다발 |  | bó hoa
 장미 | tường vi | hoa hồng
 송이 |  | bông, đóa (đếm hoa)
@@ -1223,7 +1223,7 @@ N에 대해(서) |  | về N
 빈도 | tần độ | tần suất
 가끔 |  | thỉnh thoảng
 거의 안 |  | hầu như không
-전혀 | toàn nhiên | hoàn toàn (không)
+전혀 | toàn – | hoàn toàn (không)
 아침마다 |  | mỗi sáng
 정도 | trình độ | khoảng, mức
 능력 | năng lực | khả năng
@@ -1273,8 +1273,8 @@ N에 대해(서) |  | về N
 = 15 | 교통 | Giao thông
 # Phương tiện giao thông
 교통 | giao thông | giao thông
-교통수단 | – thủ đoạn | phương tiện giao thông
-대중교통 | đại chúng – | giao thông công cộng
+교통수단 | giao thông thủ đoạn | phương tiện giao thông
+대중교통 | đại chúng giao thông | giao thông công cộng
 자전거 | tự chuyển xa | xe đạp
 시내버스 | thị nội – | xe buýt nội thành
 마을버스 |  | xe buýt khu phố (tuyến ngắn)
@@ -1415,7 +1415,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 만남의 광장 |  | nơi hẹn gặp (ở ga, bến xe)
 쇼핑몰 |  | khu mua sắm
 회의실 | hội nghị thất | phòng họp
-과 사무실 | khoa – | văn phòng khoa
+과 사무실 | khoa sự vụ thất | văn phòng khoa
 연구실 | nghiên cứu thất | phòng nghiên cứu
 로비 |  | sảnh (khách sạn, tòa nhà)
 유학 | lưu học | du học
@@ -1789,7 +1789,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 = 8 | 영화 | Phim ảnh
 # Phim ảnh
 멜로 영화 |  | phim tình cảm
-에스에프 영화 | SF | phim khoa học viễn tưởng
+에스에프 영화 | – ánh họa | phim khoa học viễn tưởng
 영화감독 | giám đốc | đạo diễn
 영화배우 | bài ưu | diễn viên điện ảnh
 배우 | bài ưu | diễn viên
@@ -2245,7 +2245,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 대답 | đối đáp | câu trả lời
 # Thủ tục, chi phí
 외국인 등록증 | ngoại quốc nhân đăng lục chứng | thẻ người nước ngoài
-출입국관리사무소 | xuất nhập cảnh quản lý sự vụ sở | văn phòng quản lý xuất nhập cảnh
+출입국관리사무소 | xuất nhập quốc quản lý sự vụ sở | văn phòng quản lý xuất nhập cảnh
 통장 | thông trướng | sổ tài khoản
 현금카드 | hiện kim | thẻ rút tiền
 환전하다 | hoán tiền | đổi tiền
@@ -2298,7 +2298,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 교환학생 | giao hoán học sinh | sinh viên trao đổi
 교류 | giao lưu | giao lưu
 성적 우수자 | thành tích ưu tú giả | sinh viên có thành tích giỏi
-자원봉사 | tự nguyện phụng sự | tình nguyện
+자원봉사 | tự nguyện phụng sĩ | tình nguyện
 회원 | hội viên | thành viên, hội viên
 모집하다 | mộ tập | tuyển (thành viên)
 마감 |  | hạn chót
@@ -2573,7 +2573,7 @@ MT |  | chuyến dã ngoại tập thể (của khoa, lớp)
 잘 맞다 |  | vừa vặn
 헐렁하다 |  | rộng, lùng thùng
 (옷이) 끼다 |  | chật
-치수가 크다 / 작다 | thốn số | số đo to / nhỏ
+치수가 크다 / 작다 | – số | số đo to / nhỏ
 허리가 크다 / 작다 |  | eo rộng / chật
 소매가 길다 / 짧다 |  | tay áo dài / ngắn
 길이 |  | chiều dài
@@ -2863,7 +2863,7 @@ N일간 | gian | trong N ngày
 도장 | đồ chương | con dấu
 신분증 | thân phận chứng | giấy tờ tùy thân
 계좌 번호 | kế tọa phiên hiệu | số tài khoản
-현금자동입출금기 | ATM기 | máy rút tiền tự động
+현금자동입출금기 | hiện kim tự động nhập xuất kim cơ | máy rút tiền tự động
 번호표 | phiên hiệu phiếu | phiếu số thứ tự
 뽑다 |  | rút, lấy (phiếu)
 작성하다 | tác thành | viết, điền (giấy tờ)
@@ -3597,8 +3597,8 @@ USB |  | USB
 원서 | nguyện thư | đơn ứng tuyển, đơn xin
 인턴사원 | xã viên | nhân viên thực tập
 # Tình nguyện, quyên góp
-자원봉사자 | tự nguyện phụng sự giả | tình nguyện viên
-기부 | ký phó | sự quyên góp
+자원봉사자 | tự nguyện phụng sĩ giả | tình nguyện viên
+기부 | ký phụ | sự quyên góp
 기부를 하다 |  | quyên góp
 대가 | đại giá | sự đền đáp, cái giá
 양로원 | dưỡng lão viện | viện dưỡng lão
@@ -3923,7 +3923,7 @@ MP3 |  | máy nghe nhạc MP3
 마사지를 하다 |  | mát-xa
 화장법 · 메이크업 | hóa trang pháp | cách trang điểm
 손톱 관리 · 네일 케어 |  | chăm sóc móng tay
-성형수술 | thành hình phẫu thuật | phẫu thuật thẩm mỹ
+성형수술 | thành hình thủ thuật | phẫu thuật thẩm mỹ
 여드름 |  | mụn trứng cá
 안색 | nhan sắc | sắc mặt
 표정 | biểu tình | nét mặt
@@ -3937,7 +3937,7 @@ MP3 |  | máy nghe nhạc MP3
 최신 유행 | tối tân | mốt mới nhất
 대유행 | đại lưu hành | cơn sốt, trào lưu lớn
 유행어 | lưu hành ngữ | từ đang thịnh hành
-열풍 | nhiệt phong | cơn sốt, trào lưu mạnh
+열풍 | liệt phong | cơn sốt, trào lưu mạnh
 신조어 | tân tạo ngữ | từ mới tạo ra
 준말 |  | từ viết tắt, từ rút gọn
 # Từ khác
@@ -4428,7 +4428,7 @@ A/S를 받다 |  | được bảo hành, sửa
 대리점 | đại lý điếm | đại lý
 번호 키 |  | khóa số
 설치하다 | thiết trí | lắp đặt
-봉사단 | phụng sự đoàn | đoàn tình nguyện
+봉사단 | phụng sĩ đoàn | đoàn tình nguyện
 시민 | thị dân | người dân thành phố
 이익 | lợi ích | lợi ích
 잉크 |  | mực (in)
@@ -4629,7 +4629,7 @@ A/S를 받다 |  | được bảo hành, sửa
 얼마든지 |  | bao nhiêu cũng được, thoải mái
 # Từ bổ sung
 주5일 근무제 | chu ngũ nhật cần vụ chế | chế độ làm việc 5 ngày/tuần
-여건 | dư kiện | điều kiện
+여건 | dữ kiện | điều kiện
 유형 | loại hình | loại hình
 활성화되다 | hoạt tính hóa | được đẩy mạnh
 창출하다 | sáng xuất | tạo ra
@@ -4934,7 +4934,7 @@ IT 회사 |  | công ty công nghệ thông tin
 수행하다 | toại hành | thực hiện
 주선하다 | chu toàn | làm mối, sắp xếp (gặp gỡ)
 중매인 |  | người mai mối
-비정기적 | phi định kỳ | không định kỳ
+비정기적 | phi định kỳ đích | không định kỳ
 이벤트 |  | sự kiện
 의식 조사 | ý thức điều tra | khảo sát nhận thức
 과학적이다 | khoa học đích | mang tính khoa học
@@ -5089,7 +5089,7 @@ IT 회사 |  | công ty công nghệ thông tin
 중등교육 | trung đẳng | giáo dục trung học (THCS, THPT)
 고등교육 | cao đẳng | giáo dục đại học
 의무교육 | nghĩa vụ | giáo dục bắt buộc
-공교육 | công | giáo dục công
+공교육 | công giáo dục | giáo dục công
 사교육 | tư | giáo dục tư (học thêm)
 학교교육 |  | giáo dục ở trường
 국립학교 | quốc lập | trường quốc lập
@@ -5152,16 +5152,16 @@ IT 회사 |  | công ty công nghệ thông tin
 # Đánh giá, tranh luận
 찬성하다 | tán thành | tán thành
 근거 | căn cứ | căn cứ, lý do
-중립적 | trung lập | trung lập
+중립적 | trung lập đích | trung lập
 부작용 | phó tác dụng | tác dụng phụ
 강제성 | cưỡng chế tính | tính bắt buộc
-자율적 | tự luật | tự giác, tự chủ
+자율적 | tự luật đích | tự giác, tự chủ
 소속감 | sở thuộc cảm | cảm giác gắn bó (thuộc về)
 적응력 | thích ứng lực | khả năng thích ứng
 거부감 | cự phủ cảm | cảm giác phản cảm, ác cảm
 막막하다 | mạc mạc | mờ mịt
 현저히 | hiển trứ | một cách rõ rệt
-정서적 | tình tự | về mặt tình cảm
+정서적 | tình tự đích | về mặt tình cảm
 안정되다 | an định | ổn định
 가정적 | gia đình | chăm lo gia đình
 통념 | thông niệm | quan niệm chung
@@ -5211,7 +5211,7 @@ IT 회사 |  | công ty công nghệ thông tin
 학습능력 |  | năng lực học tập
 유도하다 | dụ đạo | hướng dẫn, dẫn dắt (ai đó làm gì)
 이끌다 |  | dẫn dắt
-어휘력 | từ vựng lực | vốn từ
+어휘력 | ngữ vựng lực | vốn từ
 웬만하면 |  | nếu có thể thì
 창가 |  | bên cửa sổ
 압박 | áp bách | sức ép, áp lực
@@ -5381,7 +5381,7 @@ IT 회사 |  | công ty công nghệ thông tin
 죽이다 |  | làm chết
 따라서 |  | do đó
 # Từ khác
-상징적 | tượng trưng | mang tính tượng trưng
+상징적 | tượng trưng đích | mang tính tượng trưng
 위협하다 | uy hiếp | đe dọa
 피부로 느끼다 |  | cảm nhận trực tiếp
 대중화되다 | đại chúng hóa | được phổ biến rộng rãi
@@ -5394,8 +5394,8 @@ IT 회사 |  | công ty công nghệ thông tin
 국토 | quốc thổ | lãnh thổ
 주력하다 | chú lực | dồn sức
 확립 | xác lập | sự xác lập
-주체적 | chủ thể | chủ động
-효과적 | hiệu quả | hiệu quả
+주체적 | chủ thể đích | chủ động
+효과적 | hiệu quả đích | hiệu quả
 지나치다 |  | quá mức
 수십 | số thập | vài chục
 분의 |  | phần (phân số: 3분의 1)
@@ -5462,7 +5462,7 @@ IT 회사 |  | công ty công nghệ thông tin
 효성 | hiếu thành | lòng hiếu thảo
 열 | liệt | tiết hạnh (của người vợ)
 우애 | hữu ái | tình anh em
-반복적 | phản phục | lặp đi lặp lại
+반복적 | phản phục đích | lặp đi lặp lại
 망각 | vong khước | sự quên lãng
 흥미 있어 하다 |  | thấy hứng thú
 # Sự việc trong truyện

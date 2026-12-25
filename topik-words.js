@@ -72,7 +72,7 @@ window.TWORDS=`
 분위기 | phân vi khí | bầu không khí
 환기 | hoán khí / hoán khởi | thông gió; gợi lại (sự chú ý)
 사원 | xã viên | nhân viên (công ty)
-봉사 | phụng sự | phục vụ, tình nguyện
+봉사 | phụng sĩ | phục vụ, tình nguyện
 예정 | dự định | dự định, kế hoạch (đã định trước)
 정보 | tình báo | thông tin
 정리 | chỉnh lý | sắp xếp, tổng hợp
@@ -335,7 +335,7 @@ window.TWORDS=`
 고르다 |  | chọn
 서운하다 |  | buồn, tủi
 편하다 |  | tiện
-먹구름 | mây đen | mây đen
+먹구름 |  | mây đen
 웃다 |  | cười
 적다 |  | ít
 화장품 | hóa trang phẩm | mỹ phẩm
@@ -526,7 +526,7 @@ window.TWORDS=`
 기록 | ký lục | ghi chép, kỷ lục
 기존 | ký tồn | có sẵn, hiện có (cũ)
 자격증 | tư cách chứng | chứng chỉ
-봉사단 | phụng sự đoàn | đoàn tình nguyện
+봉사단 | phụng sĩ đoàn | đoàn tình nguyện
 선정 | tuyển định | tuyển chọn, bình chọn
 일시 | nhất thời / nhật thời | ngày giờ; tạm thời
 시민 | thị dân | người dân thành phố
@@ -1012,7 +1012,7 @@ window.TWORDS=`
 무덤 |  | ngôi mộ
 = 19 | Đọc 9, 13–15, Viết 53
 # Từ trọng tâm
-자원 | tư nguyên | tài nguyên | 자원봉사 (tự nguyện phụng sự): 자원 ở đây là “tự nguyện” – khác gốc.
+자원 | tư nguyên | tài nguyên | 자원봉사 (tự nguyện phụng sĩ): 자원 ở đây là “tự nguyện” – khác gốc.
 자격 | tư cách | tư cách, điều kiện (để tham gia)
 장려 | tưởng lệ | khuyến khích
 지원금 | chi viện kim | tiền hỗ trợ

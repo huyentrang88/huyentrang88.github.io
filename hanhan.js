@@ -69,6 +69,7 @@ window.HANHAN=`
 교환기|giao hoán cơ|tổng đài
 항공기|hàng không cơ|máy bay
 기장|cơ trưởng|cơ trưởng
+복사기|phức tả cơ|máy photocopy|5
 # 氣 | khí | khí; tinh thần
 인기|nhân khí|sự yêu thích, nổi tiếng|1
 경기|cảnh khí|tình hình kinh tế
@@ -91,7 +92,7 @@ window.HANHAN=`
 일기|nhật khí|thời tiết
 활기|hoạt khí|sinh khí
 사기|sĩ khí|tinh thần, sĩ khí|39
-기체|khí thể|chất khí; thân máy bay
+기체|khí thể|chất khí
 기상청|khí tượng sảnh|Cục Khí tượng
 감기약|cảm khí dược|thuốc cảm
 습기|thấp khí|hơi ẩm
@@ -101,7 +102,6 @@ window.HANHAN=`
 전기세|điện khí thuế|tiền điện
 # 器 | khí | đồ
 기기|cơ khí|thiết bị|22
-복사기|phức tả cơ|máy photocopy|5
 장기|tạng khí|nội tạng|39
 기구|khí cụ|dụng cụ|39
 악기|nhạc khí|nhạc cụ
@@ -112,7 +112,6 @@ window.HANHAN=`
 청동기|thanh đồng khí|đồ đồng
 석기|thạch khí|đồ đá
 관악기|quản nhạc khí|nhạc cụ hơi
-기량|khí lượng|tài nghệ
 도자기|đào từ khí|đồ gốm sứ
 식기|thực khí|bát đĩa
 가습기|gia thấp khí|máy tạo ẩm
@@ -129,6 +128,7 @@ window.HANHAN=`
 운전기사|vận chuyển kỹ sĩ|tài xế
 기술적|kỹ thuật đích|mang tính kỹ thuật
 특기|đặc kỹ|sở trường
+기량|kỹ lưỡng|tài nghệ
 # 記 | ký | ghi
 기록|ký lục|ghi chép, kỷ lục|10
 기록물|ký lục vật|tài liệu ghi chép|45
@@ -156,7 +156,7 @@ window.HANHAN=`
 기증|ký tặng|hiến tặng|30
 기숙사|ký túc xá|ký túc xá
 기부금|ký phụ kim|tiền quyên góp
-# 紀 | kỷ | kỷ
+# 紀 | kỷ | niên kỷ; ghi nhớ
 세기|thế kỷ|thế kỷ
 기념|kỷ niệm|kỷ niệm|25
 기념품|kỷ niệm phẩm|quà lưu niệm|9
@@ -195,7 +195,7 @@ window.HANHAN=`
 기습|kỳ tập|tập kích
 # 己 | kỷ | bản thân
 자기|tự kỷ|bản thân
-이기적|lợi kỷ đích|mang tính ích kỷ; tiện ích
+이기적|lợi kỷ đích|mang tính ích kỷ
 이기|lợi kỷ|ích kỷ
 이기심|lợi kỷ tâm|lòng ích kỷ
 # 嗜 | thị | ham thích
@@ -272,7 +272,7 @@ window.HANHAN=`
 수상자|thụ thưởng giả|người đoạt giải
 유권자|hữu quyền giả|cử tri
 수학자|số học giả|nhà toán học
-자원봉사자|tự nguyện phụng sự giả|tình nguyện viên
+자원봉사자|tự nguyện phụng sĩ giả|tình nguyện viên
 진행자|tiến hành giả|người dẫn chương trình|7
 응답자|ứng đáp giả|người trả lời (khảo sát)|16
 기술자|kỹ thuật giả|kỹ thuật viên, thợ|31
@@ -282,7 +282,7 @@ window.HANHAN=`
 발신자|phát tín giả|người gọi
 생태학자|sinh thái học giả|nhà sinh thái học
 기획자|xí hoạch giả|người lên kế hoạch
-봉사자|phụng sự giả|tình nguyện viên
+봉사자|phụng sĩ giả|tình nguyện viên
 담당자|đảm đương giả|người phụ trách|34
 가입자|gia nhập giả|người tham gia, thuê bao
 업자|nghiệp giả|người kinh doanh
@@ -335,7 +335,7 @@ window.HANHAN=`
 경제학자|kinh tế học giả|nhà kinh tế học
 약자|nhược giả|kẻ yếu
 공직자|công chức giả|công chức
-양자|lưỡng giả|hai bên; lượng tử
+양자|lưỡng giả|hai bên
 지휘자|chỉ huy giả|nhạc trưởng
 승자|thắng giả|người thắng
 청취자|thính thủ giả|thính giả
@@ -361,7 +361,7 @@ window.HANHAN=`
 자율적|tự luật đích|mang tính tự chủ
 자연재해|tự nhiên tai hại|thiên tai|43
 자치|tự trị|tự trị, tự quản|46
-자원봉사자|tự nguyện phụng sự giả|tình nguyện viên
+자원봉사자|tự nguyện phụng sĩ giả|tình nguyện viên
 자연적|tự nhiên đích|tự nhiên
 자동|tự động|tự động|38
 자서전|tự tự truyền|tự truyện|18
@@ -377,7 +377,7 @@ window.HANHAN=`
 자전축|tự chuyển trục|trục tự quay
 자유분방|tự do bôn phóng|phóng khoáng
 자존감|tự tôn cảm|lòng tự trọng
-자가|tự gia|nhà riêng; tự mình
+자가|tự gia|nhà riêng
 자연미|tự nhiên mỹ|vẻ đẹp tự nhiên
 자성|tự tỉnh|tự xem xét lại
 자판기|tự phán cơ|máy bán hàng tự động
@@ -466,15 +466,15 @@ window.HANHAN=`
 당사자|đương sự giả|người trong cuộc, đương sự|43
 사업장|sự nghiệp trường|nơi kinh doanh
 사업비|sự nghiệp phí|kinh phí dự án
-사태|sự thái|tình hình; sạt lở
+사태|sự thái|tình hình, sự việc
 식사량|thực sự lượng|lượng ăn
 인사법|nhân sự pháp|cách chào hỏi
-무사|vô sự|võ sĩ; bình an
+무사|vô sự|bình an, vô sự
 불상사|bất tường sự|sự cố đáng tiếc
 군사적|quân sự đích|mang tính quân lính
 백과사전|bách khoa sự điển|bách khoa toàn thư
 사안|sự án|vụ việc, vấn đề
-사범|sự phạm|thầy dạy (võ); phạm tội
+사범|sự phạm|phạm tội, người phạm tội
 사업가|sự nghiệp gia|doanh nhân
 인사과|nhân sự khóa|phòng nhân sự
 시사|thời sự|thời sự
@@ -485,7 +485,7 @@ window.HANHAN=`
 사용자|sử dụng giả|người sử dụng|21
 사용처|sử dụng xứ|nơi sử dụng
 대사|đại sứ|đại sứ
-사절|sử tiết|từ chối; sứ giả
+사절|sử tiết|sứ giả, phái viên
 행사|hành sử|thực thi (quyền)|11
 대사관|đại sứ quán|đại sứ quán
 사용법|sử dụng pháp|cách dùng
@@ -516,7 +516,7 @@ window.HANHAN=`
 항공사|hàng không xã|hãng hàng không
 본사|bản xã|trụ sở
 사회성|xã hội tính|tính xã hội
-사회상|xã hội tương|bộ mặt xã hội
+사회상|xã hội tướng|bộ mặt xã hội
 출판사|xuất bản xã|nhà xuất bản
 사회인|xã hội nhân|người đi làm
 사회생활|xã hội sinh hoạt|cuộc sống xã hội (đi làm, quan hệ)|45
@@ -556,7 +556,7 @@ window.HANHAN=`
 사관|sử quan|sử quan
 사적|sử đích|về lịch sử
 문화사|văn hóa sử|lịch sử văn hóa
-역사관|lịch sử quan|bảo tàng lịch sử; sử quan
+역사관|lịch sử quan|cách nhìn về lịch sử
 과학사|khoa học sử|lịch sử khoa học
 과학사적|khoa học sử đích|mang tính lịch sử khoa học
 생활사|sinh hoạt sử|lịch sử đời sống
@@ -588,10 +588,10 @@ window.HANHAN=`
 사랑|xá lang|tình yêu
 기숙사|ký túc xá|ký túc xá
 # 仕 | sĩ | làm việc, phục vụ
-봉사|phụng sự|phục vụ, tình nguyện|2
-봉사단|phụng sự đoàn|đoàn tình nguyện|10
-자원봉사자|tự nguyện phụng sự giả|tình nguyện viên
-봉사자|phụng sự giả|tình nguyện viên
+봉사|phụng sĩ|phục vụ, tình nguyện|2
+봉사단|phụng sĩ đoàn|đoàn tình nguyện|10
+자원봉사자|tự nguyện phụng sĩ giả|tình nguyện viên
+봉사자|phụng sĩ giả|tình nguyện viên
 # 士 | sĩ | người học
 박사|bác sĩ|tiến sĩ
 기록연구사|ký lục nghiên cứu sĩ|nhà nghiên cứu lưu trữ
@@ -617,13 +617,13 @@ window.HANHAN=`
 유사성|loại tự tính|điểm giống
 # 辭 | từ | lời; từ chối
 사전|từ điển|từ điển|28
-사양|từ nhượng|từ chối; thông số kỹ thuật
+사양|từ nhượng|từ chối (khách sáo)
 # 徙 | tỉ | dời
 이사|di tỉ|chuyển nhà
 # 死 | tử | chết
 사망|tử vong|tử vong
 사인|tử nhân|nguyên nhân tử vong
-사각|tử giác|góc khuất; bốn góc
+사각|tử giác|góc khuất
 생사|sinh tử|sống chết
 사각지대|tử giác địa đới|vùng điểm mù
 # 寺 | tự | chùa
@@ -769,7 +769,7 @@ window.HANHAN=`
 동정|đồng tình|thương cảm
 정세|tình thế|tình hình, cục diện|45
 정서적|tình tự đích|về mặt cảm xúc
-정조|tình thao|tiết hạnh; vua Jeongjo
+정조|tình thao|tình cảm cao đẹp
 다정|đa tình|tình cảm, ân cần
 실정|thực tình|thực trạng
 열정|nhiệt tình|nhiệt huyết, đam mê|39
@@ -969,7 +969,7 @@ window.HANHAN=`
 성대|thịnh đại|long trọng
 무한대|vô hạn đại|vô cực
 사대부|sĩ đại phu|giới sĩ đại phu
-대장|đại tướng|tướng; đội trưởng
+대장|đại tướng|tướng, người chỉ huy
 대중가요|đại chúng ca dao|nhạc đại chúng, nhạc pop|7
 대회장|đại hội trường|địa điểm thi đấu
 과대평가|quá đại bình giá|đánh giá quá cao
@@ -1006,7 +1006,7 @@ window.HANHAN=`
 대리|đại lý|trợ lý (chức danh)
 대행|đại hành|làm thay
 대가|đại giá|cái giá, cái phải trả|46
-연대|niên đại|niên đại; liên đới
+연대|niên đại|niên đại, thời kỳ
 후대|hậu đại|đời sau
 현대화|hiện đại hóa|hiện đại hóa
 일대기|nhất đại ký|tiểu sử
@@ -1077,7 +1077,7 @@ window.HANHAN=`
 임대료|nhẫm thải liệu|tiền thuê
 대차|thải tá|cho vay mượn
 대출금|thải xuất kim|tiền vay
-# 帶 | đới | lớn
+# 帶 | đới | đai; dải, vùng
 휴대|huề đới|mang theo
 아열대|á nhiệt đới|cận nhiệt đới|35
 시간대|thời gian đới|khung giờ
@@ -1149,7 +1149,7 @@ window.HANHAN=`
 내용|nội dung|nội dung|1
 용기|dung khí|đồ đựng|24
 허용|hứa dung|cho phép|30
-수용|thụ dung|tiếp nhận; chứa
+수용|thụ dung|tiếp nhận
 포용|bao dung|bao dung
 미용실|mỹ dung thất|tiệm làm tóc
 용량|dung lượng|liều lượng|35
@@ -1267,7 +1267,7 @@ window.HANHAN=`
 절대적|tuyệt đối đích|tuyệt đối
 능동적|năng động đích|chủ động
 수동적|thụ động đích|thụ động
-외적|ngoại đích|bên ngoài; giặc ngoại xâm
+외적|ngoại đích|bên ngoài
 근본적|căn bản đích|mang tính gốc rễ
 사적|sử đích|về lịch sử
 시각적|thị giác đích|thuộc thị giác, bằng hình ảnh|35
@@ -1276,7 +1276,7 @@ window.HANHAN=`
 의도적|ý đồ đích|cố ý
 수평적|thủy bình đích|mang tính nằm ngang
 유동적|lưu động đích|mang tính lưu động
-이기적|lợi kỷ đích|mang tính ích kỷ; tiện ích
+이기적|lợi kỷ đích|mang tính ích kỷ
 기본적|cơ bản đích|mang tính cơ bản
 맹목적|manh mục đích|mù quáng
 공학적|công học đích|mang tính ngành kỹ thuật
@@ -1483,8 +1483,8 @@ window.HANHAN=`
 작업장|tác nghiệp trường|xưởng
 정거장|đình xa trường|bến xe
 어장|ngư trường|ngư trường
-상장|thượng trường|niêm yết; giấy khen
-장내|trường nội|trong hội trường; trong ruột
+상장|thượng trường|niêm yết (chứng khoán)
+장내|trường nội|trong hội trường
 예식장|lễ thức trường|nhà hàng tiệc cưới
 촬영장|toát ảnh trường|trường quay
 공공장소|công cộng trường sở|nơi công cộng
@@ -1566,7 +1566,7 @@ window.HANHAN=`
 # 臟 | tạng | nội tạng
 장기|tạng khí|nội tạng|39
 췌장|tụy tạng|tụy
-내장|nội tạng|nội tạng; gắn sẵn bên trong
+내장|nội tạng|nội tạng
 심장|tâm tạng|tim
 심장병|tâm tạng bệnh|bệnh tim|39
 # 粧 | trang | trang điểm
@@ -1588,7 +1588,7 @@ window.HANHAN=`
 책장|sách tàng|giá sách
 진열장|trần liệt tàng|tủ trưng bày
 # 將 | tướng | tướng; sẽ
-대장|đại tướng|tướng; đội trưởng
+대장|đại tướng|tướng, người chỉ huy
 장래성|tương lai tính|triển vọng
 장래|tương lai|tương lai
 # 狀 | trạng | hình trạng
@@ -1604,7 +1604,7 @@ window.HANHAN=`
 # 腸 | tràng | ruột
 맹장|manh tràng|ruột thừa
 # 匠 | tượng | thợ
-장인|tượng nhân|nghệ nhân; bố vợ
+장인|tượng nhân|nghệ nhân
 = 10 | 제
 # 題 | đề | đề mục
 문제|vấn đề|vấn đề
@@ -1655,8 +1655,8 @@ window.HANHAN=`
 제철|chế thiết|luyện thép|41
 제조사|chế tạo xã|hãng sản xuất
 창제|sáng chế|sáng chế
-제지|chế chỉ|ngăn cản; sản xuất giấy
-미제|mỹ chế|hàng Mỹ; chưa giải quyết
+제지|chế chỉ|sản xuất giấy
+미제|mỹ chế|hàng Mỹ
 유제품|nhũ chế phẩm|sản phẩm sữa
 제본|chế bản|đóng sách
 # 濟 | tế | cứu giúp
@@ -1779,7 +1779,7 @@ window.HANHAN=`
 사회인|xã hội nhân|người đi làm
 연극인|diễn kịch nhân|người làm sân khấu
 인건비|nhân kiện phí|chi phí nhân công
-장인|tượng nhân|nghệ nhân; bố vợ
+장인|tượng nhân|nghệ nhân
 고대인|cổ đại nhân|người cổ đại
 인삼|nhân sâm|nhân sâm
 민원인|dân nguyện nhân|người đến làm thủ tục
@@ -1869,7 +1869,7 @@ window.HANHAN=`
 근거지|căn cứ địa|căn cứ địa
 적지|thích địa|nơi thích hợp
 거주지|cư trú địa|nơi cư trú
-산지|sơn địa|nơi sản xuất; vùng núi
+산지|sơn địa|vùng núi
 극지방|cực địa phương|vùng cực
 여지|dư địa|chỗ, khả năng còn lại
 녹지|lục địa|đất cây xanh
@@ -1909,7 +1909,7 @@ window.HANHAN=`
 지표|chỉ tiêu|chỉ số, chỉ tiêu|38
 지수|chỉ số|chỉ số
 지문|chỉ văn|vân tay
-지칭|chỉ xứng|gọi tên
+지칭|chỉ xưng|gọi tên
 지휘관|chỉ huy quan|chỉ huy
 지도자|chỉ đạo giả|người lãnh đạo
 지휘자|chỉ huy giả|nhạc trưởng
@@ -1934,7 +1934,7 @@ window.HANHAN=`
 # 止 | chỉ | dừng
 방지|phòng chỉ|phòng ngừa|32
 금지|cấm chỉ|cấm|8
-폐지|phế chỉ|bãi bỏ; giấy vụn
+폐지|phế chỉ|bãi bỏ
 중지|trung chỉ|tạm dừng, đình chỉ|17
 지양|chỉ dương|tránh, gác bỏ
 해지|giải chỉ|chấm dứt (hợp đồng)
@@ -1956,7 +1956,7 @@ window.HANHAN=`
 표지|biểu chỉ|bìa sách
 포장지|bao trang chỉ|giấy gói
 위조지폐|ngụy tạo chỉ tệ|tiền giả
-제지|chế chỉ|ngăn cản; sản xuất giấy
+제지|chế chỉ|sản xuất giấy
 # 遲 | trì | chậm
 지각|trì khắc|đi muộn
 지연|trì diên|chậm trễ|21
@@ -1980,7 +1980,7 @@ window.HANHAN=`
 # 智 | trí | trí tuệ
 지혜|trí tuệ|trí tuệ, sự khôn ngoan|14
 # 識 | thức | biết
-표지판|tiêu thức bản|biển báo
+표지판|tiêu chí bản|biển báo
 = 13 | 가
 # 家 | gia | nhà
 가장|gia trưởng|trụ cột gia đình
@@ -2009,7 +2009,7 @@ window.HANHAN=`
 해설가|giải thuyết gia|bình luận viên
 작사가|tác từ gia|người viết lời
 건축가|kiến trúc gia|kiến trúc sư
-자가|tự gia|nhà riêng; tự mình
+자가|tự gia|nhà riêng
 가전|gia điện|đồ điện gia dụng|17
 만화가|mạn họa gia|họa sĩ truyện tranh
 연구가|nghiên cứu gia|nhà nghiên cứu
@@ -2184,14 +2184,14 @@ window.HANHAN=`
 구연|khẩu diễn|kể chuyện (bằng lời)
 돌파구|đột phá khẩu|lối thoát
 식구|thực khẩu|người trong nhà
-구호|khẩu hiệu|khẩu hiệu; cứu trợ
+구호|khẩu hiệu|khẩu hiệu
 출입구|xuất nhập khẩu|lối ra vào
 # 舊 | cựu | cũ
 친구|thân cựu|bạn
 복구|phục cựu|khôi phục
 구식|cựu thức|lỗi thời
 # 拘 | câu | câu nệ
-불구|bất câu|bất chấp; tàn tật
+불구|bất câu|bất chấp
 구속|câu thúc|gò bó
 # 久 | cửu | lâu
 영구적|vĩnh cửu đích|vĩnh viễn
@@ -2208,7 +2208,7 @@ window.HANHAN=`
 # 毬 | cầu | quả bóng
 격구|kích cầu|môn đánh cầu (cổ)
 # 歐 | âu | châu Âu
-구미|âu mỹ|Âu Mỹ; khẩu vị
+구미|âu mỹ|Âu Mỹ
 = 15 | 상
 # 上 | thượng | lên
 이상|dĩ thượng|trở lên|14
@@ -2226,14 +2226,14 @@ window.HANHAN=`
 상정|thượng trình|đưa ra (dự luật)
 상영|thượng ánh|chiếu (phim)
 상위|thượng vị|thứ hạng cao
-상공|thượng không|trên không; công thương
+상공|thượng không|trên không
 옥상|ốc thượng|sân thượng
 신상|thân thượng|thân thế, thông tin cá nhân
 상소문|thượng sơ văn|tấu chương
 선상|thuyền thượng|trên tàu
 최상|tối thượng|tốt nhất
 상하|thượng hạ|trên dưới
-상장|thượng trường|niêm yết; giấy khen
+상장|thượng trường|niêm yết (chứng khoán)
 상소|thượng sơ|tấu sớ (dâng lên vua)|45
 상급|thượng cấp|cấp trên
 # 象 | tượng | hình
@@ -2256,7 +2256,7 @@ window.HANHAN=`
 액상|dịch trạng|dạng lỏng|44
 증상|chứng trạng|triệu chứng|12
 상황실|trạng huống thất|phòng tình huống
-# 相 | tương | lẫn nhau
+# 相 | tương | lẫn nhau; dáng vẻ
 상담|tương đàm|tư vấn|8
 상대방|tương đối phương|đối phương, người kia|7
 상대|tương đối|đối phương, người kia|22
@@ -2265,21 +2265,21 @@ window.HANHAN=`
 상대적|tương đối đích|mang tính đối phương
 상관|tương quan|liên quan
 색상|sắc tướng|màu sắc
-실상|thực tương|thực trạng
+실상|thực tướng|thực trạng
 상당|tương đương|đáng kể, khá nhiều|22
 상담원|tương đàm viên|nhân viên tư vấn|11
-상의|tương nghị|bàn bạc; áo
-생활상|sinh hoạt tương|đời sống, sinh hoạt
+상의|tương nghị|bàn bạc
+생활상|sinh hoạt tướng|đời sống, sinh hoạt
 상관관계|tương quan quan hệ|mối tương quan|43
 상대편|tương đối tiện|phía đối phương
-위상|vị tương|vị thế
+위상|vị tướng|vị thế
 상이|tương dị|khác nhau
 상생|tương sinh|cùng có lợi
-사회상|xã hội tương|bộ mặt xã hội
+사회상|xã hội tướng|bộ mặt xã hội
 상속|tương tục|thừa kế|35
 상관성|tương quan tính|tính tương quan
 상담소|tương đàm sở|phòng tư vấn
-관상|quan tương|tướng mặt; ngắm cảnh
+관상|quan tướng|xem tướng mặt
 # 想 | tưởng | nghĩ
 예상|dự tưởng|dự đoán, dự kiến|16
 감상|cảm tưởng|cảm tưởng
@@ -2318,7 +2318,7 @@ window.HANHAN=`
 상가|thương nhai|khu cửa hàng
 상거래|thương khứ lai|buôn bán
 상표|thương tiêu|nhãn hiệu
-통상|thông thương|thông thường; thương mại
+통상|thông thương|thương mại (giữa các nước)
 상품화|thương phẩm hóa|thương mại hóa
 상업적|thương nghiệp đích|thương mại
 상공업|thương công nghiệp|công thương nghiệp
@@ -2418,12 +2418,12 @@ window.HANHAN=`
 인쇄소|ấn loát sở|xưởng in
 공공장소|công cộng trường sở|nơi công cộng
 사회연구소|xã hội nghiên cứu sở|viện nghiên cứu xã hội
-# 少 | thiểu | nhỏ
+# 少 | thiểu | ít
 감소|giảm thiểu|giảm|9
 청소년|thanh thiếu niên|thanh thiếu niên|7
-최소화|tối tiểu hóa|giảm đến mức thấp nhất|31
+최소화|tối thiểu hóa|giảm đến mức thấp nhất|31
 청소년기|thanh thiếu niên kỳ|tuổi thanh thiếu niên|23
-소수|tiểu số|thiểu số
+소수|thiểu số|thiểu số
 희소|hy thiểu|hiếm
 남녀노소|nam nữ lão thiểu|già trẻ gái trai
 다소|đa thiểu|ít nhiều
@@ -2515,9 +2515,9 @@ window.HANHAN=`
 전교|toàn hiệu|toàn trường
 전부|toàn bộ|toàn bộ
 전속력|toàn tốc lực|hết tốc lực
-전역|toàn vực|toàn khu vực; xuất ngũ
+전역|toàn vực|toàn khu vực
 전반적|toàn ban đích|mang tính toàn bộ
-전면|toàn diện|toàn diện; mặt trước
+전면|toàn diện|toàn diện
 전국적|toàn quốc đích|mang tính toàn quốc
 보전|bảo toàn|bảo tồn|43
 전력|toàn lực|toàn lực|32
@@ -2530,7 +2530,7 @@ window.HANHAN=`
 전수|truyền thụ|truyền dạy|33
 전통적|truyền thống đích|mang tính truyền thống
 전승|truyền thừa|truyền thừa, truyền lại|44
-전파|truyền bá|lan truyền; sóng điện
+전파|truyền bá|lan truyền
 유전체|di truyền thể|bộ gen
 자서전|tự tự truyền|tự truyện|18
 전염병|truyền nhiễm bệnh|bệnh truyền nhiễm
@@ -2666,7 +2666,7 @@ window.HANHAN=`
 포부|bão phụ|hoài bão
 # 府 | phủ | cơ quan
 정부|chính phủ|chính phủ|3
-# 附 | phụ | khớp
+# 附 | phụ | kèm theo, gắn vào
 부여|phụ dữ|trao cho
 부착|phụ trước|gắn, dán
 기부|ký phụ|quyên góp|17
@@ -2691,7 +2691,7 @@ window.HANHAN=`
 부과|phú khóa|áp (thuế, phạt)|43
 # 富 | phú | giàu
 풍부|phong phú|phong phú, dồi dào|14
-치부|trí phú|coi là; làm giàu
+치부|trí phú|làm giàu
 부유|phú dụ|giàu có
 부자|phú giả|người giàu
 # 副 | phó | phụ
@@ -2802,7 +2802,7 @@ window.HANHAN=`
 악성|ác tính|ác tính
 유사성|loại tự tính|điểm giống
 이성적|lý tính đích|lý trí, có lý tính
-산성|toan tính|tính axit; thành núi
+산성|toan tính|tính axit
 내구성|nại cửu tính|độ bền
 활동성|hoạt động tính|tính năng động
 투명성|thấu minh tính|tính minh bạch
@@ -2817,7 +2817,7 @@ window.HANHAN=`
 현실성|hiện thực tính|tính thực tế
 국민성|quốc dân tính|tính cách dân tộc
 진실성|chân thực tính|tính chân thật
-탄성|đàn tính|tính đàn hồi; tiếng reo
+탄성|đàn tính|tính đàn hồi
 특수성|đặc thù tính|tính đặc thù
 복잡성|phức tạp tính|tính phức tạp
 상관성|tương quan tính|tính tương quan
@@ -2930,7 +2930,7 @@ window.HANHAN=`
 이용료|lợi dụng liệu|phí sử dụng
 이해관계|lợi hại quan hệ|quan hệ lợi ích
 이자|lợi tử|tiền lãi|39
-이기적|lợi kỷ đích|mang tính ích kỷ; tiện ích
+이기적|lợi kỷ đích|mang tính ích kỷ
 이기|lợi kỷ|ích kỷ
 이득|lợi đắc|lợi, lợi ích (vật chất)|36
 이윤|lợi nhuận|lợi nhuận|38
@@ -2968,7 +2968,7 @@ window.HANHAN=`
 이성|dị tính|người khác giới|16
 이견|dị kiến|ý kiến khác, bất đồng|46
 이질성|dị chất tính|tính khác biệt
-이질|dị chất|bệnh kiết lỵ; khác loại
+이질|dị chất|khác loại, khác chất
 차이점|sai dị điểm|điểm khác
 상이|tương dị|khác nhau
 이의|dị nghị|ý kiến phản đối
@@ -3039,7 +3039,7 @@ window.HANHAN=`
 활성화|hoạt tính hóa|làm sôi động, kích hoạt|17
 문화재|văn hóa tài|di sản văn hóa|32
 진화|tiến hóa|tiến hóa, phát triển dần|35
-최소화|tối tiểu hóa|giảm đến mức thấp nhất|31
+최소화|tối thiểu hóa|giảm đến mức thấp nhất|31
 대중화|đại chúng hóa|phổ biến rộng rãi|16
 화장품|hóa trang phẩm|mỹ phẩm
 소화|tiêu hóa|tiêu hóa|22
@@ -3063,7 +3063,7 @@ window.HANHAN=`
 탄수화물|thán thủy hóa vật|tinh bột (carbohydrate)
 화석|hóa thạch|hóa thạch
 양극화|lưỡng cực hóa|phân cực
-개화|khai hóa|nở hoa; khai hóa
+개화|khai hóa|khai hóa
 자동화|tự động hóa|tự động hóa
 소화기|tiêu hóa khí|cơ quan tiêu hóa
 생활화|sinh hoạt hóa|biến thành thói quen
@@ -3128,7 +3128,7 @@ window.HANHAN=`
 수채화|thủy thái họa|tranh màu nước
 판화|bản họa|tranh khắc
 만화가|mạn họa gia|họa sĩ truyện tranh
-회화|hội họa|hội thoại; hội họa
+회화|hội họa|hội họa
 풍속화|phong tục họa|tranh phong tục
 추상화|trừu tượng họa|tranh trừu tượng
 서화|thư họa|thư họa
@@ -3209,7 +3209,7 @@ window.HANHAN=`
 관측|quan trắc|quan trắc
 경관|cảnh quan|cảnh quan|29
 관광업|quan quang nghiệp|ngành du lịch
-주관|chủ quan|chủ quan; chủ trì
+주관|chủ quan|chủ quan
 관람석|quan lãm tịch|khán đài
 인생관|nhân sinh quan|nhân sinh quan
 관념|quan niệm|quan niệm
@@ -3218,12 +3218,12 @@ window.HANHAN=`
 비관적|bi quan đích|mang tính bi quan
 직관|trực quan|trực quan
 외관|ngoại quan|bề ngoài
-역사관|lịch sử quan|bảo tàng lịch sử; sử quan
+역사관|lịch sử quan|cách nhìn về lịch sử
 관광지|quan quang địa|điểm du lịch|10
 주관적|chủ quan đích|chủ quan|37
 관람료|quan lãm liệu|phí vào xem|21
 결혼관|kết hôn quan|quan niệm hôn nhân
-관상|quan tương|tướng mặt; ngắm cảnh
+관상|quan tướng|xem tướng mặt
 # 管 | quản | cai quản
 관리|quản lý|quản lý, chăm sóc|6
 보관|bảo quản|bảo quản, cất giữ|5
@@ -3423,7 +3423,7 @@ window.HANHAN=`
 공백|không bạch|khoảng trống|46
 항공|hàng không|hàng không
 공중|không trung|trên không
-상공|thượng không|trên không; công thương
+상공|thượng không|trên không
 김포공항|kim phố không cảng|sân bay Gimpo
 공책|không sách|vở
 항공사|hàng không xã|hãng hàng không
@@ -3517,7 +3517,7 @@ window.HANHAN=`
 문화생활|văn hóa sinh hoạt|đời sống văn hóa
 전통문화|truyền thống văn hóa|văn hóa truyền thống
 출판문화|xuất bản văn hóa|văn hóa xuất bản
-# 門 | môn | ngành
+# 門 | môn | cửa; ngành
 전문가|chuyên môn gia|chuyên gia|16
 전문|chuyên môn|chuyên môn, chuyên nghiệp|15
 전문적|chuyên môn đích|chuyên môn
@@ -3528,7 +3528,7 @@ window.HANHAN=`
 회전문|hồi chuyển môn|cửa xoay
 정문|chính môn|cổng chính|1
 유리문|lưu ly môn|cửa kính
-명문|danh môn|danh tiếng (trường); câu văn hay
+명문|danh môn|danh tiếng (trường, gia tộc)
 숭례문|sùng lễ môn|cổng Sungnyemun
 가문|gia môn|gia tộc
 대문|đại môn|cổng lớn
@@ -3570,7 +3570,7 @@ window.HANHAN=`
 해수|hải thủy|nước biển
 하수구|hạ thủy câu|cống thoát nước
 수채화|thủy thái họa|tranh màu nước
-급수|cấp thủy|cấp nước; cấp bậc
+급수|cấp thủy|cấp nước
 수로|thủy lộ|kênh dẫn nước
 담수|đạm thủy|nước ngọt
 수평선|thủy bình tuyến|đường chân trời
@@ -3619,7 +3619,7 @@ window.HANHAN=`
 # 受 | thụ | nhận
 접수|tiếp thụ|tiếp nhận (hồ sơ, đăng ký), quầy lễ tân|3
 수상|thụ thưởng|nhận giải|18
-수용|thụ dung|tiếp nhận; chứa
+수용|thụ dung|tiếp nhận
 수강|thụ giảng|đăng ký học, theo học (khóa)|10
 수상자|thụ thưởng giả|người đoạt giải
 감수|cam thụ|cam chịu
@@ -3639,7 +3639,7 @@ window.HANHAN=`
 # 數 | số | số
 횟수|hồi số|số lần|16
 지수|chỉ số|chỉ số
-소수|tiểu số|thiểu số
+소수|thiểu số|thiểu số
 수학자|số học giả|nhà toán học
 수량|số lượng|số lượng
 수치|số trị|chỉ số, con số|44
@@ -3678,7 +3678,7 @@ window.HANHAN=`
 수고|thụ cao|chiều cao cây|1
 수목|thụ mộc|cây cối
 가로수|nhai lộ thụ|cây ven đường
-수액|thụ dịch|dịch truyền; nhựa cây
+수액|thụ dịch|nhựa cây
 # 殊 | thù | khác
 특수|đặc thù|đặc thù, đặc biệt|23
 수상|thù thường|đáng ngờ|18
@@ -3762,7 +3762,7 @@ window.HANHAN=`
 선도|thiện đạo|dẫn dắt
 반도체|bán đạo thể|chất bán dẫn
 지도자|chỉ đạo giả|người lãnh đạo
-# 圖 | đồ | mưu
+# 圖 | đồ | tranh vẽ; mưu tính
 의도|ý đồ|ý đồ, ý định|31
 도서관|đồ thư quán|thư viện
 시도|thí đồ|thử, cố gắng làm thử|35
@@ -3784,14 +3784,14 @@ window.HANHAN=`
 도덕|đạo đức|đạo đức
 도덕성|đạo đức tính|tính đạo đức
 도덕적|đạo đức đích|mang tính đạo đức
-차도|xa đạo|lòng đường; tiến triển bệnh
+차도|xa đạo|lòng đường
 태권도|thai quyền đạo|taekwondo
 경기도|kinh kỳ đạo|tỉnh Gyeonggi
 복도|phức đạo|hành lang
 횡단보도|hoành đoạn bộ đạo|vạch qua đường
 고속도로|cao tốc đạo lộ|đường cao tốc
 철도|thiết đạo|đường sắt
-중도|trung đạo|nửa chừng; trung dung
+중도|trung đạo|trung lập, trung dung
 적도|xích đạo|xích đạo
 도로망|đạo lộ võng|mạng lưới đường
 왕도|vương đạo|con đường chính đạo (vương đạo)
@@ -3942,7 +3942,7 @@ window.HANHAN=`
 연령|niên linh|độ tuổi|15
 연봉|niên bổng|lương năm
 연도|niên độ|năm (niên độ)
-연대|niên đại|niên đại; liên đới
+연대|niên đại|niên đại, thời kỳ
 연간|niên gian|hằng năm
 연장자|niên trưởng giả|người lớn tuổi hơn
 연대기|niên đại ký|biên niên sử
@@ -4037,7 +4037,7 @@ window.HANHAN=`
 # 願 | nguyện | mong
 지원|chí nguyện|ứng tuyển|2
 민원|dân nguyện|thủ tục, kiến nghị của dân
-자원봉사자|tự nguyện phụng sự giả|tình nguyện viên
+자원봉사자|tự nguyện phụng sĩ giả|tình nguyện viên
 지원자|chí nguyện giả|người ứng tuyển
 출원|xuất nguyện|nộp đơn (sáng chế)
 염원|niệm nguyện|mong mỏi
@@ -4073,7 +4073,7 @@ window.HANHAN=`
 # 圓 | viên | tròn
 원활|viên hoạt|trôi chảy, suôn sẻ|31
 원형|viên hình|hình tròn|31
-원통|viên đồng|hình trụ; oan ức
+원통|viên đồng|hình trụ
 # 遠 | viễn | xa
 원정|viễn chinh|thi đấu xa; viễn chinh
 = 33 | 유
@@ -4099,7 +4099,7 @@ window.HANHAN=`
 유의미|hữu ý vị|có ý nghĩa
 유명인|hữu danh nhân|người nổi tiếng
 고유어|cố hữu ngữ|từ thuần Hàn
-유독|hữu độc|có độc; riêng
+유독|hữu độc|có độc
 전유물|chuyên hữu vật|độc quyền riêng
 유무|hữu vô|có hay không|41
 소유주|sở hữu chủ|chủ sở hữu
@@ -4150,7 +4150,7 @@ window.HANHAN=`
 유물|di vật|di vật, cổ vật|34
 유산|di sản|di sản|44
 유적지|di tích địa|khu di tích
-유서|di thư|di chúc; lai lịch
+유서|di thư|di chúc
 문화유산|văn hóa di sản|di sản văn hóa
 # 喩 | dụ | ví
 비유|tỷ dụ|so sánh, ẩn dụ|22
@@ -4249,7 +4249,7 @@ window.HANHAN=`
 국보|quốc bảo|quốc bảo
 대국|đại quốc|cường quốc
 국가경찰|quốc gia cảnh sát|cảnh sát quốc gia
-# 局 | cục | ván
+# 局 | cục | cơ quan; cuộc
 결국|kết cục|rốt cuộc, cuối cùng|13
 약국|dược cục|hiệu thuốc
 우체국|bưu đệ cục|bưu điện
@@ -4295,7 +4295,7 @@ window.HANHAN=`
 보조금|bổ trợ kim|tiền trợ cấp|38
 보조|bổ trợ|phụ trợ, hỗ trợ (thêm vào)|34
 구조대|cứu trợ đội|đội cứu hộ
-일조|nhất trợ|góp phần; ánh nắng
+일조|nhất trợ|góp phần
 조장|trợ trưởng|khuyến khích (điều xấu)
 조력자|trợ lực giả|người giúp sức
 공조|cộng trợ|hợp tác
@@ -4309,9 +4309,9 @@ window.HANHAN=`
 조항|điều hạng|điều khoản
 # 操 | thao | giữ
 조심|thao tâm|cẩn thận|6
-조작|thao tác|thao tác; ngụy tạo
+조작|thao tác|thao tác
 조종|thao tung|điều khiển
-정조|tình thao|tiết hạnh; vua Jeongjo
+정조|tình thao|tình cảm cao đẹp
 조종석|thao tung tịch|buồng lái
 조업|thao nghiệp|sản xuất
 # 燥 | táo | khô
@@ -4331,7 +4331,7 @@ window.HANHAN=`
 조상|tổ thượng|tổ tiên
 선조|tiên tổ|tổ tiên|37
 # 彫 | điêu | chạm khắc
-조각|điêu khắc|điêu khắc; mảnh
+조각|điêu khắc|điêu khắc
 조각가|điêu khắc gia|nhà điêu khắc
 조각품|điêu khắc phẩm|tác phẩm điêu khắc
 # 早 | tảo | sớm
@@ -4383,7 +4383,7 @@ window.HANHAN=`
 생동감|sinh động cảm|sinh động
 생물학자|sinh vật học giả|nhà sinh học
 생육|sinh dục|sinh trưởng
-생활상|sinh hoạt tương|đời sống, sinh hoạt
+생활상|sinh hoạt tướng|đời sống, sinh hoạt
 공생|cộng sinh|cộng sinh
 실생활|thực sinh hoạt|đời sống thực
 생년월일|sinh niên nguyệt nhật|ngày tháng năm sinh|3
@@ -4650,7 +4650,7 @@ window.HANHAN=`
 의원|nghị viên|nghị sĩ|29
 건의|kiến nghị|kiến nghị
 의회|nghị hội|hội đồng
-상의|tương nghị|bàn bạc; áo
+상의|tương nghị|bàn bạc
 발의|phát nghị|đề xuất (luật, chính sách)|44
 회의장|hội nghị trường|phòng hội nghị
 협의|hiệp nghị|thỏa thuận
@@ -4924,6 +4924,7 @@ window.HANHAN=`
 신생|tân sinh|mới ra đời
 신간|tân san|sách mới
 신부|tân phụ|cô dâu
+신선|tân tiên|tươi|11
 # 信 | tín | tin
 신뢰|tín lại|sự tin cậy, lòng tin|23
 통신|thông tín|viễn thông, liên lạc|24
@@ -4946,7 +4947,7 @@ window.HANHAN=`
 신뢰성|tín lại tính|tính tin cậy
 # 神 | thần | thần
 신경|thần kinh|thần kinh|7
-신선|tân tiên|tươi|11
+신선|thần tiên|thần tiên
 정신|tinh thần|tinh thần|22
 신비|thần bí|thần bí|36
 신기|thần kỳ|kỳ lạ, thú vị
@@ -4985,7 +4986,7 @@ window.HANHAN=`
 제주|tế chủ|đảo Jeju
 주창|chủ xướng|đề xướng
 주역|chủ dịch|nhân vật chính
-주관|chủ quan|chủ quan; chủ trì
+주관|chủ quan|chủ quan
 민주주의|dân chủ chủ nghĩa|chủ nghĩa dân chủ, dân chủ|44
 주류|chủ lưu|dòng chính
 보수주의자|bảo thủ chủ nghĩa giả|người bảo thủ
@@ -5019,7 +5020,7 @@ window.HANHAN=`
 매주|mỗi chu|mỗi tuần|18
 주기적|chu kỳ đích|định kỳ
 주기|chu kỳ|chu kỳ
-주일|chu nhật|tuần; Chủ nhật
+주일|chu nhật|tuần
 # 住 | trú | ở
 주민|trú dân|cư dân|9
 주거|trú cư|nơi ở, cư trú|16
@@ -5059,7 +5060,7 @@ window.HANHAN=`
 주행|tẩu hành|chạy (xe)
 질주|tật tẩu|lao nhanh
 완주|hoàn tẩu|chạy hết chặng
-독주|độc tẩu|độc tấu; dẫn đầu một mình
+독주|độc tẩu|dẫn đầu một mình
 경주|cạnh tẩu|cuộc đua
 # 酒 | tửu | rượu
 음주|ẩm tửu|uống rượu|27
@@ -5093,7 +5094,7 @@ window.HANHAN=`
 작동|tác động|sự vận hành, hoạt động (máy)|23
 동작|động tác|động tác|12
 창작|sáng tác|sáng tác|35
-조작|thao tác|thao tác; ngụy tạo
+조작|thao tác|thao tác
 제작진|chế tác trận|ê-kíp sản xuất
 작곡가|tác khúc gia|nhà soạn nhạc|23
 제작사|chế tác xã|hãng sản xuất
@@ -5316,7 +5317,7 @@ window.HANHAN=`
 비행사|phi hành sĩ|phi công|24
 흥행|hứng hành|thành công doanh thu (phim, biểu diễn)|30
 성행|thịnh hành|thịnh hành
-선행|tiên hành|việc thiện; đi trước
+선행|tiên hành|đi trước
 대행|đại hành|làm thay
 관행|quán hành|thông lệ
 행성|hành tinh|hành tinh
@@ -5369,7 +5370,7 @@ window.HANHAN=`
 행선지|hành tiên địa|điểm đến
 우선적|ưu tiên đích|mang tính trước hết
 선착순|tiên trước thuận|ai đến trước được trước|20
-선행|tiên hành|việc thiện; đi trước
+선행|tiên hành|đi trước
 선조|tiên tổ|tổ tiên|37
 선점|tiên chiếm|chiếm trước
 선진국|tiên tiến quốc|nước phát triển|38
@@ -5420,10 +5421,11 @@ window.HANHAN=`
 신선도|tân tiên độ|độ tươi
 조선왕조실록|triều tiên vương triều thực lục|Biên niên sử triều Joseon
 선명도|tiên minh độ|độ nét
+신선|tân tiên|tươi|11
 # 膳 | thiện | cơm, quà
 선물|thiện vật|quà
-# 仙 | tiên | tươi
-신선|tân tiên|tươi|11
+# 仙 | tiên | thần tiên
+신선|thần tiên|thần tiên
 # 扇 | phiến | quạt
 선풍기|phiến phong cơ|quạt điện
 # 宣 | tuyên | tuyên bố
@@ -5697,7 +5699,7 @@ window.HANHAN=`
 식물학|thực vật học|thực vật học
 반려식물|bạn lữ thực vật|cây cảnh chăm như bạn
 식물학계|thực vật học giới|giới thực vật học
-# 息 | tức | tin
+# 息 | tức | thở; nghỉ; tin
 소식|tiêu tức|tin tức
 서식|thê tức|sinh sống (động vật)
 휴식|hưu tức|sự nghỉ ngơi|13
@@ -5712,7 +5714,7 @@ window.HANHAN=`
 # 飾 | sức | trang điểm
 장식|trang sức|trang trí, đồ trang trí|36
 장식적|trang sức đích|mang tính trang trí
-복식|phục sức|trang phục; đánh đôi
+복식|phục sức|trang phục
 장식품|trang sức phẩm|đồ trang trí
 가식|giả sức|sự giả tạo
 가식적|giả sức đích|mang tính sự giả tạo
@@ -5759,14 +5761,14 @@ window.HANHAN=`
 중소기업|trung tiểu xí nghiệp|doanh nghiệp vừa và nhỏ|34
 열중|nhiệt trung|say mê
 중저가|trung đê giá|giá trung bình thấp
-중형|trung hình|cỡ vừa; án nặng
+중형|trung hình|cỡ vừa
 중학교|trung học hiệu|trường cấp hai
 의중|ý trung|ý trong lòng
 중심지|trung tâm địa|trung tâm
 중반|trung bàn|giữa chừng
 중년|trung niên|trung niên
 중소|trung tiểu|vừa và nhỏ
-중도|trung đạo|nửa chừng; trung dung
+중도|trung đạo|trung lập, trung dung
 중산|trung sản|tầng lớp trung lưu
 중립|trung lập|trung lập|43
 중립적|trung lập đích|trung lập
@@ -5804,7 +5806,7 @@ window.HANHAN=`
 일시적|nhất thời đích|tạm thời
 일례|nhất lệ|một ví dụ
 일리|nhất lý|có lý (một phần)|33
-일조|nhất trợ|góp phần; ánh nắng
+일조|nhất trợ|góp phần
 일률|nhất luật|đồng loạt
 일률적|nhất luật đích|mang tính đồng loạt
 일각|nhất giác|một góc; một phần
@@ -5860,7 +5862,7 @@ window.HANHAN=`
 목요일|mộc diệu nhật|thứ Năm
 생일|sinh nhật|sinh nhật
 일정표|nhật trình biểu|lịch trình
-주일|chu nhật|tuần; Chủ nhật
+주일|chu nhật|tuần
 수요일|thủy diệu nhật|thứ Tư
 # 逸 | dật | lạ; nhàn
 일화|dật thoại|giai thoại
@@ -5876,7 +5878,7 @@ window.HANHAN=`
 개척|khai thác|khai phá
 개봉|khai phong|công chiếu (phim)|29
 전개|triển khai|triển khai
-개화|khai hóa|nở hoa; khai hóa
+개화|khai hóa|khai hóa
 개장|khai trường|khai trương, mở cửa
 개설|khai thiết|mở (lớp, tài khoản)|44
 개진|khai trần|trình bày
@@ -5965,7 +5967,7 @@ window.HANHAN=`
 조직력|tổ chức lực|sức mạnh tổ chức
 여력|dư lực|sức còn dư
 총력|tổng lực|toàn lực
-무력|vũ lực|vũ lực; bất lực
+무력|vũ lực|vũ lực
 잠재력|tiềm tại lực|tiềm năng|23
 생산력|sinh sản lực|sức sản xuất
 정신력|tinh thần lực|sức mạnh tinh thần
@@ -6112,7 +6114,7 @@ window.HANHAN=`
 사생활|tư sinh hoạt|đời tư|45
 식생활|thực sinh hoạt|thói quen ăn uống|17
 활기|hoạt khí|sinh khí
-생활상|sinh hoạt tương|đời sống, sinh hoạt
+생활상|sinh hoạt tướng|đời sống, sinh hoạt
 재활|tái hoạt|phục hồi chức năng
 실생활|thực sinh hoạt|đời sống thực
 생활화|sinh hoạt hóa|biến thành thói quen
@@ -6147,7 +6149,7 @@ window.HANHAN=`
 실효|thực hiệu|hiệu lực thực tế
 진실|chân thực|sự thật
 실용적|thực dụng đích|thực dụng, tiện dùng|7
-실상|thực tương|thực trạng
+실상|thực tướng|thực trạng
 현실감|hiện thực cảm|cảm giác thực
 실습|thực tập|thực tập, thực hành|34
 실효성|thực hiệu tính|tính hiệu quả thực tế
@@ -6229,7 +6231,7 @@ window.HANHAN=`
 경영인|kinh doanh nhân|nhà quản lý doanh nghiệp
 영양가|doanh dưỡng giá|giá trị dinh dưỡng
 진영|trận doanh|phe
-영리|doanh lợi|thông minh; lợi nhuận
+영리|doanh lợi|lợi nhuận
 경영주|kinh doanh chủ|chủ doanh nghiệp
 경영난|kinh doanh nan|khó khăn kinh doanh
 경영학|kinh doanh học|quản trị kinh doanh
@@ -6260,7 +6262,7 @@ window.HANHAN=`
 영웅|anh hùng|anh hùng|29
 영재|anh tài|thần đồng
 영자|anh tự|chữ tiếng Anh
-# 領 | lĩnh | lãnh
+# 領 | lĩnh | nhận; vùng cai quản
 영역|lĩnh vực|lĩnh vực, phạm vi|36
 영수증|lĩnh thu chứng|hóa đơn
 # 迎 | nghênh | đón
@@ -6272,11 +6274,11 @@ window.HANHAN=`
 영구|vĩnh cửu|vĩnh viễn, lâu dài|24
 # 泳 | vịnh | bơi
 수영장|thủy vịnh trường|bể bơi
-# 零 | linh | lẻ, nhỏ
+# 零 | linh | số không; nhỏ lẻ
 영세|linh tế|nhỏ lẻ
 영하|linh hạ|dưới 0 độ
-# 靈 | linh | linh
-영감|linh cảm|cảm hứng; ông lão
+# 靈 | linh | linh hồn
+영감|linh cảm|cảm hứng
 = 63 | 결
 # 決 | quyết | quyết
 해결|giải quyết|giải quyết|12
@@ -6345,7 +6347,7 @@ window.HANHAN=`
 연합회|liên hợp hội|liên hiệp hội
 회식|hội thực|liên hoan (công ty)|14
 사회성|xã hội tính|tính xã hội
-사회상|xã hội tương|bộ mặt xã hội
+사회상|xã hội tướng|bộ mặt xã hội
 야유회|dã du hội|buổi dã ngoại (của công ty, nhóm)|3
 사회인|xã hội nhân|người đi làm
 박람회|bác lãm hội|hội chợ, triển lãm
@@ -6371,8 +6373,8 @@ window.HANHAN=`
 후회|hậu hối|hối hận|26
 # 繪 | hội | vẽ
 회화사|hội họa sử|lịch sử hội họa
-회화|hội họa|hội thoại; hội họa
-# 懷 | hoài | ôm, nghi
+회화|hội họa|hội họa
+# 懷 | hoài | ôm trong lòng
 회의적|hoài nghi đích|hoài nghi|37
 # 灰 | hôi | tro
 회색|hôi sắc|màu xám|22
@@ -6407,7 +6409,7 @@ window.HANHAN=`
 생동감|sinh động cảm|sinh động
 만족감|mãn túc cảm|cảm giác hài lòng|37
 신뢰감|tín lại cảm|lòng tin
-영감|linh cảm|cảm hứng; ông lão
+영감|linh cảm|cảm hứng
 공감대|cộng cảm đới|sự đồng cảm chung
 소감|sở cảm|cảm tưởng, cảm nghĩ|28
 예감|dự cảm|linh cảm
@@ -6624,7 +6626,7 @@ window.HANHAN=`
 권리|quyền lợi|quyền, quyền lợi|35
 예리|nhuệ lợi|sắc bén
 승리|thắng lợi|chiến thắng
-영리|doanh lợi|thông minh; lợi nhuận
+영리|doanh lợi|lợi nhuận
 금리|kim lợi|lãi suất
 편리성|tiện lợi tính|tính tiện lợi
 불리|bất lợi|bất lợi
@@ -6900,7 +6902,7 @@ window.HANHAN=`
 단체|đoàn thể|đoàn, tập thể|10
 집단|tập đoàn|tập thể, nhóm|43
 야구단|dã cầu đoàn|đội bóng chày
-봉사단|phụng sự đoàn|đoàn tình nguyện|10
+봉사단|phụng sĩ đoàn|đoàn tình nguyện|10
 단속|đoàn thúc|kiểm soát, truy quét (vi phạm)|27
 단지|đoàn địa|khu (căn hộ)|23
 평가단|bình giá đoàn|đoàn đánh giá
@@ -7005,12 +7007,12 @@ window.HANHAN=`
 태양|thái dương|mặt trời
 # 讓 | nhượng | nhường
 양보|nhượng bộ|nhường|11
-사양|từ nhượng|từ chối; thông số kỹ thuật
+사양|từ nhượng|từ chối (khách sáo)
 # 兩 | lưỡng | hai
 양반|lưỡng ban|quý tộc yangban
 양극화|lưỡng cực hóa|phân cực
 양극|lưỡng cực|hai cực
-양자|lưỡng giả|hai bên; lượng tử
+양자|lưỡng giả|hai bên
 # 良 | lương | tốt
 양심|lương tâm|lương tâm
 양질|lương chất|chất lượng tốt
@@ -7312,7 +7314,7 @@ window.HANHAN=`
 실체|thực thể|thực thể
 자체적|tự thể đích|tự (bản thân)
 주체|chủ thể|chủ thể
-기체|khí thể|chất khí; thân máy bay
+기체|khí thể|chất khí
 항체|kháng thể|kháng thể
 정육면체|chính lục diện thể|hình lập phương
 연합체|liên hợp thể|liên minh
@@ -7430,7 +7432,7 @@ window.HANHAN=`
 명품|danh phẩm|hàng hiệu, sản phẩm danh tiếng|36
 익명|nặc danh|ẩn danh
 명함|danh hàm|danh thiếp|12
-명문|danh môn|danh tiếng (trường); câu văn hay
+명문|danh môn|danh tiếng (trường, gia tộc)
 유명무실|hữu danh vô thực|hữu danh vô thực
 유명인|hữu danh nhân|người nổi tiếng
 실명|thực danh|tên thật
@@ -7460,7 +7462,7 @@ window.HANHAN=`
 부위|bộ vị|bộ phận (cơ thể)
 수위|thủy vị|mực nước
 상위|thượng vị|thứ hạng cao
-위상|vị tương|vị thế
+위상|vị tướng|vị thế
 작위|tước vị|tước vị
 위계|vị giai|thứ bậc
 품위|phẩm vị|phẩm giá
@@ -7583,7 +7585,7 @@ window.HANHAN=`
 수병복|thủy binh phục|đồ thủy thủ
 복장|phục trang|trang phục
 운동복|vận động phục|quần áo thể thao
-복식|phục sức|trang phục; đánh đôi
+복식|phục sức|trang phục
 작업복|tác nghiệp phục|đồ lao động
 복약|phục dược|uống thuốc
 혼례복|hôn lễ phục|lễ phục cưới
@@ -7624,7 +7626,7 @@ window.HANHAN=`
 # 致 | trí | đến; gây ra
 유치|dụ trí|thu hút, kêu gọi (khách, đầu tư)|20
 일치|nhất trí|nhất trí, khớp nhau|39
-치부|trí phú|coi là; làm giàu
+치부|trí phú|làm giàu
 치명적|trí mệnh đích|chí mạng
 # 齒 | xỉ | răng
 치아|xỉ nha|răng
@@ -7800,7 +7802,7 @@ window.HANHAN=`
 영역|lĩnh vực|lĩnh vực, phạm vi|36
 구역|khu vực|khu vực|20
 유역|lưu vực|lưu vực
-전역|toàn vực|toàn khu vực; xuất ngũ
+전역|toàn vực|toàn khu vực
 # 役 | dịch | việc
 역할|dịch cát|vai trò|13
 주역|chủ dịch|nhân vật chính
@@ -7812,7 +7814,7 @@ window.HANHAN=`
 역사적|lịch sử đích|mang tính lịch sử
 역사서|lịch sử thư|sách sử
 역사학자|lịch sử học giả|nhà sử học
-역사관|lịch sử quan|bảo tàng lịch sử; sử quan
+역사관|lịch sử quan|cách nhìn về lịch sử
 역대|lịch đại|các đời
 # 譯 | dịch | dịch
 번역|phiên dịch|dịch thuật|5
@@ -7939,7 +7941,7 @@ window.HANHAN=`
 빙산|băng sơn|núi băng
 산사태|sơn sa thải|sạt lở núi, lở đất|25
 남산|nam sơn|núi Namsan
-산지|sơn địa|nơi sản xuất; vùng núi
+산지|sơn địa|vùng núi
 등산로|đăng sơn lộ|đường leo núi|4
 화산|hỏa sơn|núi lửa|42
 설산|tuyết sơn|núi tuyết
@@ -7964,7 +7966,7 @@ window.HANHAN=`
 산소|toan tố|ô-xy|24
 유산균|nhũ toan khuẩn|lợi khuẩn
 이산화탄소|nhị toan hóa thán tố|khí CO₂
-산성|toan tính|tính axit; thành núi
+산성|toan tính|tính axit
 = 94 | 매
 # 賣 | mại | bán
 판매|phán mại|việc bán, bán hàng|3
@@ -8220,7 +8222,7 @@ window.HANHAN=`
 통신비|thông tín phí|cước viễn thông
 교통안전|giao thông an toàn|an toàn giao thông
 교통비|giao thông phí|phí đi lại|15
-통상|thông thương|thông thường; thương mại
+통상|thông thương|thương mại (giữa các nước)
 통장|thông trướng|sổ tài khoản ngân hàng|39
 융통|dung thông|xoay xở
 융통성|dung thông tính|tính linh hoạt
@@ -8253,7 +8255,7 @@ window.HANHAN=`
 # 筒 | đồng | ống
 필통|bút đồng|hộp bút
 우체통|bưu đệ đồng|hòm thư
-원통|viên đồng|hình trụ; oan ức
+원통|viên đồng|hình trụ
 # 洞 | động | hang; phường
 통찰|động sát|sự thấu hiểu
 = 100 | 표
@@ -8282,7 +8284,7 @@ window.HANHAN=`
 목표물|mục tiêu vật|mục tiêu
 표준어|tiêu chuẩn ngữ|tiếng chuẩn
 상표|thương tiêu|nhãn hiệu
-표지판|tiêu thức bản|biển báo
+표지판|tiêu chí bản|biển báo
 # 票 | phiếu | phiếu
 기차표|khí xa phiếu|vé tàu
 투표|đầu phiếu|bỏ phiếu|18
@@ -8309,9 +8311,9 @@ window.HANHAN=`
 내용물|nội dung vật|phần ruột, đồ bên trong
 기내|cơ nội|trong máy bay
 기내식|cơ nội thực|suất ăn trên máy bay
-내장|nội tạng|nội tạng; gắn sẵn bên trong
+내장|nội tạng|nội tạng
 내신|nội thân|điểm học bạ
-장내|trường nội|trong hội trường; trong ruột
+장내|trường nội|trong hội trường
 안내소|án nội sở|quầy hướng dẫn
 내적|nội đích|bên trong, nội tại
 # 來 | lai | đến
@@ -8389,7 +8391,7 @@ window.HANHAN=`
 간판|khán bản|biển hiệu|10
 빙판|băng bản|mặt băng
 칠판|tất bản|bảng đen
-표지판|tiêu thức bản|biển báo
+표지판|tiêu chí bản|biển báo
 # 版 | bản | bản in
 출판|xuất bản|xuất bản|16
 한정판|hạn định bản|phiên bản giới hạn
@@ -8468,7 +8470,7 @@ window.HANHAN=`
 비밀번호|bí mật phiên hiệu|mật khẩu|1
 암호|ám hiệu|mật mã
 청신호|thanh tín hiệu|đèn xanh, dấu hiệu tốt|30
-구호|khẩu hiệu|khẩu hiệu; cứu trợ
+구호|khẩu hiệu|khẩu hiệu
 암호화|ám hiệu hóa|mã hóa
 # 呼 | hô | gọi
 호응|hô ứng|sự hưởng ứng|23
@@ -8550,7 +8552,7 @@ window.HANHAN=`
 무해|vô hại|vô hại
 무채색|vô thái sắc|màu trung tính (đen trắng xám)
 허무|hư vô|vô nghĩa
-무사|vô sự|võ sĩ; bình an
+무사|vô sự|bình an, vô sự
 무기물|vô cơ vật|chất vô cơ
 무취|vô xú|không mùi
 무언극|vô ngôn kịch|kịch câm
@@ -8574,7 +8576,7 @@ window.HANHAN=`
 무기|vũ khí|vũ khí|24
 무장|vũ trang|vũ trang
 무예|vũ nghệ|võ nghệ
-무력|vũ lực|vũ lực; bất lực
+무력|vũ lực|vũ lực
 비무장지대|phi vũ trang địa đới|khu phi quân sự
 # 貿 | mậu | buôn
 무역|mậu dịch|thương mại, mậu dịch|35
@@ -8678,8 +8680,8 @@ window.HANHAN=`
 미풍양속|mỹ phong lương tục|thuần phong mỹ tục
 미용|mỹ dung|làm đẹp
 미식가|mỹ thực gia|người sành ăn
-미제|mỹ chế|hàng Mỹ; chưa giải quyết
-구미|âu mỹ|Âu Mỹ; khẩu vị
+미제|mỹ chế|hàng Mỹ
+구미|âu mỹ|Âu Mỹ
 # 未 | vị | chưa
 미래|vị lai|tương lai|11
 미안|vị an|xin lỗi, áy náy
@@ -8843,7 +8845,7 @@ window.HANHAN=`
 갈증|khát chứng|cơn khát
 비만증|phì mãn chứng|bệnh béo phì
 불면증|bất miên chứng|chứng mất ngủ|34
-염증|viêm chứng|viêm; chán ngán
+염증|viêm chứng|viêm
 # 贈 | tặng | tặng
 기증|ký tặng|hiến tặng|30
 # 蒸 | chưng | hơi nước
@@ -8859,7 +8861,7 @@ window.HANHAN=`
 시절|thời tiết|thời, thuở|26
 명절|danh tiết|ngày lễ tết
 사계절|tứ quý tiết|bốn mùa|26
-사절|sử tiết|từ chối; sứ giả
+사절|sử tiết|sứ giả, phái viên
 절제|tiết chế|tiết chế
 계절적|quý tiết đích|mang tính mùa
 환절기|hoán tiết kỳ|thời điểm giao mùa
@@ -8909,7 +8911,7 @@ window.HANHAN=`
 일변도|nhất biên đảo|nghiêng hẳn về một phía
 # 辯 | biện | biện luận
 대변|đại biện|phát ngôn thay
-# 便 | tiện | phía
+# 便 | tiện | đại tiện, tiểu tiện
 변소|tiện sở|nhà vệ sinh
 = 117 | 모
 # 模 | mô | khuôn
@@ -9033,7 +9035,7 @@ window.HANHAN=`
 미풍양속|mỹ phong lương tục|thuần phong mỹ tục
 민속|dân tục|dân gian
 풍속화|phong tục họa|tranh phong tục
-풍속|phong tục|phong tục; tốc độ gió
+풍속|phong tục|phong tục
 = 121 | 금
 # 金 | kim | tiền
 세금|thuế kim|thuế|16
@@ -9135,7 +9137,7 @@ window.HANHAN=`
 최근|tối cận|gần đây|8
 최대|tối đại|tối đa, lớn nhất|10
 최소|tối tiểu|tối thiểu
-최소화|tối tiểu hóa|giảm đến mức thấp nhất|31
+최소화|tối thiểu hóa|giảm đến mức thấp nhất|31
 최고|tối cao|tốt nhất, cao nhất|7
 최초|tối sơ|đầu tiên|43
 최대한|tối đại hạn|tối đa|24
@@ -9216,7 +9218,7 @@ window.HANHAN=`
 엽서|diệp thư|bưu thiếp
 서당|thư đường|trường làng
 장서|tàng thư|sách sưu tập
-유서|di thư|di chúc; lai lịch
+유서|di thư|di chúc
 고서|cổ thư|sách cổ
 저서|trứ thư|sách (của tác giả)
 고지서|cáo tri thư|giấy báo (phí)
@@ -9313,7 +9315,7 @@ window.HANHAN=`
 시각|thời khắc|thời điểm|30
 암각화|nham khắc họa|tranh khắc đá
 지각|trì khắc|đi muộn
-조각|điêu khắc|điêu khắc; mảnh
+조각|điêu khắc|điêu khắc
 부각|phù khắc|làm nổi bật|34
 심각성|thâm khắc tính|tính nghiêm trọng
 각박|khắc bạc|khắc nghiệt
@@ -9348,7 +9350,7 @@ window.HANHAN=`
 정삼각형|chính tam giác hình|tam giác đều
 대각선|đối giác tuyến|đường chéo
 삼각|tam giác|tam giác
-사각|tử giác|góc khuất; bốn góc
+사각|tử giác|góc khuất
 다각화|đa giác hóa|đa dạng hóa
 다각적|đa giác đích|nhiều mặt
 사각지대|tử giác địa đới|vùng điểm mù
@@ -9582,7 +9584,7 @@ window.HANHAN=`
 화목|hòa mục|hòa thuận
 친목|thân mục|gắn kết, thân thiện
 = 139 | 약
-# 約 | ước | rút gọn
+# 約 | ước | hẹn; rút gọn
 예약|dự ước|đặt trước
 절약|tiết ước|tiết kiệm (năng lượng, tiền)|8
 약속|ước thúc|lời hứa, cuộc hẹn
@@ -9681,7 +9683,7 @@ window.HANHAN=`
 기차역|khí xa dịch|ga tàu
 열차|liệt xa|đoàn tàu, tàu hỏa|12
 기차표|khí xa phiếu|vé tàu
-차도|xa đạo|lòng đường; tiến triển bệnh
+차도|xa đạo|lòng đường
 차선|xa tuyến|vạch kẻ đường
 정차|đình xa|dừng xe/tàu
 승용차|thừa dụng xa|xe con (ô tô chở người)|17
@@ -9751,7 +9753,7 @@ window.HANHAN=`
 외국어|ngoại quốc ngữ|ngoại ngữ
 자외선|tử ngoại tuyến|tia tử ngoại (tia UV)|31
 국내외|quốc nội ngoại|trong và ngoài nước
-외적|ngoại đích|bên ngoài; giặc ngoại xâm
+외적|ngoại đích|bên ngoài
 사외|xã ngoại|ngoài công ty
 이외|dĩ ngoại|ngoài ra
 외식|ngoại thực|ăn ngoài
@@ -9847,7 +9849,7 @@ window.HANHAN=`
 견제|khiên chế|kiềm chế
 견인|khiên dẫn|kéo (xe)
 = 149 | 편
-# 便 | tiện | phía
+# 便 | tiện | tiện lợi; phía
 불편|bất tiện|sự bất tiện
 편안|tiện an|thoải mái, dễ chịu, bình an|2
 편리|tiện lợi|tiện lợi
@@ -9885,7 +9887,7 @@ window.HANHAN=`
 = 150 | 불
 # 不 | bất | không
 불편|bất tiện|sự bất tiện
-불구|bất câu|bất chấp; tàn tật
+불구|bất câu|bất chấp
 불만|bất mãn|sự bất mãn, không hài lòng|23
 불안|bất an|bất an
 불과|bất quá|chỉ, chẳng qua (là)|22
@@ -9932,7 +9934,7 @@ window.HANHAN=`
 소형|tiểu hình|cỡ nhỏ|16
 체형|thể hình|dáng người
 모형|mô hình|mô hình|34
-중형|trung hình|cỡ vừa; án nặng
+중형|trung hình|cỡ vừa
 전형적|điển hình đích|mang tính điển hình
 전형|điển hình|điển hình
 # 衡 | hành | cân
@@ -9969,7 +9971,7 @@ window.HANHAN=`
 도면|đồ diện|bản vẽ
 평면|bình diện|mặt phẳng
 벽면|bích diện|mặt tường
-전면|toàn diện|toàn diện; mặt trước
+전면|toàn diện|toàn diện
 지표면|địa biểu diện|bề mặt trái đất
 면접시험|diện tiếp thí nghiệm|thi phỏng vấn
 정면|chính diện|chính diện
@@ -10143,7 +10145,7 @@ window.HANHAN=`
 생태|sinh thái|sinh thái|25
 생태학자|sinh thái học giả|nhà sinh thái học
 실태|thực thái|thực trạng
-사태|sự thái|tình hình; sạt lở
+사태|sự thái|tình hình, sự việc
 행태|hành thái|hành vi
 세태|thế thái|thế thái
 형태적|hình thái đích|mang tính hình thái
@@ -10192,14 +10194,14 @@ window.HANHAN=`
 # 獨 | độc | riêng
 독특|độc đặc|độc đáo|23
 독립|độc lập|độc lập|27
-독창|độc xướng|đơn ca; độc đáo
+독창|độc xướng|đơn ca
 독창적|độc sáng đích|độc đáo, sáng tạo riêng|35
 독점|độc chiếm|độc quyền
 독신|độc thân|độc thân
 단독|đơn độc|đơn độc, riêng
 독일|độc dật|nước Đức
 독립적|độc lập đích|mang tính độc lập
-독주|độc tẩu|độc tấu; dẫn đầu một mình
+독주|độc tẩu|dẫn đầu một mình
 고독|cô độc|cô độc|35
 독창성|độc sáng tính|tính sáng tạo độc đáo
 독점적|độc chiếm đích|mang tính độc quyền
@@ -10219,7 +10221,7 @@ window.HANHAN=`
 독성|độc tính|độc tính
 혹독|khốc độc|khắc nghiệt
 소독약|tiêu độc dược|thuốc khử trùng
-유독|hữu độc|có độc; riêng
+유독|hữu độc|có độc
 장독|trượng độc|vại tương
 독감|độc cảm|cúm
 = 162 | 책
@@ -10342,7 +10344,7 @@ window.HANHAN=`
 지급|chi cấp|chi trả, cấp
 월급|nguyệt cấp|lương tháng|15
 급여|cấp dữ|tiền lương
-급수|cấp thủy|cấp nước; cấp bậc
+급수|cấp thủy|cấp nước
 공급원|cung cấp nguyên|nguồn cung
 승급|thăng cấp|thăng cấp
 공급량|cung cấp lượng|lượng cung cấp
@@ -10605,7 +10607,7 @@ window.HANHAN=`
 동질|đồng chất|đồng chất
 동질성|đồng chất tính|tính đồng nhất
 이질성|dị chất tính|tính khác biệt
-이질|dị chất|bệnh kiết lỵ; khác loại
+이질|dị chất|khác loại, khác chất
 물질적|vật chất đích|mang tính vật chất
 자질|tư chất|tố chất
 지질|địa chất|địa chất
@@ -10678,7 +10680,7 @@ window.HANHAN=`
 파동|ba động|làn sóng; biến động
 한파|hàn ba|rét đậm
 # 播 | bá | gieo
-전파|truyền bá|lan truyền; sóng điện
+전파|truyền bá|lan truyền
 = 182 | 처
 # 處 | xử | xử
 처리|xử lý|xử lý|8
@@ -10735,7 +10737,7 @@ window.HANHAN=`
 만년|vãn niên|tuổi già
 다년간|đa niên gian|nhiều năm
 = 185 | 착
-# 着 | trước | chạm
+# 着 | trước | đến; dính; mặc
 도착|đáo trước|đến nơi
 부착|phụ trước|gắn, dán
 정착|định trước|định cư
@@ -10989,7 +10991,7 @@ window.HANHAN=`
 창작자|sáng tác giả|người sáng tác
 창의력|sáng ý lực|khả năng sáng tạo
 # 唱 | xướng | hát
-독창|độc xướng|đơn ca; độc đáo
+독창|độc xướng|đơn ca
 주창|chủ xướng|đề xướng
 합창단|hợp xướng đoàn|dàn hợp xướng
 합창|hợp xướng|hợp xướng
@@ -11048,7 +11050,7 @@ window.HANHAN=`
 액정|dịch tinh|màn hình tinh thể lỏng
 용액|dung dịch|dung dịch
 혈액|huyết dịch|máu
-수액|thụ dịch|dịch truyền; nhựa cây
+수액|thụ dịch|nhựa cây
 = 199 | 광
 # 光 | quang | ánh
 태양광|thái dương quang|ánh sáng mặt trời
@@ -11663,7 +11665,7 @@ window.HANHAN=`
 풍경화|phong cảnh họa|tranh phong cảnh
 미풍양속|mỹ phong lương tục|thuần phong mỹ tục
 풍속화|phong tục họa|tranh phong tục
-풍속|phong tục|phong tục; tốc độ gió
+풍속|phong tục|phong tục
 돌풍|đột phong|gió giật
 소풍|tiêu phong|dã ngoại
 풍미|phong vị|hương vị
@@ -11902,7 +11904,7 @@ window.HANHAN=`
 염원|niệm nguyện|mong mỏi
 # 炎 | viêm | nóng
 충수염|trùng thùy viêm|viêm ruột thừa
-염증|viêm chứng|viêm; chán ngán
+염증|viêm chứng|viêm
 폭염|bạo viêm|nắng nóng gay gắt|20
 # 鹽 | diêm | muối
 염전|diêm điền|ruộng muối
@@ -11916,7 +11918,7 @@ window.HANHAN=`
 진범|chân phạm|thủ phạm thật
 범죄인|phạm tội nhân|tội phạm
 주범|chủ phạm|thủ phạm chính
-사범|sự phạm|thầy dạy (võ); phạm tội
+사범|sự phạm|phạm tội, người phạm tội
 흉악범|hung ác phạm|tội phạm hung ác
 방범|phòng phạm|phòng chống tội phạm
 범죄자|phạm tội giả|tội phạm
@@ -12109,10 +12111,10 @@ window.HANHAN=`
 낙타|lạc đà|lạc đà
 = 260 | 봉
 # 奉 | phụng | dâng, phụng
-봉사|phụng sự|phục vụ, tình nguyện|2
-봉사단|phụng sự đoàn|đoàn tình nguyện|10
-자원봉사자|tự nguyện phụng sự giả|tình nguyện viên
-봉사자|phụng sự giả|tình nguyện viên
+봉사|phụng sĩ|phục vụ, tình nguyện|2
+봉사단|phụng sĩ đoàn|đoàn tình nguyện|10
+자원봉사자|tự nguyện phụng sĩ giả|tình nguyện viên
+봉사자|phụng sĩ giả|tình nguyện viên
 신봉자|tín phụng giả|người tin theo
 # 俸 | bổng | lương
 연봉|niên bổng|lương năm
@@ -12215,7 +12217,7 @@ window.HANHAN=`
 고령|cao linh|cao tuổi
 고령자|cao linh giả|người cao tuổi
 노령|lão linh|tuổi già
-# 領 | lĩnh | lãnh
+# 領 | lĩnh | nhận; vùng cai quản
 수령|thụ lĩnh|nhận
 점령|chiếm lĩnh|chiếm đóng
 수령액|thụ lĩnh ngạch|số tiền nhận
@@ -12300,8 +12302,6 @@ window.HANHAN=`
 유혹|dụ hoặc|cám dỗ|35
 의혹|nghi hoặc|nghi vấn
 = 275 | 좌
-# 坐 | tọa | ngồi
-좌석|tọa tịch|chỗ ngồi|19
 # 挫 | tỏa | bẻ
 좌절|tỏa chiết|thất bại, nản lòng|36
 좌절감|tỏa chiết cảm|cảm giác thất vọng
@@ -12309,6 +12309,7 @@ window.HANHAN=`
 좌우|tả hữu|trái phải|42
 # 座 | tọa | chỗ ngồi
 강좌|giảng tọa|khóa giảng
+좌석|tọa tịch|chỗ ngồi|19
 = 276 | 아
 # 兒 | nhi | trẻ
 육아|dục nhi|nuôi dạy con|16
@@ -12388,7 +12389,7 @@ window.HANHAN=`
 탄소|thán tố|carbon
 이산화탄소|nhị toan hóa thán tố|khí CO₂
 # 彈 | đàn | bật, đạn
-탄성|đàn tính|tính đàn hồi; tiếng reo
+탄성|đàn tính|tính đàn hồi
 = 284 | 랑
 # 廊 | lang | hành lang
 사랑|xá lang|tình yêu
@@ -12605,7 +12606,7 @@ window.HANHAN=`
 찬성|tán thành|tán thành
 찬반|tán phản|tán thành và phản đối
 # 讚 | tán | khen
-칭찬|xứng tán|lời khen|6
+칭찬|xưng tán|lời khen|6
 # 纂 | toản | gom, biên soạn
 편찬|biên toản|biên soạn|33
 # 饌 | soạn | món ăn
@@ -12624,7 +12625,7 @@ window.HANHAN=`
 낙타|lạc đà|lạc đà
 = 309 | 폐
 # 廢 | phế | bỏ
-폐지|phế chỉ|bãi bỏ; giấy vụn
+폐지|phế chỉ|bãi bỏ
 폐기|phế khí|hủy bỏ
 폐교|phế hiệu|trường bị đóng
 # 閉 | bế | đóng
@@ -12829,10 +12830,10 @@ window.HANHAN=`
 # 沃 | ốc | màu mỡ
 비옥|phì ốc|màu mỡ
 = 337 | 칭
-# 稱 | xứng | cân
-칭찬|xứng tán|lời khen|6
+# 稱 | xưng | gọi; cân xứng
+칭찬|xưng tán|lời khen|6
 대칭|đối xứng|đối xứng|46
-지칭|chỉ xứng|gọi tên
+지칭|chỉ xưng|gọi tên
 대칭적|đối xứng đích|mang tính đối xứng
 호칭|hô xưng|cách xưng hô
 = 338 | 낭
