@@ -1576,7 +1576,7 @@ window.TWORDS=`
 건조하다 | can táo | khô, hanh khô
 고도 | cao độ | độ cao (so với mặt đất)
 조리하다 | điều lý | nấu, chế biến (thức ăn)
-냉동 | lãnh đống | đông lạnh | ↔ 해동 (rã đông)
+냉동 | lãnh đông | đông lạnh | ↔ 해동 (rã đông)
 데우다 |  | hâm nóng
 적합하다 | thích hợp | thích hợp, phù hợp | = 알맞다
 유도하다 | dụ đạo | dẫn dắt, khuyến khích (làm gì)

@@ -4598,10 +4598,10 @@ window.HANHAN=`
 동화|đồng thoại|truyện cổ tích
 아동|nhi đồng|trẻ em, nhi đồng|39
 동심|đồng tâm|lòng trẻ thơ
-# 凍 | đống | đông cứng
-냉동|lãnh đống|đông lạnh|32
-동결|đống kết|đóng băng
-동토|đống thổ|đất đóng băng
+# 凍 | đông | đông cứng
+냉동|lãnh đông|đông lạnh|32
+동결|đông kết|đóng băng
+동토|đông thổ|đất đóng băng
 # 憧 | sung | mong mỏi
 동경|sung cảnh|khao khát
 # 冬 | đông | mùa đông
@@ -6303,7 +6303,7 @@ window.HANHAN=`
 결혼식|kết hôn thức|lễ cưới
 체결|đế kết|ký kết
 결말|kết mạt|kết cục
-동결|đống kết|đóng băng
+동결|đông kết|đóng băng
 결과적|kết quả đích|mang tính kết quả
 결실|kết thực|kết quả, thành quả
 결집|kết tập|tập hợp lại
@@ -11783,7 +11783,7 @@ window.HANHAN=`
 국토|quốc thổ|lãnh thổ, đất nước|45
 토목|thổ mộc|xây dựng công trình
 초토|tiêu thổ|đất cháy trụi
-동토|đống thổ|đất đóng băng
+동토|đông thổ|đất đóng băng
 # 吐 | thổ | nói ra
 토로|thổ lộ|giãi bày|44
 = 237 | 죄
@@ -12431,7 +12431,7 @@ window.HANHAN=`
 # 冷 | lãnh | lạnh
 냉장고|lãnh tàng khố|tủ lạnh
 냉혹|lãnh khốc|lạnh lùng tàn nhẫn
-냉동|lãnh đống|đông lạnh|32
+냉동|lãnh đông|đông lạnh|32
 냉각|lãnh khước|làm lạnh, làm nguội|42
 냉방|lãnh phòng|điều hòa (làm mát)
 냉정|lãnh tĩnh|lạnh lùng

@@ -5057,7 +5057,7 @@ IT 회사 |  | công ty công nghệ thông tin
 건 | kiện | vụ (đơn vị đếm)
 현금인출기 | hiện kim dẫn xuất cơ | máy rút tiền
 취사 행위 | xuy sự hành vi | việc nấu nướng (ngoài trời)
-건조하다 | càn táo | khô hanh
+건조하다 | can táo | khô hanh
 곳곳 |  | khắp nơi
 담배꽁초 |  | đầu mẩu thuốc lá
 우려되다 | ưu lự | bị lo ngại
