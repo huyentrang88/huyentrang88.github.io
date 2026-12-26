@@ -568,7 +568,10 @@ const docM=b=>{const A=[],D={};let m;for(const d of window.NPT[b].trim().split('
   if(d.startsWith('= ')){const n=+c[0];D[n]=(D[n]||0)+1;m={b,n,id:n+'-'+D[n],t:c[1],m:c[2],h:[],bg:[],c:[],s:[]};A.push(m)}
   else if(d.startsWith(': '))m.h.push(d.slice(2));else if(d.startsWith('+ '))m.bg.push(c);else if(d.startsWith('! '))m.c.push(d.slice(2));
   else{const[k,v,g,x,w]=d.split(' | '),ds=k.match(/\[(.*?)\]/)[1].split('/');m.s.push({k:k.replace(/\[.*?\]/,ds[0]),c:k.replace(/\[.*?\]/,'_'),v,g,ds,x:x.split(' / '),w:w?w.split('; ').map(a=>a.split(': ')):0})}}
-  for(const m of A)for(const s of m.s)s.p=doan(s);NPB[b]=A};
+  for(const m of A){for(const s of m.s)s.p=doan(s);chiaC(m)}NPB[b]=A};
+/* chia câu của mẫu: m.L để dành cho tab Luyện câu (2 hoặc 3 câu, viết được cả câu), m.N cho tab Ngữ pháp. Hai tab không dùng chung câu nào.
+   Lấy từ cuối lên, ưu tiên câu có đuôi mà tab Ngữ pháp vẫn còn câu khác cùng đuôi, để ở đó học đủ các dạng */
+function chiaC(m){const d=s=>s.ds[0].slice(-2),N=[...m.s],L=[];for(let k=m.s.length>5?3:2;k;k--){const G=N.filter(gheM).reverse(),x=G.find(s=>N.filter(z=>d(z)===d(s)).length>1)||G[0];if(!x)break;L.unshift(x);N.splice(N.indexOf(x),1)}m.L=L;m.N=N}
 const napM=B=>Promise.all(B.map(b=>NPB[b]?0:taiM[b]??=nap(NPF[b][0]).then(()=>docM(b)).catch(x=>{delete taiM[b];throw x})));
 const mauO=([b,id])=>NPB[b].find(m=>m.id===id),theM=m=>srs['g-'+m.b]?.[m.id],hocMn=b=>Object.keys(srs['g-'+b]||{}).length;
 const dueM=()=>{const b=book()?.id;return Object.entries(srs['g-'+b]||{}).filter(([,c])=>c.due<=Date.now()).map(([id,c])=>[b,id,c.due]).sort((a,b)=>a[2]-b[2])}; // chỉ lớp đang học
@@ -576,7 +579,7 @@ const mucM=c=>{const m=muc(c);return m===3&&!c.g?2:m};
 const kemM=b=>Object.entries(srs['g-'+b]||{}).filter(([,c])=>!c.iv||c.ef<2.35).map(([id])=>[b,id]);
 const ab=s=>s.replace(/ B: /,'<br>B: ');
 /* cách dùng, bảng ghép đuôi, chú ý */
-const mauH=(m,v)=>`${m.h.map(x=>`<p>${esc(x)}</p>`).join('')}${m.bg.length?`<table class="mbg"><thead><tr><th>Trường hợp</th><th>Gắn</th><th>Ví dụ</th></tr></thead><tbody>${m.bg.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td lang="ko">${esc(b)}</td><td lang="ko">${esc(c)}</td></tr>`).join('')}</tbody></table>`:''}${m.c.map(x=>`<p class="cy">${esc(x)}</p>`).join('')}${v?`<h4>Câu mẫu</h4>${m.s.slice(0,4).map(s=>`<div class="gex"><p>${ab(ko(s.k))}<span class="mute">${esc(s.v).replace(/ B: /,'<br>B: ')}</span></p>${spk(s.k)}</div>`).join('')}`:''}`;
+const mauH=(m,v)=>`${m.h.map(x=>`<p>${esc(x)}</p>`).join('')}${m.bg.length?`<table class="mbg"><thead><tr><th>Trường hợp</th><th>Gắn</th><th>Ví dụ</th></tr></thead><tbody>${m.bg.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td lang="ko">${esc(b)}</td><td lang="ko">${esc(c)}</td></tr>`).join('')}</tbody></table>`:''}${m.c.map(x=>`<p class="cy">${esc(x)}</p>`).join('')}${v?`<h4>Câu mẫu</h4>${m.N.slice(0,4).map(s=>`<div class="gex"><p>${ab(ko(s.k))}<span class="mute">${esc(s.v).replace(/ B: /,'<br>B: ')}</span></p>${spk(s.k)}</div>`).join('')}`:''}`;
 /* ---- câu hỏi. Tab Ngữ pháp: cd chọn dạng đúng, cm chọn mẫu hợp nghĩa, dien tự viết phần còn thiếu.
    Tab Luyện câu: cau ghép cả câu (ng: nghe rồi ghép), ca tự viết cả câu; không báo trước dùng mẫu nào ---- */
 const gheM=s=>{const n=tok(s.p.k[0]).length;return n>1&&n<9&&!/[:()\/~]/.test(s.p.k[0])};
@@ -592,32 +595,34 @@ function mkM(t,m,s,o={}){const D=t==='cm'?mauGan(m):0;if(D&&D.length<2)t='cd';if
     if(t==='cau'){const E=s.ds.flatMap(tok),x=[...new Set(s.x.flatMap(tok))].filter(c=>!w.includes(c)&&!E.includes(c));q.b=shuf([...w,...shuf(x).slice(0,2)])}}
   return q}
 /* câu vừa hỏi thì lượt sau hỏi câu khác trước */
-const vuaH=[],xaoM=m=>{const a=shuf(m.s);return[...a.filter(s=>!vuaH.includes(s.k)),...a.filter(s=>vuaH.includes(s.k))]},nhoH=Q=>{for(const q of Q)if(q.y)vuaH.push(q.K||q.k);vuaH.splice(0,vuaH.length-60)};
+const vuaH=[],xaoM=(m,t)=>{const a=shuf(/^ca/.test(t)&&m.L.length?m.L:m.N);return[...a.filter(s=>!vuaH.includes(s.k)),...a.filter(s=>vuaH.includes(s.k))]},nhoH=Q=>{for(const q of Q)if(q.y)vuaH.push(q.K||q.k);vuaH.splice(0,vuaH.length-60)};
 /* từ của bài sau lỡ có trong câu: ghi nghĩa ngay dưới câu; từ của bài này và bài trước coi như đã biết. Từ nằm trong chỗ phải tự viết thì để khi xem gợi ý */
 const daT=k=>Object.keys(srs).some(l=>!l.startsWith('g-')&&srs[l][k]),tenR=k=>[...new Set(k.match(/김민준|박준영|흐엉|히엔|소피|지훈|티엡|민수|민재|정우|유진|영민|영수|서영|지수|영미|상철|현우|뚜안|수진|민준|지은|호치민|붕따우|하노이|제주도|한마음|(?:지원|마이|란|화)(?= 씨)|남(?=입니다)|경주(?=[는에])/g)||[])],
   tuM=q=>{if(q.t==='ca'&&!P.st){const t=tenR(q.k).join(' · ');if(!q.sua)return t?`<p class="goi tuM"><span>Tên riêng: ${ko(t)}</span></p>`:''}const W=(q.w||[]).filter(([k])=>!daT(k)&&(!go1(q)||q.gy||P.st||![q.g,...q.ds].some(s=>k.split(' ').some(w=>s.includes(w.length>1?w.replace(/다$/,''):w)))));return W.length?`<p class="goi tuM"><span>Từ chưa học:</span>${W.map(([k,v])=>`<span>${ko(k)} ${esc(v)}</span>`).join('')}</p>`:''};
 const gthM=m=>({t:'mau',y:[m.b,m.id],d:m.t,m:m.m});
-/* tab Ngữ pháp, một mẫu: xem cách dùng, chọn dạng 3 câu, chọn mẫu 2 câu, tự viết 4 câu, xen 2 mẫu cũ */
-function qsMau(m){const S=xaoM(m),f=i=>S[i%S.length],cu=shuf(NPB[m.b].filter(x=>x!==m&&theM(x))).sort((a,b)=>(theM(a).due>Date.now())-(theM(b).due>Date.now())).slice(0,2).map(x=>mkM(muc(theM(x))>1?'dien':'cm',x,xaoM(x)[0],{cu:1})),V=mauGan(m).length>1;
-  return[gthM(m),...[0,1,2].map(i=>mkM('cd',m,f(i))),...cu.slice(0,1),...(V?[mkM('cm',m,f(3)),mkM('cm',m,f(4))]:[]),...cu.slice(1),...shuf([3,4,5,6].map(f)).map(s=>mkM('dien',m,s))]}
-/* tab Luyện câu, một bài: cứ 3 câu một nhóm, ghép cả nhóm rồi tự viết lại cả nhóm; cuối cùng nghe rồi ghép và viết câu của bài trước */
-function qsCau(b,n){const M=shuf(NPB[b].filter(m=>m.n===n)),A=[];for(let i=0;i<(M.length<4?2:1);i++)for(const m of i?shuf(M):M){const z=xaoM(m).find(z=>gheM(z)&&!A.some(a=>a[1].p.k[0]===z.p.k[0]));if(z)A.push([m,z])}
-  const Q=[],gt=new Set();for(let i=0;i<A.length;i+=3){let g=A.slice(i,i+3);if(A.length-i===4)g=A.slice(i,i+4);for(const[m]of g)if(!theM(m)&&!gt.has(m)){gt.add(m);Q.push(gthM(m))}Q.push(...g.map(([m,s])=>mkM('cau',m,s)),...xaoL(g).map(([m,s])=>mkM('ca',m,s)));if(g.length>3)i++}
-  if(hasKo())Q.push(...shuf(A).slice(0,2).map(([m,s])=>mkM('cau',m,s,{ng:1})));
-  const cu=shuf(NPB[b].filter(m=>m.n<n&&theM(m))).sort((a,b)=>theM(a).due-theM(b).due).slice(0,2);Q.push(...cu.map(m=>mkM(theM(m).g?'ca':'cau',m,xaoM(m).find(gheM)||m.s[0],{cu:1})));return Q}
+/* tab Ngữ pháp, một mẫu: xem cách dùng, chọn dạng 3 câu, chọn mẫu 2 câu, tự viết phần còn thiếu 3–4 câu, xen 2 mẫu cũ. Câu nào hỏi lâu nhất thì điền trước */
+function qsMau(m){const S=xaoM(m),f=i=>S[i%S.length],V=mauGan(m).length>1?2:0,cu=shuf(NPB[m.b].filter(x=>x!==m&&theM(x))).sort((a,b)=>(theM(a).due>Date.now())-(theM(b).due>Date.now())).slice(0,2).map(x=>mkM(muc(theM(x))>1?'dien':'cm',x,xaoM(x)[0],{cu:1})),hoi=new Map(S.map((s,i)=>[s,-9+i/9]));
+  for(let i=0;i<3+V;i++)hoi.set(f(i),i);
+  return[gthM(m),...[0,1,2].map(i=>mkM('cd',m,f(i))),...cu.slice(0,1),...[3,4].slice(0,V).map(i=>mkM('cm',m,f(i))),...cu.slice(1),...[...S].sort((a,b)=>hoi.get(a)-hoi.get(b)).slice(0,4).map(s=>mkM('dien',m,s))]}
+/* tab Luyện câu, một bài, toàn câu chưa gặp ở tab Ngữ pháp và không giảng lại: mỗi mẫu một câu ghép rồi viết lại (3 câu một nhóm); mỗi mẫu một câu mới viết thẳng từ nghĩa tiếng Việt; nghe rồi ghép câu còn lại; cuối cùng viết câu của bài trước */
+function qsCau(b,n){const M=shuf(NPB[b].filter(m=>m.n===n)),C=new Map(M.map(m=>[m,xaoM(m,'ca')])),A=M.map(m=>[m,C.get(m)[0]]),Q=[];
+  for(let i=0;i<A.length;i+=3){let g=A.slice(i,i+3);if(A.length-i===4)g=A.slice(i,i+4);Q.push(...g.map(([m,s])=>mkM('cau',m,s)),...xaoL(g).map(([m,s])=>mkM('ca',m,s)));if(g.length>3)i++}
+  Q.push(...shuf(M).filter(m=>C.get(m)[1]).slice(0,5).map(m=>mkM('ca',m,C.get(m)[1])));
+  if(hasKo())Q.push(...shuf(M).sort((x,y)=>!C.get(x)[2]-!C.get(y)[2]).slice(0,2).map(m=>mkM('cau',m,C.get(m)[2]||C.get(m)[0],{ng:1})));
+  const cu=shuf(NPB[b].filter(m=>m.n<n&&theM(m))).sort((a,b)=>theM(a).due-theM(b).due).slice(0,2);Q.push(...cu.map(m=>mkM(theM(m).g?'ca':'cau',m,xaoM(m,'ca')[0],{cu:1})));return Q}
 const xaoL=g=>g.length<2?g:[...g.slice(1),g[0]]; // câu vừa ghép xong không hỏi lại ngay
 /* luyện nhiều mẫu xen kẽ: mỗi vòng hỏi mỗi mẫu một câu khác nhau, mẫu chưa học thì xem cách dùng trước */
-function qsNhieu(M,V){const S=new Map(M.map(m=>[m,xaoM(m)])),Q=[];V.forEach((t,i)=>{for(const m of i?shuf(M):M){if(!i&&!theM(m))Q.push(gthM(m));const s=S.get(m);Q.push(mkM(t,m,s[i%s.length]))}});return Q}
+function qsNhieu(M,V){const S=new Map(M.map(m=>[m,[xaoM(m),xaoM(m,'ca')]])),Q=[];V.forEach((t,i)=>{for(const m of i?shuf(M):M){if(!i&&!theM(m))Q.push(gthM(m));const s=S.get(m)[/^ca/.test(t)?1:0];Q.push(mkM(t,m,s[i%s.length]))}});return Q}
 /* k: mau (v = cuốn|mẫu), bai (cuốn|bài), due, weak (cuốn), all (cuốn) */
 async function luyenM(k,v='',ep=0){const[b,x]=v.split('|'),B=k==='due'?[...new Set(dueM().map(d=>d[0]))]:[b];
   try{await napM(B)}catch{return toast('Chưa tải được bài. Bạn xem lại mạng rồi thử lại nhé.')}
-  if(k==='bai'){const C=NPB[b].filter(m=>m.n===+x&&!theM(m));if(C.length&&!ep)return ask(`Bài ${x} còn ${C.length} mẫu chưa học`,'Luyện câu là tự viết cả câu bằng các mẫu của bài. Học ngữ pháp trước thì viết mới dễ.',[['Vẫn luyện',()=>luyenM(k,v,1)],['Học ngữ pháp',()=>luyenM('mau',b+'|'+C[0].id),1]])}
+  if(k==='bai'){const C=NPB[b].filter(m=>m.n===+x&&!theM(m));if(C.length&&!ep)return ask(`Bài ${x} còn ${C.length} mẫu chưa học`,'Luyện câu không giảng lại ngữ pháp: bạn nhìn nghĩa, tự chọn mẫu rồi viết cả câu. Học ngữ pháp trước thì viết mới dễ.',[['Vẫn luyện',()=>luyenM(k,v,1)],['Học ngữ pháp',()=>luyenM('mau',b+'|'+C[0].id),1]])}
   const o={kind:'on',v:'mau',k,b,mv:v,id:'',back:/^#(ngu-phap|on-cau|luyen-tap)$/.test(location.hash)?location.hash.slice(1):P?.v==='mau'?P.back:location.hash===''||location.hash==='#home'?'home':'on-cau'};
   if(k==='mau'){const m=mauO([b,x]);Object.assign(o,{t:m.t,id:`g-${b}/${x}`,neo:'m-'+x,qs:qsMau(m)})}
   else if(k==='bai')Object.assign(o,{t:`Luyện câu bài ${x}`,id:`g-${b}/b${x}`,neo:'mb-'+x,qs:qsCau(b,+x)});
   else if(k==='due')Object.assign(o,{t:'Ôn mẫu đến hạn',qs:qsNhieu(dueM().slice(0,7).map(mauO).filter(Boolean),['dien','ca'])});
   else if(k==='weak')Object.assign(o,{t:'Mẫu hay sai',qs:qsNhieu(shuf(kemM(b)).slice(0,5).map(mauO).filter(Boolean),['cd','dien','ca'])});
-  else{const M=shuf(NPB[b].filter(theM)).slice(0,15);Object.assign(o,{t:'Ôn cả cuốn',qs:M.length>7?M.map((m,i)=>mkM(['ca','cau','cm'][i%3],m,xaoM(m)[0])):qsNhieu(M,['cau','ca'])})}
+  else{const M=shuf(NPB[b].filter(theM)).slice(0,15);Object.assign(o,{t:'Ôn cả cuốn',qs:M.length>7?M.map((m,i)=>mkM(['ca','cau','cm'][i%3],m,xaoM(m,['ca','cau','cm'][i%3])[0])):qsNhieu(M,['cau','ca'])})}
   nhoH(o.qs);open(o);if(P?.v==='mau')P.n=o.qs.length}
 /* chấm từng mẫu sau lượt luyện: sai quá một phần tư số câu là phải học lại */
 function ghiM(p){for(const y in p.dm||{}){const[b,id]=y.split('|'),[n,x]=p.dm[y],ok=x/n<=.25,c=srs['g-'+b]?.[id],m=!ok?next(c,1):!c||c.iv<1||c.due<=Date.now()?next(c,3):0,g=p.vm?.[y]&&!c?.g;if(m||g)setCard('g-'+b,id,{...(m||c),...(g?{g:1}:{})})}
@@ -635,9 +640,9 @@ const mHits=()=>{const b=book().id,A=NPB[b];if(!A)return'';const q=gkey(find.tri
   return(q?`<p class="mute">${r.length} mẫu tìm thấy</p>`:'')+(r.length?r.map((m,i)=>(m.n!==r[i-1]?.n?`<div class="grp" id="mb-${m.n}"><h2>Bài ${m.n} <small lang="ko">${esc(baiT(b,m.n))}</small></h2>${q?'':`<button class="b" data-a="mau" data-k="bai" data-v="${b}|${m.n}">Luyện câu bài ${m.n}</button>`}</div>`:'')+mauI(m)).join(''):'<p>Không có mẫu nào khớp. Thử gõ phần chính của mẫu, ví dụ 고 싶다.</p>')};
 function trangM(h){const b=book().id,n=NPF[b][1],laNP=h==='ngu-phap',khung=(p,x)=>app.innerHTML=`<section class="band tb"><div class="in mid">${gtabs(h)}<h1 class="h">${laNP?'Ngữ pháp':'Luyện câu'}</h1>${tabs()}<p class="mute">${p}</p>${x}</div></section>`;
   if(!NPB[b]){khung('Đang mở bài','<p class="mute"><i class="quay" aria-hidden="true"></i></p>');const w=location.hash;return void napM([b]).then(()=>{if(location.hash===w&&book().id===b){const m=moM2;moM2='';draw();if(m)document.getElementById(m)?.scrollIntoView({block:'center'})}},()=>location.hash===w&&khung('Chưa tải được bài. Bạn xem lại mạng nhé.','<button class="b p" data-a="thulai">Thử lại</button>'))}
-  if(laNP)return khung(`Học từng mẫu: biết khi nào dùng, ghép đúng đuôi. Đủ mẫu của bài thì sang Luyện câu. Đã học ${hocMn(b)}/${n} mẫu.`,finder('Tìm mẫu ngữ pháp hoặc nghĩa'));
+  if(laNP)return khung(`Học từng mẫu: biết khi nào dùng, chọn đúng dạng, điền vào chỗ trống. Đủ mẫu của bài thì sang Luyện câu. Đã học ${hocMn(b)}/${n} mẫu.`,finder('Tìm mẫu ngữ pháp hoặc nghĩa'));
   const d=dueM().length,k=kemM(b).length,l=hocMn(b),no='disabled',A=NPB[b],cu=[...Array(15)].map((_,i)=>i+1).find(i=>A.some(m=>m.n===i&&!theM(m)?.g));
-  khung('Nhìn nghĩa tiếng Việt, tự ghép rồi tự viết cả câu. Câu sai sẽ gặp lại đến khi bạn viết được.',`${!l&&!d?'':`<div class="prs onm">${[pRow('gym','Ôn mẫu đến hạn',d?`${num(d)} mẫu đang chờ ôn.`:'Hôm nay chưa có mẫu nào đến hạn.',d?'data-a="mau" data-k="due"':no),pRow('x','Mẫu hay sai',k?`${num(k)} mẫu bạn còn nhầm.`:'Chưa có mẫu nào bị sai nhiều.',k?`data-a="mau" data-k="weak" data-v="${b}"`:no),pRow('cup','Ôn cả cuốn',l?`Trộn câu của ${num(l)} mẫu đã học.`:'Học một mẫu ngữ pháp trước đã nhé.',l?`data-a="mau" data-k="all" data-v="${b}"`:no)].join('').replace(/class="pr"/g,'class="pr ct"')}</div>`}
+  khung('Toàn câu mới, chưa gặp ở phần Ngữ pháp. Nhìn nghĩa tiếng Việt, tự chọn mẫu rồi viết cả câu. Câu sai sẽ gặp lại đến khi bạn viết được.',`${!l&&!d?'':`<div class="prs onm">${[pRow('gym','Ôn mẫu đến hạn',d?`${num(d)} mẫu đang chờ ôn.`:'Hôm nay chưa có mẫu nào đến hạn.',d?'data-a="mau" data-k="due"':no),pRow('x','Mẫu hay sai',k?`${num(k)} mẫu bạn còn nhầm.`:'Chưa có mẫu nào bị sai nhiều.',k?`data-a="mau" data-k="weak" data-v="${b}"`:no),pRow('cup','Ôn cả cuốn',l?`Trộn câu của ${num(l)} mẫu đã học.`:'Học một mẫu ngữ pháp trước đã nhé.',l?`data-a="mau" data-k="all" data-v="${b}"`:no)].join('').replace(/class="pr"/g,'class="pr ct"')}</div>`}
   <h2 class="h2">Luyện theo bài</h2><div class="bls">${[...Array(15)].map((_,i)=>{const n=i+1,M=A.filter(m=>m.n===n),z=M.filter(theM).length,g=M.filter(m=>theM(m)?.g).length;return`<button class="bl ${n===cu?'on':''}" id="mb-${n}" data-a="mau" data-k="bai" data-v="${b}|${n}"><i>${n}</i><span><b lang="ko">${esc(baiT(b,n))}</b><small>${g?`viết được câu với ${g}/${M.length} mẫu`:z===M.length?'đã học đủ mẫu, sẵn sàng luyện câu':z?`đã học ${z}/${M.length} mẫu ngữ pháp`:`${M.length} mẫu`}</small></span>${g===M.length?ico('ok'):NEXT}</button>`}).join('')}</div>`)}
 
 /* Hán Hàn */

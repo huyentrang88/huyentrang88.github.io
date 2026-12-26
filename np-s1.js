@@ -61,7 +61,7 @@ A: 저기는 [어디입니까]? B: 저기는 우체국입니다. | A: Đằng ki
 + gần người nghe | 그것 | cái đó
 + xa cả hai người | 저것 | cái kia
 ! Hỏi bằng 이것 thì người nghe trả lời bằng 그것, và ngược lại.
-A: 이것은 [무엇입니까]? B: 그것은 사전입니다. | A: Cái này là cái gì? B: Cái đó là từ điển. | cái gì | 어디입니까 / 사전입니까 / 누구입니까
+A: 이것은 [무엇입니까]? B: 그것은 공책입니다. | A: Cái này là cái gì? B: Cái đó là quyển vở. | cái gì | 어디입니까 / 공책입니까 / 누구입니까
 A: 이것은 무엇입니까? B: [그것은] 사전입니다. | A: Cái này là cái gì? B: Cái đó là từ điển. | cái đó | 이것은 / 저것은 / 거기는
 A: 저것은 무엇입니까? B: [저것은] 시계입니다. | A: Cái kia là cái gì? B: Cái kia là đồng hồ. | cái kia | 이것은 / 그것은 / 저기는
 A: 그것은 공책입니까? B: 네, [이것은] 공책입니다. | A: Cái đó là quyển vở phải không? B: Vâng, cái này là quyển vở. | cái này | 그것은 / 저것은 / 여기는
