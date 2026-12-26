@@ -730,7 +730,7 @@ function bkUI(){const o=bo,ch=o&&bA&&!bA.paused;if(ch&&document.hidden&&bA.curre
   const i=ch?o.x.L.findIndex((_,i)=>bA.currentTime<o.x.c[2*i+1]+.1):-1;for(const e of document.querySelectorAll('.bkl'))e.classList.toggle('on',+e.dataset.i===i)}
 const bkbar=x=>`<div class="bkp"><button class="bkn" data-a="bkn" data-v="${x.b}/${x.i}" data-k="0" aria-label="Nghe cả bài">${PLAY}</button><div class="bkt" aria-hidden="true"><u></u></div><button class="b bkr" data-a="bkr" aria-label="Đổi tốc độ nghe">${String(cfg.bt||1).replace('.',',')}×</button></div>`;
 const bkb=(x,i)=>`<button class="ic" data-a="bkc" data-v="${x.b}/${x.i}" data-i="${i}" aria-label="Nghe câu này">${SPK}</button>`;
-const tuB=x=>x.w?.length?`<p class="goi tuM"><span>Từ chưa học:</span>${x.w.map(([k,v])=>`<span>${ko(k)} ${esc(v)}</span>`).join('')}</p>`:'';
+const tuB=x=>(w=>w.length?`<p class="goi tuM"><span>Từ chưa học:</span>${w.map(([k,v])=>`<span>${ko(k)} ${esc(v)}</span>`).join('')}</p>`:'')((x.w||[]).filter(([k])=>!daT(k)));
 /* lời của bài: bấm vào câu để hiện dịch của câu đó */
 const loiB=x=>`<div class="bkh"><p class="mute">Bấm loa để nghe từng câu, bấm vào câu để xem dịch.</p><button class="b" data-a="bkd" aria-pressed="false">Hiện hết bản dịch</button></div><div class="bkL">${x.L.map(([a,k,v,d],i)=>`<div class="bkl${d?' doan':''}" data-i="${i}">${bkb(x,i)}<button class="bkc" data-a="bkv" aria-expanded="false">${a?`<b lang="ko">${esc(a)}</b>`:''}<span lang="ko">${esc(k)}</span><small>${esc(v)}</small></button></div>`).join('')}</div>`;
 /* ---- câu hỏi ----
