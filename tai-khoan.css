@@ -22,3 +22,5 @@
 #app .h+.mute+.gs{margin-top:16px}
 /* theo dạng câu trong trang chi tiết học sinh */
 .tkdg{display:grid;gap:12px}.tkdg>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}.tkdg small{display:block;font-size:14px}.tkdg .bar,.tkdg>div>p{grid-column:1/-1;margin:0}
+/* chấm bài viết */
+.chf{margin-top:16px}.chq{gap:10px}.chq h2{font-size:19px}.chq h3{font-size:16px;margin:4px 0 0}.chq>details>summary{min-height:44px;display:flex;align-items:center;color:var(--link);font-weight:800;cursor:pointer}.chd{display:grid;gap:10px;font-weight:500;line-height:1.8;overflow-wrap:anywhere}.chd img,.chd svg{max-width:100%}.chb{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9;font-size:17px;padding:12px 14px;border-radius:12px;background:var(--pale)}.chq input[type=number]{max-width:140px}.chq textarea{line-height:1.6;resize:vertical}.dsd .b{flex:none;margin:0}.lopd.cc{color:var(--link)}

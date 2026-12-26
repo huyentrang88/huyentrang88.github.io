@@ -265,3 +265,6 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 .vd{grid-column:1/-1;border-left:3px solid var(--line);padding:0 0 0 12px;margin:2px 0 8px;text-align:left;font-size:15px;line-height:1.55}.vd p{margin:2px 0;color:var(--mute)}.vd b{color:var(--ink);font-weight:700}.w .vd [lang=ko]{font-size:16px}
 .card+.vd{margin:0 0 14px}.nw .vd{margin:8px 0 0}
 .gng{margin:0 0 4px}.gcd b{font-weight:700}.gcd p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+
+/* cô chấm bài viết */
+.coc{border:2px solid var(--selb);background:var(--sel);border-radius:14px;padding:12px 14px;margin:12px 0 0;font-size:16px}.coc p{margin:4px 0 0;white-space:pre-line;overflow-wrap:anywhere}
