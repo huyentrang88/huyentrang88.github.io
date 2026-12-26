@@ -1321,7 +1321,7 @@ KTX |  | tàu cao tốc Hàn Quốc
 # Từ khác
 어떻게 |  | như thế nào, bằng cách nào
 걸어서 |  | đi bộ (bằng cách đi bộ)
-간식 | gian thực | đồ ăn vặt
+간식 | gián thực | đồ ăn vặt
 야경 | dạ cảnh | cảnh đêm
 학원 | học viện | trung tâm, lớp học thêm
 요리 학원 |  | lớp dạy nấu ăn
@@ -4226,8 +4226,8 @@ N에 반해 | phản | trái với N
 농수산물 | nông thủy sản vật | nông thủy sản
 약재 | dược tài | dược liệu
 사료 | tự liệu | thức ăn chăn nuôi
-수분 | thủy phân | nước (trong vật), độ ẩm
-제거 | trừ khứ | sự loại bỏ
+수분 | thủy phần | nước (trong vật), độ ẩm
+제거 | trừ khử | sự loại bỏ
 처리 | xử lý | sự xử lý
 지정되다 | chỉ định | được chỉ định
 인상 | dẫn thượng | sự tăng (giá)
