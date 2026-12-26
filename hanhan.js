@@ -460,7 +460,7 @@ window.HANHAN=`
 관심사|quan tâm sự|mối quan tâm|44
 종사|tòng sự|làm (nghề)
 사연|sự duyên|câu chuyện
-군사|quân sự|quân lính|39
+군사|quân sự|việc quân sự|39
 안전사고|an toàn sự cố|tai nạn mất an toàn
 사업체|sự nghiệp thể|doanh nghiệp
 당사자|đương sự giả|người trong cuộc, đương sự|43
@@ -1152,7 +1152,7 @@ window.HANHAN=`
 수용|thụ dung|tiếp nhận
 포용|bao dung|bao dung
 미용실|mỹ dung thất|tiệm làm tóc
-용량|dung lượng|liều lượng|35
+용량|dung lượng|sức chứa, dung lượng|35
 용납|dung nạp|dung thứ, chấp nhận|46
 내용물|nội dung vật|phần ruột, đồ bên trong
 미용|mỹ dung|làm đẹp
@@ -1409,7 +1409,7 @@ window.HANHAN=`
 적응|thích ứng|thích nghi|10
 적합|thích hợp|thích hợp|32
 적성|thích tính|năng khiếu, sự phù hợp (với nghề)|22
-적당|thích đương|vừa phải
+적당|thích đáng|vừa phải
 최적|tối thích|tối ưu, thích hợp nhất|46
 적정|thích chính|thích hợp, hợp lý (mức)|44
 쾌적|khoái thích|dễ chịu|36
@@ -6173,7 +6173,7 @@ window.HANHAN=`
 현실성|hiện thực tính|tính thực tế
 진실성|chân thực tính|tính chân thật
 성실|thành thực|chân thành
-충실|trung thực|đầy đủ, tận tâm|43
+충실|trung thực|tận tâm, làm tròn (bổn phận)|43
 과실|quả thực|trái cây
 실리|thực lợi|lợi ích thực tế
 실물|thực vật|vật thật
@@ -8774,7 +8774,7 @@ window.HANHAN=`
 당일|đương nhật|ngay trong ngày, hôm đó|28
 부당|bất đáng|bất chính đáng|35
 할당|cát đương|phân bổ
-적당|thích đương|vừa phải
+적당|thích đáng|vừa phải
 당분간|đương phân gian|tạm thời, một thời gian
 상당|tương đương|đáng kể, khá nhiều|22
 담당자|đảm đương giả|người phụ trách|34
@@ -10876,7 +10876,7 @@ window.HANHAN=`
 수량|số lượng|số lượng
 열량|nhiệt lượng|năng lượng (calo)|31
 분량|phân lượng|độ dài, khối lượng (bài viết, công việc)|21
-용량|dung lượng|liều lượng|35
+용량|dung lượng|sức chứa, dung lượng|35
 어획량|ngư hoạch lượng|sản lượng đánh bắt
 함량|hàm lượng|hàm lượng
 경량|khinh lượng|nhẹ
@@ -10925,7 +10925,7 @@ window.HANHAN=`
 충수염|trùng thùy viêm|viêm ruột thừa
 유충|ấu trùng|ấu trùng
 # 忠 | trung | trung
-충실|trung thực|đầy đủ, tận tâm|43
+충실|trung thực|tận tâm, làm tròn (bổn phận)|43
 = 193 | 련
 # 聯 | liên | nối
 관련|quan liên|liên quan|11
@@ -12715,7 +12715,7 @@ window.HANHAN=`
 # 軍 | quân | quân
 군인|quân nhân|quân nhân
 해군|hải quân|hải quân
-군사|quân sự|quân lính|39
+군사|quân sự|việc quân sự|39
 군사적|quân sự đích|mang tính quân lính
 군대|quân đội|quân đội
 적군|địch quân|quân địch

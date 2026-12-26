@@ -56,7 +56,7 @@ window.TWORDS=`
 기회 | cơ hội | cơ hội
 분위기 | phân vi khí | bầu không khí
 지원하다 | chí nguyện | ứng tuyển, đăng ký (dự tuyển)
-봉사 | phụng sự | phục vụ, tình nguyện
+봉사 | phụng sĩ | phục vụ, tình nguyện
 집중하다 | tập trung | tập trung
 대회 | đại hội | cuộc thi, đại hội
 선수 | tuyển thủ | tuyển thủ, cầu thủ, vận động viên
@@ -308,7 +308,7 @@ window.TWORDS=`
 지루하다 |  | nhàm chán
 미소 | vi tiếu | nụ cười mỉm
 올림픽 |  | Thế vận hội, Olympic
-적당히 | thích đương | vừa phải, chừng mực
+적당히 | thích đáng | vừa phải, chừng mực
 웃음 |  | tiếng cười, nụ cười
 보충하다 | bổ sung | bổ sung
 장시간 | trường thời gian | thời gian dài, lâu
@@ -470,7 +470,7 @@ window.TWORDS=`
 비닐 |  | ni lông
 게시하다 | yết thị | đăng, niêm yết
 뽑히다 |  | được chọn
-봉사단 | phụng sự đoàn | đoàn tình nguyện
+봉사단 | phụng sĩ đoàn | đoàn tình nguyện
 간판 | khán bản | biển hiệu
 관광지 | quan quang địa | điểm du lịch
 회장 | hội trưởng | chủ tịch, hội trưởng
@@ -691,7 +691,7 @@ window.TWORDS=`
 단위 | đơn vị | đơn vị
 기관 | cơ quan | cơ quan
 변화 | biến hóa | sự thay đổi
-비율 | tỉ suất | tỉ lệ
+비율 | tỷ suất | tỉ lệ
 기타 | kỳ tha | khác (mục còn lại)
 연구소 | nghiên cứu sở | viện nghiên cứu
 남녀 | nam nữ | nam nữ
@@ -726,7 +726,7 @@ window.TWORDS=`
 이용자 | lợi dụng giả | người sử dụng
 상승 | thượng thăng | tăng lên (giá, nhiệt độ, tỉ lệ) | ↔ 하락
 하락 | hạ lạc | giảm xuống (giá, tỉ lệ) | ↔ 상승
-비교 | tỉ giảo | so sánh
+비교 | tỷ giảo | so sánh
 평균 | bình quân | trung bình
 식료품 | thực liệu phẩm | thực phẩm (hàng ăn uống)
 외부인 | ngoại bộ nhân | người ngoài
@@ -877,7 +877,7 @@ window.TWORDS=`
 # Từ mới
 부드럽다 |  | mềm mại, dịu | Bất quy tắc ㅂ: 부드럽다 → 부드러워요.
 사라지다 |  | biến mất
-자원 | tư nguyên | tài nguyên | 자원봉사 (tự nguyện phụng sự): 자원 ở đây là “tự nguyện” – khác gốc.
+자원 | tư nguyên | tài nguyên | 자원봉사 (tự nguyện phụng sĩ): 자원 ở đây là “tự nguyện” – khác gốc.
 자격 | tư cách | tư cách, điều kiện (để tham gia)
 음향 | âm hưởng | âm thanh, âm hưởng
 배다 |  | thấm, ngấm (mùi, thói quen)
@@ -978,7 +978,7 @@ window.TWORDS=`
 파손 | phá tổn | hư hỏng, vỡ hỏng
 깨지다 |  | vỡ
 국민 | quốc dân | quốc dân, người dân (cả nước)
-비중 | tỉ trọng | tỉ trọng
+비중 | tỷ trọng | tỉ trọng
 급격히 | cấp kích | một cách đột ngột, nhanh và mạnh
 소비층 | tiêu phí tầng | tầng lớp người tiêu dùng
 항목 | hạng mục | hạng mục, mục (trong bảng, khảo sát)
@@ -1020,7 +1020,7 @@ window.TWORDS=`
 호흡 | hô hấp | hô hấp, hơi thở
 신체 | thân thể | thân thể, cơ thể | = 몸
 기운 | khí vận | sức lực, khí lực; bầu không khí
-수분 | thủy phần | hơi nước, lượng nước (trong cơ thể, đồ vật)
+수분 | thủy phần | lượng nước, độ ẩm (trong cơ thể, đồ vật)
 흡수 | hấp thu | hấp thu, hút
 자극 | thích kích | kích thích, tác động
 정신 | tinh thần | tinh thần
@@ -1041,7 +1041,7 @@ window.TWORDS=`
 단계 | đoạn giai | giai đoạn, bước
 불과 | bất quá | chỉ, chẳng qua (là)
 어휘 | ngữ vựng | từ vựng
-비유 | tỉ dụ | so sánh ví von, ẩn dụ
+비유 | tỷ dụ | so sánh ví von, ẩn dụ
 떠올리다 |  | nhớ ra, nghĩ ra
 담기다 |  | được đựng, chứa đựng (ý nghĩa, tình cảm)
 주어지다 |  | được cho, được trao
@@ -1189,7 +1189,7 @@ window.TWORDS=`
 기울어지다 |  | bị nghiêng
 착각 | thác giác | nhầm tưởng, ảo giác
 뇌 | não | não
-어색하다 |  | ngượng ngùng, gượng gạo, không tự nhiên
+어색하다 | ngữ tắc | ngượng ngùng, gượng gạo, không tự nhiên
 두통 | đầu thống | đau đầu
 만성 | mạn tính | mãn tính
 진통제 | trấn thống tễ | thuốc giảm đau
@@ -1229,7 +1229,7 @@ window.TWORDS=`
 골치가 아프다 |  | đau đầu, nhức óc (vì việc rắc rối)
 콧대가 높다 |  | kiêu ngạo, chảnh
 눈치가 빠르다 |  | nhanh ý, tinh ý
-비행기를 태우다 |  | tâng bốc, khen quá lời
+비행기를 태우다 | phi hành cơ | tâng bốc, khen quá lời
 입 밖에 내다 |  | nói ra (điều nên giữ kín)
 눈감아 주다 |  | làm ngơ, bỏ qua (lỗi)
 귓등으로 듣다 |  | nghe tai này ra tai kia, không để tâm
@@ -1237,11 +1237,11 @@ window.TWORDS=`
 손에 땀을 쥐다 |  | hồi hộp, thót tim
 담을 쌓다 |  | cắt đứt quan hệ, sống khép kín (với ai / việc gì)
 머리를 맞대다 |  | chụm đầu bàn bạc
-천 리 길도 한 걸음부터 |  | đi ngàn dặm bắt đầu từ một bước (việc lớn bắt đầu từ việc nhỏ)
+천 리 길도 한 걸음부터 | thiên lý | đi ngàn dặm bắt đầu từ một bước (việc lớn bắt đầu từ việc nhỏ)
 소 잃고 외양간 고친다 |  | mất bò mới lo làm chuồng (mất rồi mới lo)
 윗물이 맑아야 아랫물이 맑다 |  | thượng bất chính hạ tắc loạn (người trên tốt thì người dưới mới tốt)
 하나를 보면 열을 안다 |  | nhìn một biết mười
-티끌 모아 태산 |  | góp gió thành bão, tích tiểu thành đại
+티끌 모아 태산 | thái sơn | góp gió thành bão, tích tiểu thành đại
 엎질러진 물 |  | bát nước đổ đi (việc đã rồi, không cứu vãn được)
 그림의 떡 |  | bánh vẽ (thấy mà không dùng được)
 삶 |  | cuộc sống, cuộc đời | = 인생, 생활
@@ -1286,10 +1286,10 @@ window.TWORDS=`
 물 샐 틈 없이 |  | kín kẽ, chặt chẽ (không sót chỗ nào)
 앞뒤를 가리지 않다 |  | bất chấp, không cân nhắc | ↔ 앞뒤를 재다 (cân nhắc kỹ, tính toán thiệt hơn)
 앞뒤를 재다 |  | cân nhắc thiệt hơn, tính toán kỹ
-열을 올리다 |  | hăng hái, dồn sức (vào việc gì); nổi nóng
+열을 올리다 | nhiệt | hăng hái, dồn sức (vào việc gì); nổi nóng
 마음을 먹다 |  | quyết tâm
 발 벗고 나서다 |  | xắn tay vào làm, tích cực đứng ra giúp
-진땀을 흘리다 |  | toát mồ hôi hột (vì khó khăn, bối rối)
+진땀을 흘리다 | tân | toát mồ hôi hột (vì khó khăn, bối rối)
 눈에 불을 켜다 |  | hăm hở, săn lùng (vì ham muốn)
 발목을 잡다 |  | níu chân, cản trở
 입을 막다 |  | bịt miệng (không cho nói ra)
@@ -1384,7 +1384,7 @@ window.TWORDS=`
 민망하다 | mẫn võng | ngượng ngùng, xấu hổ (trước người khác)
 수줍다 |  | e thẹn, bẽn lẽn
 뭉클하다 |  | xúc động, nghẹn ngào
-창피하다 |  | xấu hổ, mất mặt
+창피하다 | xương phi | xấu hổ, mất mặt
 느긋하다 |  | thong thả, ung dung
 흐뭇하다 |  | mãn nguyện, hài lòng ấm áp
 기름 |  | dầu, mỡ
@@ -1404,7 +1404,7 @@ window.TWORDS=`
 고개를 끄덕이다 |  | gật đầu (đồng ý) | ↔ 고개를 흔들다 (lắc đầu)
 눈길을 끌다 |  | thu hút ánh nhìn, gây chú ý | = 시선을 끌다
 자리를 잡다 |  | ổn định chỗ đứng; tìm được chỗ (ngồi)
-기대를 걸다 |  | đặt kỳ vọng
+기대를 걸다 | kỳ đãi | đặt kỳ vọng
 애를 쓰다 |  | cố gắng hết sức, dồn sức | = 노력하다
 손에 꼽히다 |  | đếm trên đầu ngón tay (rất ít); thuộc hàng đầu
 빨간불이 켜지다 |  | báo động đỏ, có dấu hiệu xấu | ↔ 파란불 (dấu hiệu tốt)
@@ -1467,7 +1467,7 @@ window.TWORDS=`
 돌파 | đột phá | vượt (mốc); phá vỡ
 청신호 | thanh tín hiệu | đèn xanh, dấu hiệu tốt | = 파란불; ↔ 빨간불
 뒷전 |  | bị gạt ra sau, xem nhẹ
-반 토막 |  | còn một nửa (giảm một nửa)
+반 토막 | bán | còn một nửa (giảm một nửa)
 빗발치다 |  | (phản đối, câu hỏi) dồn dập như mưa
 줄줄 |  | (chảy, rò) ròng ròng; (tiền) thất thoát
 꺾다 |  | bẻ; đánh bại (đối thủ)
@@ -1480,7 +1480,7 @@ window.TWORDS=`
 논란 | luận nạn | tranh cãi
 여론 | dư luận | dư luận
 시청률 | thị thính suất | tỉ suất người xem
-맞춤형 |  | kiểu đặt làm riêng, may đo theo nhu cầu
+맞춤형 | hình | kiểu đặt làm riêng, may đo theo nhu cầu
 허용 | hứa dung | cho phép | ↔ 금지 (cấm)
 해소 | giải tiêu | giải tỏa, giải quyết (vấn đề, căng thẳng)
 심판 | thẩm phán | trọng tài
@@ -1786,7 +1786,7 @@ window.TWORDS=`
 친숙하다 | thân thục | thân thuộc, quen thuộc | = 익숙하다
 독창적 | độc sáng đích | độc đáo, sáng tạo riêng
 숙지 | thục tri | nắm vững
-용량 | dung lượng | liều lượng; dung lượng
+용량 | dụng lượng | liều lượng (thuốc) | 용량 (âm Hán Việt: dung lượng) = sức chứa, dung lượng: 용량이 크다 – khác gốc.
 시각적 | thị giác đích | thuộc thị giác, bằng hình ảnh
 혈당 | huyết đường | đường huyết
 무역 | mậu dịch | thương mại, mậu dịch
@@ -1797,7 +1797,7 @@ window.TWORDS=`
 페인트 |  | sơn
 리더십 |  | khả năng lãnh đạo
 황금 | hoàng kim | vàng (kim loại), quý như vàng
-기호 | ký hiệu | ký hiệu; sở thích
+기호 | ký hiệu | ký hiệu | 기호 (âm Hán Việt: thị hiếu) = sở thích: 기호 식품 – khác gốc.
 아열대 | á nhiệt đới | cận nhiệt đới
 고온 | cao ôn | nhiệt độ cao
 표현력 | biểu hiện lực | khả năng diễn đạt
@@ -2029,7 +2029,7 @@ window.TWORDS=`
 경기장 | cạnh kỹ trường | sân vận động, nhà thi đấu
 기구 | khí cụ | dụng cụ, thiết bị
 두께 |  | độ dày
-군사 | quân sĩ | quân lính; quân sự
+군사 | quân sĩ | quân lính | 군사 (âm Hán Việt: quân sự) = việc quân sự: 군사 훈련 – khác gốc.
 사기 | sĩ khí | tinh thần, sĩ khí | 사기 còn nghĩa “lừa đảo” (詐欺): 사기를 당하다 = bị lừa.
 돌봄 |  | sự chăm sóc
 보살피다 |  | chăm nom, săn sóc
@@ -2168,7 +2168,7 @@ window.TWORDS=`
 심리 | tâm lý | tâm lý
 의무 | nghĩa vụ | nghĩa vụ | ↔ 권리
 납세 | nạp thuế | nộp thuế
-충실하다 | trung thực | đầy đủ, tận tâm
+충실하다 | trung thực | tận tâm, làm tròn (bổn phận) | 충실하다 (âm Hán Việt: sung thực) = đầy đủ, phong phú: 내용이 충실하다 – khác gốc.
 실현 | thực hiện | thực hiện, hiện thực hóa
 상관관계 | tương quan quan hệ | mối tương quan
 공통점 | cộng thông điểm | điểm chung | ↔ 차이점
@@ -2209,7 +2209,7 @@ window.TWORDS=`
 제재 | chế tài | chế tài, xử phạt
 함부로 |  | bừa bãi, tùy tiện
 기력 | khí lực | khí lực, sức lực
-필연 | tất nhiên | tất yếu
+필연 | tất nhiên | sự tất yếu, điều không tránh khỏi
 범죄 | phạm tội | tội phạm, phạm tội
 증진 | tăng tiến | tăng cường, nâng cao
 = 44 | Nghe 47–48, Đọc 44–45, Viết 54 luyện đề
@@ -2292,7 +2292,7 @@ window.TWORDS=`
 번번이 | phiên | lần nào cũng, liên tục
 가속 | gia tốc | tăng tốc
 둘러싸다 |  | bao quanh; xoay quanh (vấn đề)
-잠잠하다 |  | lắng xuống, yên ắng
+잠잠하다 | tiềm tiềm | lắng xuống, yên ắng
 물리적 | vật lý đích | mang tính vật lý
 촘촘하다 |  | dày, khít
 신경망 | thần kinh võng | mạng lưới thần kinh
@@ -2321,7 +2321,7 @@ window.TWORDS=`
 늦깎이 |  | người bắt đầu muộn (học, làm việc khi đã lớn tuổi)
 사회생활 | xã hội sinh hoạt | cuộc sống xã hội (đi làm, quan hệ)
 살아가다 |  | sống (tiếp, qua năm tháng)
-비교적 | tỉ giảo đích | tương đối
+비교적 | tỷ giảo đích | tương đối
 되돌리다 |  | đưa trở lại, quay ngược
 = 46 | Đọc 48–50, Viết 54 luyện đề, tổng ôn
 # Từ mới
@@ -2413,7 +2413,7 @@ window.TWORDS=`
 성사되다 | thành sự | (việc) thành công, đạt được
 # Cụm từ và quán dụng ngữ
 호응을 얻다 | hô ứng | được hưởng ứng
-논란이 일다 | luận nan | nảy sinh tranh cãi
+논란이 일다 | luận nạn | nảy sinh tranh cãi
 제 역할을 다하다 | dịch cát | làm tròn vai trò của mình
 뒤를 잇다 |  | tiếp nối, đứng kế sau
 주목을 받다 | chú mục | được chú ý

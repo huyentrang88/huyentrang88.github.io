@@ -4001,7 +4001,7 @@ MP3 |  | máy nghe nhạc MP3
 전체적 | toàn thể đích | (mang tính) tổng thể
 인상을 주다 |  | tạo ấn tượng
 아이템 |  | món đồ
-후회하다 | hối hận | hối hận
+후회하다 | hậu hối | hối hận
 기억나다 | ký ức | nhớ ra
 = 2 | 집안일 | Việc nhà
 # Việc nhà, phân công việc nhà
