@@ -118,5 +118,6 @@ window.EXAMS=[
 {"id":"viet-208","ky":208,"name":"Đề luyện 8","skill":"viet","min":50,"N":4,"f":"de-208.js"},
 {"id":"doc-209","ky":209,"name":"Đề luyện 9","skill":"doc","min":70,"N":50,"f":"de-209.js"},
 {"id":"viet-209","ky":209,"name":"Đề luyện 9","skill":"viet","min":50,"N":4,"f":"de-209.js"},
+{"id":"doc-210","ky":210,"name":"Đề luyện 10","skill":"doc","min":70,"N":50,"f":"de-210.js"},
 {"id":"viet-210","ky":210,"name":"Đề luyện 10","skill":"viet","min":50,"N":4,"f":"de-210.js"}
 ];
