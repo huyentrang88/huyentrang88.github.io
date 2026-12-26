@@ -184,7 +184,7 @@ const stepDone=(L,s)=>G.n[s.id]||(!s.end&&s.w.every(w=>hocR(card(cid(L,w[0]),w[0
 let dodang=load('dodang',{});
 const doT=id=>{const d=dodang[id];return d&&d.qs?.length>d.i&&Date.now()-d.at<3*DAY?d:null};
 const giuDo=()=>{if(P?.kind!=='hoc'||P.end||!P.i)return;dodang[P.id]={...P,at:Date.now(),el:Date.now()-P.t0};for(const k of Object.keys(dodang).sort((a,b)=>dodang[b].at-dodang[a].at).slice(5))delete dodang[k];store('dodang',dodang)};
-const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${L.b===TB?Math.min(17,words(L).length)+Math.min(3,SENT.filter(x=>x.b===L.n).length):Math.min(20,words(L).length)} câu`;
+const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${Math.min(20,words(L).length+soCau(L))} câu`;
 const COL=[['#58cc02','#46a302'],['#ce82ff','#a568cc'],['#00cd9c','#00a47d'],['#1cb0f6','#1899d6'],['#ff86d0','#cc6ba6'],['#ff9600','#cc7800']];
 const WAVE=[0,-46,-72,-46,0,46,72,46];let np='',vao='';
 function road(U){let cu=null;for(const L of U){const s=steps(L).find(s=>!stepDone(L,s));if(s){cu=[L,s];break}}
@@ -294,7 +294,8 @@ const mean=v=>v.toLowerCase().replace(/\(.*?\)/g,'').split(/[,;\/]/).map(s=>s.tr
 const tieng=v=>new Set(mean(v).join(' ').split(/\s+/)),gan=(a,b)=>{const A=tieng(a),B=tieng(b);let n=0;for(const t of A)if(B.has(t))n++;return n>Math.min(A.size,B.size)/2};
 function others(x,pool,n=3){const m=mean(x.v),o=[],lay=(L,d)=>{for(const y of L){if(o.length>=d)return;if(y.k===x.k||y.v===x.v||mean(y.v).some(t=>m.includes(t))||gan(x.v,y.v)||o.some(z=>z.v===y.v||z.k===y.k||gan(z.v,y.v)))continue;o.push(y)}},da=y=>y.k.endsWith('다')===x.k.endsWith('다'),c=shuf(pool),D=c.filter(da);
   lay(D.filter(y=>y.o===x.o),Math.min(2,n));lay(D,n);lay(c,n);return o}
-const plain=k=>/^[가-힣]+( [가-힣]+)*$/.test(k),nsyl=k=>k.replace(/ /g,'').length;
+/* từ gõ được: chỉ có chữ Hàn và không quá 10 chữ (tục ngữ dài thì chỉ chọn, không bắt gõ) */
+const nsyl=k=>k.replace(/ /g,'').length,plain=k=>/^[가-힣]+( [가-힣]+)*$/.test(k)&&nsyl(k)<11;
 /* các từ viết khác mà đọc giống nhau: không để chung trong một câu nghe */
 const AMG='가치 같이|개 게|결재 결제|곧 곳|교재 교제|기재 기제|널다 넓다|닮다 담다|드리다 들이다|막다 맑다|매다 메다|목 몫|무늬 문의|박 밖|배다 베다|분리 불리|붓다 붙다|삶 삼|새 세|새로 세로|시키다 식히다|실재 실제|유가 육아|익다 읽다|입 잎|잇다 있다 잊다|장내 장래|장녀 장려|재고 제고|재정 제정|저녁 전역|젓다 젖다|팬 펜|화재 화제'.split('|').map(g=>g.split(' ')),amG=(a,b)=>AMG.some(g=>g.includes(a)&&g.includes(b));
 function mk(t,x,pool){
@@ -332,7 +333,9 @@ const uuT=x=>{const c=card(x.l,x.k);return!c?1:!c.iv||c.ef<2.5?3:!c.g&&plain(x.k
 const dangK=k=>{const r=goc(k),o=r===k?k+'하다':r;return CAPD.has(r)&&!/ /.test(k)?`<small>${r===k?'Thêm 하다 thành động từ, tính từ':'Danh từ'}: <b lang="ko">${o}</b></small>`:''};
 function chonTu(w,n){const a=shuf(w).map(x=>[uuT(x),x]).sort((p,q)=>q[0]-p[0]).map(p=>p[1]),m=Math.round(n*.7);return a.length<=n?a:[...a.slice(0,m),...shuf(a.slice(m)).slice(0,n-m)]}
 function hoiKT(w){let v=0;const T=['chon','ghep','ko','viet','nghe'];return w.map((x,i)=>{const c=card(x.l,x.k);let t=T[i%5];if(c&&!c.g&&plain(x.k))t='viet';if(t==='viet'&&v++>=w.length/2)t='ghep';return mk(t,x,all(LES[x.o].b))})}
-function testQs(L){const Q=hoiKT(chonTu(motL(words(L).map(x=>item(L,x))),L.b===TB?17:20));if(L.b===TB)Q.push(...shuf(SENT.filter(s=>s.b===L.n)).slice(0,3).map(mkCau));return shuf(Q)}
+/* số câu xếp từ trong bài kiểm tra: tối đa 3, buổi không có câu ngữ pháp thì hỏi đủ 20 từ */
+function soCau(L){return L.b===TB?Math.min(3,SENT.filter(s=>s.b===L.n).length):0}
+function testQs(L){const n=soCau(L),Q=hoiKT(chonTu(motL(words(L).map(x=>item(L,x))),20-n));if(n)Q.push(...shuf(SENT.filter(s=>s.b===L.n)).slice(0,n).map(mkCau));return shuf(Q)}
 function onQs(s){const n=Math.ceil(25/s.r.length),c=new Set();return shuf(hoiKT(s.r.flatMap(L=>{const w=words(L).map(x=>item(L,x)).filter(x=>!c.has(the(x))&&c.add(the(x))),h=w.filter(x=>card(x.l,x.k));return chonTu(h.length<n?w:h,n)}).slice(0,25)))}
 /* ngữ pháp: câu ví dụ khuyết mẫu, chọn mẫu đúng theo nghĩa câu; mẫu gần nghĩa (chung chữ trong z) không làm phương án nhiễu */
 const loaiNP=(g,e)=>g.p==='l'?'l':(/^N|^-에 |^-처럼/.test(e[3]||g.l)?'n':'v')+(/_[.?!]*$/.test(e[2])?'c':'');
@@ -836,7 +839,7 @@ function draw(){let h=location.hash.slice(1)||'home';if(vd&&h!=='dang-'+vd.k){au
   $('#nav').innerHTML=NAV.filter(([k])=>k==='giao-trinh'?BO().length:k==='topik'?TM().length:1).map(([k,i,t])=>`<a href="#${k==='topik'?ttGo():k}" ${k==='quan-ly'?'class="ql"':''} ${k===sec||k==='quan-ly'&&/^hs-/.test(h)?'aria-current="page"':''}>${ico(i)}<span>${t}</span></a>`).join('');
   $('#right').innerHTML=fx||onEx?'':rightHTML(h);$('#lien-he').innerHTML=h==='ho-so'?'':zalo();$('#lien-he').hidden=h==='ho-so';
   if(khoaP(h,L,onEx))chuaMo();else if(h==='danh-sach')vocab();else if(h==='giao-trinh')course();else if(h==='ngu-phap'||h==='on-cau')trangM(h);else if(h.startsWith('bai-')&&L)lesson(L);else if(h==='the')cards();else if(h==='hoc')play();
-  else if(h==='topik'||h==='topik-tu-vung')tpage('topik-tu-vung','Từ vựng TOPIK II',`${num(all(TB).length)} từ, chia theo buổi học.`,finder('Tìm tiếng Hàn, Hán Việt hoặc nghĩa'));
+  else if(h==='topik'||h==='topik-tu-vung')tpage('topik-tu-vung','Từ vựng TOPIK II',`${num(all(TB).length)} từ, chia theo buổi học.`,`<p style="margin:16px 0 0"><select id="den" aria-label="Đến buổi"><option value="">Đến buổi…</option>${TB.lessons.map(L=>`<option value="${L.id}">${esc(L.k)}: ${esc(L.v)}</option>`).join('')}</select></p>`+finder('Tìm tiếng Hàn, Hán Việt hoặc nghĩa'));
   else if(h==='topik-ngu-phap')gram();else if(h==='topik-han-han')tpage(h,'Từ vựng Hán Hàn',`${HB.lessons.length} âm, ${num(HB.lessons.reduce((s,L)=>s+L.han.length,0))} chữ Hán. Biết một chữ là đoán được cả nhóm từ.`,finder('Tìm âm, chữ Hán, Hán Việt hoặc nghĩa'));
   else if(h==='luyen-de')luyen();else if(h==='lich-su')lich();else if(h.startsWith('de-'))intro(h.slice(3));else if(h==='theo-dang')dsDang();else if(h.startsWith('dang-'))dang1(h.slice(5));else if(onEx)exam(E[1],E[2]);
   else if(h==='luyen-tap')gym();else if(h==='nhiem-vu')quests();else if(h==='ho-so')me();else if(h==='quan-ly'||h.startsWith('hs-'))TK.trang(h);else home();TK.ve(h)}
@@ -877,7 +880,7 @@ const A={say:d=>say(d.v),doilop:doiLop,book:d=>{if($('#dlg').open)$('#dlg').clos
   if(nw.length){own[L.id]={t:Date.now(),w:[...(own[L.id]?.w||[]),...nw]};save('own-'+L.id);AL.clear()}draft=skip.join('\n');draw();toast(`Đã thêm ${nw.length} từ.${skip.length?` ${skip.length} dòng bị trùng hoặc sai dạng, còn giữ trong ô nhập.`:''}`)},
  del:d=>{own[d.l]={t:Date.now(),w:own[d.l].w.filter(w=>w[0]!==d.v)};save('own-'+d.l);AL.clear();draw()}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;e.preventDefault();A[b.dataset.a](b.dataset)});
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='find'){find=t.value;$('#hits').innerHTML=hits()}else if(t.id==='gb'){cfg.gb=+t.value;store('cfg',cfg);find=$('#find').value='';$('#hits').innerHTML=hits()}else if(t.id==='aur'){au.currentTime=+t.value;au.stopAt=0}
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='find'){find=t.value;$('#hits').innerHTML=hits()}else if(t.id==='gb'){cfg.gb=+t.value;store('cfg',cfg);find=$('#find').value='';$('#hits').innerHTML=hits()}else if(t.id==='den'){if(t.value){const v=t.value;cfg.op=v;np='';find='';store('cfg',cfg);redraw();$('#u-'+v).scrollIntoView()}}else if(t.id==='aur'){au.currentTime=+t.value;au.stopAt=0}
   else if(t.dataset.w&&cur&&!t.readOnly){const{e,st}=cur;st.a[t.dataset.w]=t.value;st.q=parseInt(t.dataset.w);saveEx();const n=t.dataset.w.split('.')[0],q=e.Q[n];if(q.len)$('#c'+n).textContent=cnt(t.value,q.len);side()}
   else if(t.dataset.s&&cur){const{e,st}=cur,q=e.Q[t.dataset.s];st.s??={};if(t.value==='')delete st.s[q.n];else st.s[q.n]=Math.max(0,Math.min(q.pt,Math.round(+t.value)||0));saveEx();ghiCau(e,st,q);const x=log.find(x=>x.t===st.log);if(x){Object.assign(x,pts(e,st),{u:Date.now()});save('log')}side()}
   else if(t.id==='draft')draft=t.value;else if(t.id==='auto'||t.id==='fx1'){cfg[t.id==='auto'?'au':'fx']=t.checked?1:0;store('cfg',cfg)}else if(t.id==='typed'&&P){P.a=t.value;const c=$('#ck');if(c)c.disabled=!t.value.trim();if(/[\u00c0-\u1ef9]/.test(t.value.normalize('NFC')))toast(cfg.bp===0?'Ô này cần chữ Hàn. Máy chưa có bàn phím Hàn thì bấm Hiện bàn phím tiếng Hàn.':'Máy đang bật bộ gõ tiếng Việt. Hãy tắt đi rồi gõ lại, hoặc bấm phím trên màn hình.')}snap()});

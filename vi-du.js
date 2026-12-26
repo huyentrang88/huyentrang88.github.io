@@ -2284,4 +2284,2164 @@ window.VIDU=`
 주식|주식 투자 (đầu tư cổ phiếu) · 주식을 사다 (mua cổ phiếu)|그는 주식 투자로 돈을 잃었다.|Anh ấy mất tiền vì đầu tư cổ phiếu.
 주가|주가가 오르다 (giá cổ phiếu tăng) · 주가가 떨어지다 (giá cổ phiếu giảm)|좋은 소식에 주가가 크게 올랐다.|Tin tốt khiến giá cổ phiếu tăng mạnh.
 행위|불법 행위 (hành vi phạm pháp) · 행위를 하다 (thực hiện hành vi)|다른 사람에게 피해를 주는 행위는 안 된다.|Không được có hành vi gây hại cho người khác.
+또한||이 앱은 쉽고 또한 무료입니다.|Ứng dụng này dễ dùng, hơn nữa còn miễn phí.
+반면||형은 조용한 반면 동생은 활발해요.|Anh thì trầm tính, trái lại em thì hoạt bát.
+또는||전화 또는 메일로 신청하세요.|Hãy đăng ký qua điện thoại hoặc email.
+비로소||혼자 살면서 비로소 가족의 소중함을 알았어요.|Sống một mình rồi tôi mới biết gia đình quý giá thế nào.
+오늘날||오늘날 많은 사람이 온라인으로 쇼핑한다.|Ngày nay nhiều người mua sắm trên mạng.
+그러므로||시간은 돌아오지 않는다. 그러므로 아껴 써야 한다.|Thời gian không quay lại. Vì vậy phải dùng tiết kiệm.
+다만||누구나 올 수 있어요. 다만 예약이 필요해요.|Ai cũng đến được. Chỉ có điều cần đặt trước.
+달리||예상과 달리 시험이 쉬웠어요.|Khác với dự đoán, bài thi dễ.
+이어서||식사 후 이어서 공연을 보겠습니다.|Sau bữa ăn, tiếp theo chúng ta sẽ xem biểu diễn.
+그중||책을 세 권 샀는데 그중 한 권만 읽었어요.|Tôi mua ba quyển sách, trong đó mới đọc một quyển.
+인간||인간은 혼자 살 수 없다.|Con người không thể sống một mình.
+경험||여행은 좋은 경험이 됩니다.|Du lịch là một trải nghiệm tốt.
+세상||세상에는 다양한 사람이 있어요.|Trên đời có đủ kiểu người.
+덕분||선생님 덕분에 시험에 합격했어요.|Nhờ thầy cô mà tôi thi đỗ.
+도움||친구의 도움을 많이 받았어요.|Tôi được bạn giúp đỡ nhiều.
+중심||도서관은 도시의 중심에 있어요.|Thư viện nằm ở trung tâm thành phố.
+인물||그는 역사에서 중요한 인물이다.|Ông ấy là nhân vật quan trọng trong lịch sử.
+본인||신분증은 본인이 직접 받아야 합니다.|Giấy tờ tùy thân phải do chính chủ đến nhận.
+화가||이 그림을 그린 화가는 누구예요?|Họa sĩ vẽ bức tranh này là ai?
+저자||저자는 책에서 어린 시절을 이야기한다.|Trong sách, tác giả kể về thời thơ ấu.
+옮기다||책상을 창가로 옮겼어요.|Tôi đã chuyển cái bàn ra cạnh cửa sổ.
+지키다||약속은 꼭 지켜야 해요.|Lời hứa thì nhất định phải giữ.
+맡다||제가 발표를 맡기로 했어요.|Tôi nhận phần thuyết trình.
+답하다||다음을 읽고 질문에 답하십시오.|Hãy đọc đoạn sau và trả lời câu hỏi.
+붙이다||벽에 포스터를 붙였어요.|Tôi đã dán áp phích lên tường.
+걸리다||벽에 그림이 걸려 있어요.|Trên tường có treo bức tranh.
+풀다||운동으로 스트레스를 풀어요.|Tôi giải tỏa căng thẳng bằng cách tập thể thao.
+갖다||아이들이 책에 관심을 갖기 시작했다.|Bọn trẻ bắt đầu có hứng thú với sách.
+나타내다||이 그래프는 인구 변화를 나타낸다.|Biểu đồ này thể hiện sự thay đổi dân số.
+내놓다||회사가 새 제품을 내놓았다.|Công ty đã tung ra sản phẩm mới.
+뒤를 잇다||1위는 영화였고 음악이 그 뒤를 이었다.|Đứng đầu là phim, kế sau là âm nhạc.
+신경을 쓰다||요즘 건강에 신경을 쓰고 있어요.|Dạo này tôi để tâm đến sức khỏe.
+도움이 되다||이 책은 시험 준비에 도움이 돼요.|Quyển sách này có ích cho việc ôn thi.
+주목을 받다||신인 배우가 주목을 받고 있다.|Diễn viên mới đang được chú ý.
+책임을 지다||이 일은 제가 책임을 지겠습니다.|Việc này tôi sẽ chịu trách nhiệm.
+무리가 가다||오래 앉으면 허리에 무리가 가요.|Ngồi lâu thì hại lưng.
+균형을 잡다||일과 생활의 균형을 잡아야 해요.|Phải giữ cân bằng giữa công việc và cuộc sống.
+습관을 들이다||일찍 일어나는 습관을 들이세요.|Hãy tập thói quen dậy sớm.
+봉사 활동||주말마다 봉사 활동을 해요.|Cuối tuần nào tôi cũng đi tình nguyện.
+큰돈을 들이다||큰돈을 들여 집을 고쳤어요.|Tôi bỏ số tiền lớn sửa nhà.
+기후||기후가 변하면서 여름이 길어졌다.|Khí hậu thay đổi khiến mùa hè dài ra.
+겨울철||겨울철에는 길이 미끄러워요.|Mùa đông đường trơn.
+여름철||여름철에는 음식이 쉽게 상한다.|Mùa hè thức ăn dễ hỏng.
+얼다||강물이 꽁꽁 얼었어요.|Nước sông đóng băng cứng.
+얼음||물에 얼음을 넣어 주세요.|Cho đá vào nước giúp tôi.
+햇볕||이불을 햇볕에 말렸어요.|Tôi phơi chăn dưới nắng.
+산불||건조한 봄에는 산불을 조심해야 한다.|Mùa xuân khô hanh phải cẩn thận cháy rừng.
+바깥||바깥 날씨가 많이 추워요.|Thời tiết bên ngoài rất lạnh.
+창밖||창밖을 보니 눈이 오고 있었다.|Nhìn ra ngoài cửa sổ thì thấy tuyết đang rơi.
+그늘||나무 그늘에서 쉬었어요.|Tôi nghỉ dưới bóng cây.
+나뭇잎||가을이 되면 나뭇잎이 붉어진다.|Đến mùa thu lá cây chuyển đỏ.
+줄기||이 식물은 줄기가 길고 가늘다.|Cây này thân dài và mảnh.
+화분||창가에 작은 화분을 놓았어요.|Tôi đặt một chậu cây nhỏ cạnh cửa sổ.
+피다||봄이 되자 꽃이 피기 시작했다.|Vừa sang xuân hoa đã bắt đầu nở.
+향기||이 꽃은 향기가 아주 좋아요.|Hoa này hương rất thơm.
+바위||바위 위에 앉아서 쉬었어요.|Tôi ngồi nghỉ trên tảng đá.
+새끼||어미 새가 새끼에게 먹이를 준다.|Chim mẹ mớm mồi cho chim non.
+날개||새가 날개를 펴고 날아갔다.|Con chim dang cánh bay đi.
+숨다||고양이가 침대 밑에 숨었어요.|Con mèo trốn dưới gầm giường.
+날아다니다||꽃밭에 나비가 날아다녀요.|Bướm bay lượn trên vườn hoa.
+붉다||저녁 하늘이 붉게 물들었다.|Bầu trời chiều nhuộm đỏ.
+푸르다||푸른 바다를 보니 마음이 시원해요.|Nhìn biển xanh thấy lòng nhẹ nhõm.
+진하다||저는 진한 커피를 좋아해요.|Tôi thích cà phê đậm.
+짙다||안개가 짙어서 앞이 안 보여요.|Sương dày nên không thấy phía trước.
+환하다||아이가 환하게 웃었다.|Đứa bé cười rạng rỡ.
+비다||빈 자리가 하나도 없어요.|Không còn chỗ trống nào.
+수많다||수많은 사람이 축제에 모였다.|Rất nhiều người đã tụ tập ở lễ hội.
+놀랍다||아이의 기억력이 정말 놀라워요.|Trí nhớ của đứa bé thật đáng kinh ngạc.
+뚜렷하다||한국은 사계절이 뚜렷하다.|Hàn Quốc có bốn mùa rõ rệt.
+거대하다||바다에서 거대한 고래를 봤어요.|Tôi thấy con cá voi khổng lồ ngoài biển.
+물속에 잠기다||비가 많이 와서 다리가 물속에 잠겼다.|Mưa nhiều nên cầu chìm dưới nước.
+미세 먼지||미세 먼지가 심하면 마스크를 쓰세요.|Khi bụi mịn nhiều hãy đeo khẩu trang.
+첫눈이 오다||첫눈이 오면 만나기로 했어요.|Chúng tôi hẹn gặp khi tuyết đầu mùa rơi.
+열매를 맺다||오랜 노력이 드디어 열매를 맺었다.|Nỗ lực lâu dài cuối cùng đã đơm trái.
+씨를 뿌리다||봄에 밭에 씨를 뿌렸어요.|Mùa xuân tôi gieo hạt ngoài ruộng.
+해가 뜨다||해가 뜨는 것을 보러 바다에 갔어요.|Tôi ra biển ngắm mặt trời mọc.
+해가 지다||해가 지면 금방 추워져요.|Mặt trời lặn là lạnh ngay.
+바람을 쐬다||답답해서 바람을 쐬러 나갔어요.|Bí bách nên tôi ra ngoài hóng gió.
+멸종 위기||멸종 위기에 있는 동물을 보호해야 한다.|Phải bảo vệ động vật có nguy cơ tuyệt chủng.
+눈에 덮이다||온 마을이 하얀 눈에 덮였다.|Cả làng bị tuyết trắng phủ.
+글자||글자가 너무 작아서 안 보여요.|Chữ nhỏ quá nên không đọc được.
+문자||세종대왕은 새로운 문자를 만들었다.|Vua Sejong đã tạo ra chữ viết mới.
+수학||저는 수학보다 역사를 좋아해요.|Tôi thích môn sử hơn môn toán.
+유학생||유학생을 위한 행사가 열렸다.|Sự kiện dành cho du học sinh đã được tổ chức.
+학자||학자들은 그 원인을 연구하고 있다.|Các học giả đang nghiên cứu nguyên nhân đó.
+결론||회의가 길었지만 결론이 나지 않았다.|Họp lâu nhưng không ra kết luận.
+그래프||다음 그래프의 내용과 같은 것을 고르십시오.|Hãy chọn câu đúng với nội dung biểu đồ sau.
+도구||언어는 생각을 전하는 도구이다.|Ngôn ngữ là công cụ truyền đạt suy nghĩ.
+이론||이론보다 경험이 중요할 때도 있어요.|Cũng có lúc kinh nghiệm quan trọng hơn lý thuyết.
+기억력||잠을 잘 자면 기억력이 좋아진다.|Ngủ ngon thì trí nhớ tốt lên.
+비법||공부를 잘하는 비법이 뭐예요?|Bí quyết học giỏi là gì?
+그림책||아이에게 그림책을 읽어 줘요.|Tôi đọc sách tranh cho con.
+자체||참가하는 것 자체가 의미 있어요.|Bản thân việc tham gia đã có ý nghĩa.
+동시||두 사람이 동시에 대답했다.|Hai người trả lời cùng lúc.
+본래||이 건물은 본래 학교였어요.|Tòa nhà này vốn là trường học.
+근본적||근본적인 해결 방법을 찾아야 한다.|Phải tìm cách giải quyết tận gốc.
+배열하다||순서에 맞게 배열한 것을 고르십시오.|Hãy chọn câu sắp xếp đúng thứ tự.
+정의하다||행복을 한마디로 정의하기는 어렵다.|Khó định nghĩa hạnh phúc bằng một lời.
+따지다||가격과 품질을 꼼꼼히 따져 보세요.|Hãy xét kỹ giá và chất lượng.
+들여다보다||아이가 어항을 들여다보고 있다.|Đứa bé đang ngó vào bể cá.
+흔히||이런 실수는 흔히 볼 수 있어요.|Lỗi như thế này hay gặp.
+가령||가령 비가 온다면 어떻게 할까요?|Giả sử trời mưa thì làm thế nào?
+톡톡||친구가 어깨를 톡톡 쳤어요.|Bạn vỗ nhẹ vai tôi.
+한꺼번에||손님이 한꺼번에 많이 왔어요.|Khách kéo đến cùng một lúc.
+가까이||좀 더 가까이 와서 보세요.|Lại gần thêm chút mà xem.
+괜히||괜히 화를 내서 미안해요.|Xin lỗi vì tôi giận vô cớ.
+가만히||움직이지 말고 가만히 계세요.|Đừng cử động, xin ngồi yên.
+유난히||올겨울은 유난히 추워요.|Mùa đông năm nay lạnh khác thường.
+한동안||그는 한동안 말이 없었다.|Anh ấy im lặng một hồi.
+당분간||당분간 무리하지 말고 쉬세요.|Tạm thời đừng gắng sức mà hãy nghỉ ngơi.
+초점을 맞추다||이번 수업은 발음에 초점을 맞춥니다.|Buổi học này tập trung vào phát âm.
+중점을 두다||우리 학교는 회화에 중점을 두고 있다.|Trường tôi đặt trọng tâm vào hội thoại.
+목표를 세우다||새해에 목표를 세웠어요.|Năm mới tôi đã đặt mục tiêu.
+질문을 던지다||기자가 날카로운 질문을 던졌다.|Phóng viên đặt câu hỏi sắc bén.
+이해를 돕다||그림은 내용의 이해를 돕는다.|Tranh giúp hiểu nội dung dễ hơn.
+시험을 망치다||긴장해서 시험을 망쳤어요.|Vì căng thẳng nên tôi làm hỏng bài thi.
+문제를 풀다||매일 문제를 열 개씩 풀어요.|Mỗi ngày tôi giải mười bài.
+설문 조사||학생 200명에게 설문 조사를 했다.|Đã khảo sát 200 học sinh.
+전문 지식||이 일은 전문 지식이 필요합니다.|Việc này cần kiến thức chuyên môn.
+일리가 있다||그 사람 말도 일리가 있어요.|Lời người đó cũng có lý.
+작업||공사 작업이 밤까지 계속됐다.|Công việc thi công kéo dài đến đêm.
+인력||농촌에는 일할 인력이 부족하다.|Nông thôn thiếu nhân lực.
+노동자||외국인 노동자가 늘고 있다.|Số lao động nước ngoài đang tăng.
+임금||직원들이 임금 인상을 요구했다.|Nhân viên yêu cầu tăng lương.
+책임감||그 직원은 책임감이 강해요.|Nhân viên đó có tinh thần trách nhiệm cao.
+로봇||요즘 식당에서 로봇이 음식을 나른다.|Dạo này ở quán ăn rô-bốt bưng đồ ăn.
+휴대||작아서 휴대가 간편해요.|Nhỏ nên mang theo tiện.
+유통||유통 과정을 줄여 가격을 낮췄다.|Rút ngắn khâu phân phối để hạ giá.
+손해||장사가 안 돼서 손해를 봤어요.|Buôn bán không được nên bị lỗ.
+메시지||이 영화는 따뜻한 메시지를 전한다.|Bộ phim này truyền đi thông điệp ấm áp.
+국제||부산에서 국제 영화제가 열린다.|Liên hoan phim quốc tế diễn ra ở Busan.
+민간||이 이야기는 민간에 전해 내려온다.|Câu chuyện này lưu truyền trong dân gian.
+권력||왕은 강한 권력을 가지고 있었다.|Nhà vua có quyền lực mạnh.
+계층||이 제도는 모든 계층에 도움이 된다.|Chế độ này có ích cho mọi tầng lớp.
+외교||두 나라는 외교 관계를 맺었다.|Hai nước đã thiết lập quan hệ ngoại giao.
+공유||공유 자전거를 타고 출근해요.|Tôi đi làm bằng xe đạp dùng chung.
+기반||기술은 산업의 기반이다.|Công nghệ là nền tảng của công nghiệp.
+업종별||업종별로 평균 월급을 조사했다.|Khảo sát lương trung bình theo ngành.
+장애||그는 장애를 이겨 내고 선수가 되었다.|Anh ấy vượt qua khuyết tật để thành vận động viên.
+방문객||주말에는 방문객이 두 배로 늘어요.|Cuối tuần khách đến tăng gấp đôi.
+거치다||서류 심사를 거쳐 면접을 봅니다.|Qua vòng hồ sơ rồi phỏng vấn.
+거두다||우리 팀이 좋은 성적을 거두었다.|Đội tôi đã gặt hái thành tích tốt.
+넘기다||마감 날짜를 넘기면 안 돼요.|Không được để quá hạn chót.
+늦추다||회의 시간을 한 시간 늦췄어요.|Đã lùi giờ họp một tiếng.
+앞서다||이 회사는 기술에서 앞서 있다.|Công ty này đi trước về công nghệ.
+측정하다||매일 아침 체온을 측정하세요.|Mỗi sáng hãy đo thân nhiệt.
+작용하다||외모가 면접에 크게 작용하지는 않는다.|Ngoại hình không tác động lớn đến phỏng vấn.
+이뤄지다||드디어 꿈이 이뤄졌어요.|Cuối cùng ước mơ đã thành hiện thực.
+다하다||최선을 다하면 후회하지 않아요.|Dốc hết sức thì không hối tiếc.
+주고받다||우리는 자주 메일을 주고받아요.|Chúng tôi hay trao đổi email.
+위주로 하다||회화를 위주로 하는 수업이에요.|Đây là lớp lấy hội thoại làm chính.
+경력을 쌓다||작은 회사에서 경력을 쌓았어요.|Tôi tích lũy kinh nghiệm ở công ty nhỏ.
+휴가를 내다||하루 휴가를 내고 병원에 갔어요.|Tôi xin nghỉ một ngày để đi bệnh viện.
+비용이 들다||집을 고치는 데 비용이 많이 들었어요.|Sửa nhà tốn nhiều chi phí.
+효과를 거두다||광고가 큰 효과를 거두었다.|Quảng cáo đạt hiệu quả lớn.
+문을 닫다||손님이 없어서 가게가 문을 닫았다.|Không có khách nên quán đóng cửa.
+반응이 뜨겁다||새 노래에 대한 반응이 뜨겁다.|Bài hát mới được đón nhận nồng nhiệt.
+인기를 얻다||이 드라마는 해외에서도 인기를 얻었다.|Bộ phim này được yêu thích cả ở nước ngoài.
+눈에 띄게||실력이 눈에 띄게 늘었어요.|Năng lực tiến bộ trông thấy.
+큰돈을 벌다||그는 작은 가게로 큰돈을 벌었다.|Anh ấy kiếm nhiều tiền nhờ cửa hàng nhỏ.
+고개||고개를 돌려 뒤를 보았다.|Tôi quay đầu nhìn ra sau.
+시력||어두운 곳에서 책을 보면 시력이 나빠져요.|Đọc sách chỗ tối thì thị lực kém đi.
+치아||치아 건강을 위해 단것을 줄이세요.|Để răng khỏe hãy bớt đồ ngọt.
+수염||아버지는 매일 아침 수염을 깎으세요.|Bố cạo râu mỗi sáng.
+손톱||손톱이 길어서 깎았어요.|Móng tay dài nên tôi cắt.
+발바닥||오래 걸어서 발바닥이 아파요.|Đi bộ lâu nên đau lòng bàn chân.
+생명||의사는 사람의 생명을 다룬다.|Bác sĩ nắm trong tay sinh mạng con người.
+몸속||물은 몸속의 나쁜 물질을 내보낸다.|Nước đào thải chất xấu trong cơ thể.
+머릿속||머릿속이 복잡해서 잠이 안 와요.|Trong đầu rối bời nên không ngủ được.
+뒷모습||아버지의 뒷모습이 작아 보였다.|Bóng lưng của bố trông nhỏ bé.
+질병||손만 잘 씻어도 질병을 막을 수 있다.|Chỉ cần rửa tay kỹ cũng ngừa được bệnh.
+수술||수술이 잘 끝나서 다행이에요.|May mà ca mổ thành công.
+고통||환자는 고통을 참고 있었다.|Bệnh nhân đang chịu đựng cơn đau.
+응급실||밤에 배가 아파서 응급실에 갔어요.|Đêm đau bụng nên tôi vào phòng cấp cứu.
+교통사고||교통사고로 다리를 다쳤어요.|Tôi bị thương ở chân vì tai nạn giao thông.
+면허||운전 면허를 따려고 연습해요.|Tôi luyện tập để lấy bằng lái.
+검진||일 년에 한 번 건강 검진을 받으세요.|Hãy khám sức khỏe mỗi năm một lần.
+앓다||그는 오랫동안 병을 앓았다.|Anh ấy bị bệnh lâu.
+해치다||담배는 건강을 해쳐요.|Thuốc lá làm hại sức khỏe.
+건지다||수술을 받고 목숨을 건졌다.|Phẫu thuật xong giữ được mạng.
+숙이다||머리를 숙여 인사했어요.|Tôi cúi đầu chào.
+내밀다||그가 먼저 손을 내밀었다.|Anh ấy chìa tay ra trước.
+뻗다||다리를 쭉 뻗고 앉았어요.|Tôi ngồi duỗi thẳng chân.
+일어서다||모두 자리에서 일어서 박수를 쳤다.|Mọi người đứng dậy vỗ tay.
+떨다||아이가 추워서 몸을 떨었다.|Đứa bé run vì lạnh.
+당기다||문을 앞으로 당기세요.|Hãy kéo cửa về phía mình.
+두드리다||누가 문을 두드려요.|Có ai đang gõ cửa.
+쏘다||화살을 쏘아 과녁을 맞혔다.|Bắn mũi tên trúng đích.
+따라가다||안내하는 사람을 따라가세요.|Hãy đi theo người hướng dẫn.
+달려가다||아이가 엄마에게 달려갔다.|Đứa bé chạy đến bên mẹ.
+의식을 잃다||그는 갑자기 의식을 잃고 쓰러졌다.|Anh ấy bỗng bất tỉnh ngã xuống.
+부상을 입다||경기 중에 부상을 입었다.|Bị thương giữa trận đấu.
+시력을 잃다||그는 사고로 시력을 잃었다.|Anh ấy mất thị lực vì tai nạn.
+목숨을 구하다||소방관이 아이의 목숨을 구했다.|Lính cứu hỏa đã cứu mạng đứa bé.
+숨을 참다||물속에서 숨을 참아 보세요.|Hãy thử nín thở dưới nước.
+숨이 차다||계단을 뛰어 올라와서 숨이 차요.|Chạy lên cầu thang nên thở dốc.
+눈을 감다||눈을 감고 음악을 들었어요.|Tôi nhắm mắt nghe nhạc.
+건강 관리||나이가 들수록 건강 관리가 중요해요.|Càng có tuổi, chăm sóc sức khỏe càng quan trọng.
+건강 검진||일 년에 한 번 건강 검진을 받아요.|Mỗi năm tôi khám sức khỏe một lần.
+진땀이 나다||너무 긴장해서 진땀이 났어요.|Căng thẳng quá nên toát mồ hôi hột.
+전기||갑자기 전기가 나갔어요.|Tự nhiên mất điện.
+이불||추우니까 이불을 덮고 자요.|Lạnh nên đắp chăn mà ngủ.
+청소기||청소기 소리가 너무 커요.|Tiếng máy hút bụi to quá.
+지붕||지붕 위에 눈이 쌓였다.|Tuyết đọng trên mái nhà.
+옥상||옥상에 작은 정원을 만들었어요.|Tôi làm khu vườn nhỏ trên sân thượng.
+기둥||집의 기둥은 나무로 만들었다.|Cột nhà làm bằng gỗ.
+난방||난방을 너무 세게 틀지 마세요.|Đừng bật sưởi mạnh quá.
+달걀||달걀을 삶아서 먹었어요.|Tôi luộc trứng ăn.
+골목길||골목길에서 아이들이 놀고 있어요.|Bọn trẻ đang chơi trong ngõ.
+집안||집안 분위기가 따뜻해요.|Không khí gia đình ấm áp.
+잠들다||책을 읽다가 잠들었어요.|Đang đọc sách thì ngủ thiếp đi.
+덮다||냄비 뚜껑을 덮고 끓이세요.|Đậy vung nồi rồi đun.
+끓다||물이 끓으면 라면을 넣으세요.|Nước sôi thì cho mì vào.
+식다||음식이 식기 전에 드세요.|Hãy ăn trước khi thức ăn nguội.
+묶다||긴 머리를 뒤로 묶었어요.|Tôi buộc tóc dài ra sau.
+입히다||아이에게 따뜻한 옷을 입혔어요.|Tôi mặc áo ấm cho con.
+먹이다||아이에게 밥을 먹이고 출근해요.|Tôi cho con ăn rồi đi làm.
+바르다||빵에 잼을 발라 먹었어요.|Tôi phết mứt lên bánh mì ăn.
+올려놓다||가방을 의자 위에 올려놓으세요.|Hãy đặt túi lên ghế.
+버려지다||길에 버려진 고양이를 데려왔어요.|Tôi mang về con mèo bị bỏ rơi ngoài đường.
+찾아오다||옛날 친구가 집에 찾아왔어요.|Bạn cũ tìm đến nhà tôi.
+오가다||이 길은 오가는 사람이 많아요.|Con đường này đông người qua lại.
+넘어가다||다음 문제로 넘어갑시다.|Chúng ta chuyển sang câu tiếp theo.
+막히다||길이 막혀서 늦었어요.|Tắc đường nên tôi đến muộn.
+놓이다||책상 위에 편지가 놓여 있었다.|Trên bàn có đặt một bức thư.
+한쪽||길 한쪽에 차를 세웠어요.|Tôi đỗ xe ở một bên đường.
+앞쪽||앞쪽 자리에 앉고 싶어요.|Tôi muốn ngồi phía trước.
+위쪽||위쪽 선반에 그릇이 있어요.|Bát ở trên giá phía trên.
+전날||시험 전날에는 일찍 자요.|Hôm trước ngày thi tôi ngủ sớm.
+오래전||그 일은 오래전에 끝났어요.|Việc đó xong từ lâu rồi.
+불을 끄다||나갈 때 꼭 불을 끄세요.|Khi ra ngoài nhớ tắt đèn.
+불을 켜다||방이 어두워서 불을 켰어요.|Phòng tối nên tôi bật đèn.
+가득 차다||식당이 손님으로 가득 찼어요.|Quán đầy khách.
+고장이 나다||세탁기가 고장이 나서 수리했어요.|Máy giặt hỏng nên tôi đã sửa.
+물을 주다||화분에 일주일에 한 번 물을 줘요.|Tôi tưới chậu cây mỗi tuần một lần.
+잠이 깨다||시끄러운 소리에 잠이 깼어요.|Tôi tỉnh giấc vì tiếng ồn.
+냄새가 배다||옷에 음식 냄새가 뱄어요.|Áo bị ám mùi thức ăn.
+교통 체증||교통 체증이 심해서 지하철을 탔다.|Kẹt xe nặng nên tôi đi tàu điện.
+약속 시간||약속 시간에 늦지 마세요.|Đừng trễ giờ hẹn.
+길을 잃다||낯선 도시에서 길을 잃었어요.|Tôi bị lạc đường ở thành phố lạ.
+건축||그는 대학에서 건축을 전공했다.|Anh ấy học chuyên ngành kiến trúc ở đại học.
+물감||물감으로 하늘을 파랗게 칠했다.|Tôi tô bầu trời xanh bằng màu vẽ.
+예술가||젊은 예술가들의 작품을 전시한다.|Trưng bày tác phẩm của các nghệ sĩ trẻ.
+콘서트||콘서트 표가 금방 다 팔렸어요.|Vé hòa nhạc bán hết ngay.
+전시장||전시장 안에서는 사진을 찍을 수 없어요.|Không được chụp ảnh trong khu triển lãm.
+조각||케이크 한 조각만 먹을게요.|Tôi chỉ ăn một miếng bánh thôi.
+문화유산||이 절은 세계 문화유산이다.|Ngôi chùa này là di sản văn hóa thế giới.
+감동||그 영화는 큰 감동을 주었다.|Bộ phim đó làm người ta rất cảm động.
+패션||그는 패션에 관심이 많아요.|Anh ấy rất quan tâm đến thời trang.
+박수||관객들이 큰 박수를 보냈다.|Khán giả vỗ tay thật lớn.
+새기다||나무에 이름을 새겼다.|Khắc tên lên gỗ.
+수록되다||이 노래는 새 앨범에 수록되었다.|Bài này có trong album mới.
+펼쳐지다||눈앞에 넓은 들판이 펼쳐졌다.|Cánh đồng rộng trải ra trước mắt.
+드러나다||그림에 화가의 성격이 드러난다.|Tính cách họa sĩ hiện rõ trong tranh.
+지니다||이 물건은 특별한 의미를 지니고 있다.|Món đồ này mang ý nghĩa đặc biệt.
+삼다||그는 실패를 교훈으로 삼았다.|Anh ấy lấy thất bại làm bài học.
+띄다||거리에서 외국인이 자주 눈에 띈다.|Trên phố hay thấy người nước ngoài.
+번갈아||두 가수가 번갈아 노래를 불렀다.|Hai ca sĩ thay phiên nhau hát.
+우승하다||우리 학교가 대회에서 우승했어요.|Trường tôi vô địch giải đấu.
+선보이다||가수가 새 노래를 선보였다.|Ca sĩ ra mắt bài hát mới.
+믿음||친구 사이에는 믿음이 중요해요.|Giữa bạn bè, niềm tin rất quan trọng.
+정성||어머니의 정성이 담긴 음식이에요.|Đây là món ăn chứa đựng tấm lòng của mẹ.
+동기||한국어를 배우게 된 동기가 뭐예요?|Động lực khiến bạn học tiếng Hàn là gì?
+세월||세월이 참 빠르네요.|Năm tháng trôi nhanh thật.
+오랜||우리는 오랜 친구 사이예요.|Chúng tôi là bạn lâu năm.
+강력하다||강력한 태풍이 올라오고 있다.|Cơn bão mạnh đang tiến lên.
+아름다움||한옥의 아름다움에 반했어요.|Tôi mê vẻ đẹp của nhà truyền thống Hàn.
+넉넉하다||시간이 넉넉하니까 천천히 하세요.|Thời gian dư dả nên cứ làm từ từ.
+전통문화||외국인들이 전통문화를 체험했다.|Người nước ngoài trải nghiệm văn hóa truyền thống.
+무형||판소리는 무형 문화재이다.|Pansori là di sản phi vật thể.
+조화를 이루다||건물이 자연과 조화를 이룬다.|Tòa nhà hài hòa với thiên nhiên.
+시선을 끌다||화려한 옷이 시선을 끌었다.|Bộ đồ sặc sỡ thu hút ánh nhìn.
+관심을 끌다||독특한 광고가 사람들의 관심을 끌었다.|Quảng cáo độc đáo gây chú ý với mọi người.
+상을 받다||그림 대회에서 상을 받았어요.|Tôi nhận giải ở cuộc thi vẽ.
+감명을 받다||그 책을 읽고 감명을 받았어요.|Đọc quyển sách đó tôi rất xúc động.
+눈물을 보이다||아버지가 처음으로 눈물을 보이셨다.|Lần đầu tiên bố rơi lệ.
+국제 영화제||그 배우는 국제 영화제에서 상을 탔다.|Diễn viên đó đoạt giải ở liên hoan phim quốc tế.
+전통 시장||전통 시장은 값이 싸고 정이 있어요.|Chợ truyền thống giá rẻ mà có tình người.
+화제를 모으다||배우의 결혼 소식이 화제를 모았다.|Tin diễn viên kết hôn được bàn tán nhiều.
+이름을 짓다||할아버지가 아기 이름을 지어 주셨어요.|Ông đã đặt tên cho em bé.
+슬픔||시간이 지나면 슬픔도 줄어들어요.|Thời gian trôi thì nỗi buồn cũng vơi.
+아픔||가족을 잃은 아픔을 겪었다.|Trải qua nỗi đau mất người thân.
+짜증스럽다||아이가 짜증스러운 목소리로 대답했다.|Đứa bé trả lời giọng bực bội.
+감격스럽다||금메달을 딴 감격스러운 순간이었다.|Đó là khoảnh khắc xúc động khi giành huy chương vàng.
+난처하다||친구의 부탁을 받고 난처했어요.|Nhận lời nhờ của bạn mà tôi khó xử.
+쑥스럽다||칭찬을 들으니 쑥스럽네요.|Được khen nên tôi thấy ngượng.
+괴로워하다||그는 실수 때문에 괴로워했다.|Anh ấy dằn vặt vì lỗi lầm.
+찌푸리다||그는 얼굴을 찌푸리며 나갔다.|Anh ấy nhăn mặt đi ra.
+흥미진진하다||이야기가 흥미진진해서 잠이 안 와요.|Chuyện hấp dẫn quá nên tôi không ngủ được.
+발길||축제를 찾는 사람들의 발길이 이어졌다.|Người đến lễ hội nối tiếp không ngừng.
+마주치다||길에서 우연히 선생님과 마주쳤어요.|Tôi tình cờ gặp thầy cô trên đường.
+마주하다||두 사람은 마주하고 앉았다.|Hai người ngồi đối diện nhau.
+맞서다||그들은 어려움에 맞서 싸웠다.|Họ đã chiến đấu chống lại khó khăn.
+맞대다||두 사람은 머리를 맞대고 의논했다.|Hai người chụm đầu bàn bạc.
+건네다||그는 나에게 명함을 건넸다.|Anh ấy đưa tôi tấm danh thiếp.
+속이다||친구를 속이면 안 돼요.|Không được lừa bạn bè.
+무시하다||다른 사람의 의견을 무시하지 마세요.|Đừng phớt lờ ý kiến người khác.
+혼내다||아이를 너무 혼내지 마세요.|Đừng mắng con quá.
+손잡다||부부가 손잡고 공원을 걸어요.|Vợ chồng nắm tay đi dạo công viên.
+떠나보내다||딸을 유학 떠나보내고 많이 울었어요.|Tiễn con gái đi du học, tôi khóc nhiều.
+그저||저는 그저 할 일을 했을 뿐이에요.|Tôi chỉ làm việc mình phải làm thôi.
+어쩌다||어쩌다 한 번씩 만나요.|Thỉnh thoảng chúng tôi mới gặp.
+겨우||막차를 겨우 탔어요.|Chật vật lắm tôi mới lên được chuyến cuối.
+절대로||비밀이니까 절대로 말하지 마세요.|Bí mật nên tuyệt đối đừng nói.
+갈수록||경쟁이 갈수록 심해지고 있다.|Cạnh tranh càng ngày càng gay gắt.
+어느새||어느새 가을이 왔네요.|Thu đến từ lúc nào không hay.
+아예||피곤해서 아예 전화를 껐어요.|Mệt nên tôi tắt hẳn điện thoại.
+묵묵히||그는 묵묵히 자기 일을 한다.|Anh ấy lặng lẽ làm việc của mình.
+되도록||되도록 빨리 연락해 주세요.|Hãy liên lạc với tôi càng sớm càng tốt.
+저마다||사람들은 저마다 생각이 다르다.|Mỗi người một suy nghĩ.
+말을 걸다||옆 사람이 먼저 말을 걸었어요.|Người bên cạnh bắt chuyện trước.
+관계를 맺다||좋은 관계를 맺으려면 잘 들어야 한다.|Muốn có quan hệ tốt thì phải biết lắng nghe.
+발길이 끊기다||겨울이 되자 손님의 발길이 끊겼다.|Vào đông khách không lui tới nữa.
+용기를 내다||용기를 내서 좋아한다고 말했어요.|Tôi lấy can đảm nói lời thích.
+눈치를 보다||눈치를 보지 말고 말하세요.|Cứ nói đi, đừng dè chừng.
+눈치가 보이다||혼자 일찍 퇴근하려니 눈치가 보여요.|Về sớm một mình nên thấy ngại.
+손을 잡다||두 회사가 손을 잡았다.|Hai công ty đã bắt tay hợp tác.
+연락이 끊기다||졸업 후에 연락이 끊겼어요.|Sau khi tốt nghiệp thì mất liên lạc.
+신뢰를 쌓다||작은 약속을 지키며 신뢰를 쌓았다.|Giữ từng lời hứa nhỏ mà xây dựng lòng tin.
+마음을 전하다||편지로 고마운 마음을 전했어요.|Tôi gửi lòng biết ơn qua bức thư.
+인하다||폭우로 인해 길이 막혔다.|Do mưa lớn nên đường bị tắc.
+의하다||뉴스에 의하면 내일 눈이 온대요.|Theo tin tức thì mai có tuyết.
+관하다||한국 역사에 관한 책을 읽었어요.|Tôi đọc sách về lịch sử Hàn Quốc.
+불구하다||비가 오는데도 불구하고 많이 왔다.|Mặc dù trời mưa, người đến vẫn đông.
+중단되다||비 때문에 경기가 중단됐다.|Trận đấu bị ngừng vì mưa.
+한정되다||좌석이 한정되어 있으니 서두르세요.|Chỗ ngồi có hạn nên hãy nhanh lên.
+가하다||너무 힘을 가하면 부러져요.|Dùng lực mạnh quá sẽ gãy.
+부여하다||작은 일에도 의미를 부여한다.|Trao ý nghĩa cho cả những việc nhỏ.
+취하다||정부는 강한 태도를 취했다.|Chính phủ có thái độ cứng rắn.
+대다||전시된 작품에 손을 대지 마세요.|Xin đừng chạm tay vào tác phẩm trưng bày.
+높아지다||한국어에 대한 관심이 높아졌다.|Sự quan tâm đến tiếng Hàn đã tăng cao.
+작아지다||아이가 커서 옷이 작아졌어요.|Con lớn nên áo thành chật.
+쉬워지다||연습할수록 쉬워질 거예요.|Càng luyện sẽ càng dễ hơn.
+적어지다||요즘 책을 읽는 사람이 적어졌다.|Dạo này người đọc sách ít đi.
+벌어지다||두 나라 사이에 전쟁이 벌어졌다.|Chiến tranh nổ ra giữa hai nước.
+겹치다||약속이 겹쳐서 하나를 취소했어요.|Trùng hẹn nên tôi hủy một cái.
+갈라지다||땅이 말라서 갈라졌다.|Đất khô nên nứt ra.
+잠기다||비가 많이 와서 도로가 물에 잠겼다.|Mưa lớn nên đường chìm trong nước.
+살아남다||그 사고에서 두 명만 살아남았다.|Chỉ hai người sống sót sau tai nạn đó.
+덜다||밥이 많으니까 조금 덜어 주세요.|Cơm nhiều quá, bớt cho tôi một ít.
+내부||건물 내부는 금연입니다.|Bên trong tòa nhà cấm hút thuốc.
+높이||이 산은 높이가 2,000미터이다.|Ngọn núi này cao 2.000 mét.
+가로||가로 30, 세로 20센티미터예요.|Ngang 30, dọc 20 xăng-ti-mét.
+눈앞||시험이 눈앞으로 다가왔다.|Kỳ thi đã đến trước mắt.
+도심||도심은 주차하기가 어려워요.|Trung tâm thành phố khó đỗ xe.
+직후||졸업 직후에 취직했어요.|Ngay sau khi tốt nghiệp tôi có việc.
+직전||출발 직전에 표를 샀어요.|Ngay trước lúc khởi hành tôi mới mua vé.
+한때||그는 한때 유명한 가수였다.|Anh ấy từng là ca sĩ nổi tiếng một thời.
+첫날||출근 첫날이라 떨려요.|Ngày đầu đi làm nên tôi hồi hộp.
+상당수||학생 상당수가 찬성했다.|Khá đông học sinh tán thành.
+영향을 끼치다||부모는 아이에게 큰 영향을 끼친다.|Cha mẹ ảnh hưởng lớn đến con cái.
+어려움을 겪다||처음에는 언어 때문에 어려움을 겪었어요.|Ban đầu tôi gặp khó khăn vì ngôn ngữ.
+불편을 겪다||공사로 주민들이 불편을 겪고 있다.|Người dân gặp bất tiện vì công trình.
+반을 넘다||찬성하는 사람이 반을 넘었다.|Người tán thành vượt quá một nửa.
+발걸음을 돌리다||문이 닫혀 있어서 발걸음을 돌렸어요.|Cửa đóng nên tôi quay về.
+비중을 차지하다||식비가 가장 큰 비중을 차지한다.|Tiền ăn chiếm tỷ trọng lớn nhất.
+안정을 찾다||물가가 점차 안정을 찾고 있다.|Vật giá đang dần ổn định trở lại.
+숨통이 트이다||빚을 갚고 나니 숨통이 트여요.|Trả nợ xong thấy dễ thở hơn.
+얼마 안 되다||월급이 얼마 안 돼서 저축을 못 해요.|Lương chẳng đáng bao nhiêu nên không tiết kiệm được.
+기대에 미치지 못하다||이번 결과는 기대에 미치지 못했다.|Kết quả lần này không như kỳ vọng.
+디지털||디지털 시대에는 정보가 빠르게 퍼진다.|Thời đại số, thông tin lan nhanh.
+시스템||새 시스템으로 업무가 편해졌어요.|Nhờ hệ thống mới công việc tiện hơn.
+데이터||휴대폰 데이터를 다 써 버렸어요.|Tôi dùng hết dữ liệu điện thoại rồi.
+인공||공원에 인공 호수를 만들었다.|Người ta làm hồ nhân tạo trong công viên.
+설계||건물의 설계는 유명한 건축가가 맡았다.|Kiến trúc sư nổi tiếng phụ trách thiết kế tòa nhà.
+제조||제조 날짜를 확인하고 사세요.|Hãy kiểm tra ngày sản xuất rồi mua.
+가공||과일을 가공해서 잼을 만든다.|Chế biến trái cây làm mứt.
+부속품||부속품을 바꾸면 고칠 수 있어요.|Thay phụ tùng là sửa được.
+스마트폰||스마트폰을 오래 보면 눈이 나빠져요.|Nhìn điện thoại lâu thì hại mắt.
+지상||주차장은 지상 3층에 있습니다.|Bãi đỗ xe ở tầng 3 trên mặt đất.
+재다||키를 재 보니 2센티미터가 컸어요.|Đo chiều cao thấy cao thêm 2 xăng-ti-mét.
+나르다||이삿짐을 나르느라 힘들었어요.|Khuân đồ chuyển nhà vất vả.
+묶이다||개가 나무에 묶여 있어요.|Con chó bị buộc vào cây.
+확장하다||도로를 확장하는 공사를 하고 있다.|Đang thi công mở rộng đường.
+되살리다||옛 거리의 모습을 되살렸다.|Khôi phục dáng vẻ con phố xưa.
+억제하다||이 약은 식욕을 억제한다.|Thuốc này kìm hãm cảm giác thèm ăn.
+접히다||종이가 반으로 접혀 있었다.|Tờ giấy được gấp làm đôi.
+갇히다||엘리베이터에 30분 동안 갇혔어요.|Tôi bị kẹt trong thang máy 30 phút.
+고정하다||책장을 벽에 고정했어요.|Tôi đã cố định kệ sách vào tường.
+벗겨지다||페인트가 오래돼서 벗겨졌다.|Sơn cũ nên bị bong.
+미생물||눈에 안 보이는 미생물이 많다.|Có nhiều vi sinh vật không nhìn thấy bằng mắt.
+광물||이 산에서는 귀한 광물이 나온다.|Núi này có khoáng vật quý.
+색소||이 음료에는 색소가 들어 있지 않다.|Đồ uống này không có phẩm màu.
+탄소||나무는 공기 중의 탄소를 줄여 준다.|Cây giúp giảm các-bon trong không khí.
+물기||그릇의 물기를 닦아 주세요.|Hãy lau khô nước trên bát.
+방울||땀이 한 방울 떨어졌다.|Một giọt mồ hôi rơi xuống.
+태양광||이 마을은 태양광으로 전기를 만든다.|Làng này làm ra điện từ ánh sáng mặt trời.
+천연||이 비누는 천연 재료로 만들었다.|Xà phòng này làm từ nguyên liệu tự nhiên.
+목재||좋은 목재로 만든 가구예요.|Đây là đồ nội thất làm bằng gỗ tốt.
+사용법||사용법을 읽고 버튼을 누르세요.|Hãy đọc cách dùng rồi nhấn nút.
+전자 기기||자기 전에 전자 기기를 끄세요.|Hãy tắt thiết bị điện tử trước khi ngủ.
+첨단 기술||첨단 기술로 만든 자동차예요.|Đây là ô tô làm bằng công nghệ tiên tiến.
+생산 비용||생산 비용이 올라서 가격도 올랐다.|Chi phí sản xuất tăng nên giá cũng tăng.
+가전 제품||이사하면서 가전 제품을 새로 샀어요.|Chuyển nhà nên tôi mua mới đồ điện gia dụng.
+버튼을 누르다||파란색 버튼을 누르면 문이 열려요.|Nhấn nút xanh là cửa mở.
+구멍을 뚫다||벽에 작은 구멍을 뚫었어요.|Tôi khoan một lỗ nhỏ trên tường.
+금이 가다||유리컵에 금이 갔어요.|Cốc thủy tinh bị rạn.
+시동을 걸다||차에 시동을 걸고 출발했다.|Nổ máy xe rồi xuất phát.
+속도를 줄이다||학교 앞에서는 속도를 줄이세요.|Trước trường học hãy giảm tốc độ.
+시범 운영||새 버스 노선을 시범 운영한다.|Vận hành thử tuyến xe buýt mới.
+첫걸음||도전은 성공의 첫걸음이다.|Thử thách là bước đầu tiên của thành công.
+신념||그는 신념을 끝까지 지켰다.|Anh ấy giữ vững niềm tin đến cùng.
+임무||경찰은 맡은 임무를 다했다.|Cảnh sát hoàn thành nhiệm vụ được giao.
+학업||일하면서 학업을 계속하고 있어요.|Tôi vừa làm vừa tiếp tục việc học.
+불씨||작은 불씨가 큰 산불이 되었다.|Tàn lửa nhỏ thành cháy rừng lớn.
+방해물||길에 있던 방해물을 치웠다.|Dọn vật cản trên đường.
+활기||시장은 아침부터 활기가 넘쳐요.|Chợ tràn đầy sức sống từ sáng sớm.
+고난||많은 고난을 이겨 내고 성공했다.|Vượt qua nhiều gian khổ và thành công.
+정체||그 사람의 정체는 아무도 모른다.|Không ai biết danh tính người đó.
+보람||학생이 합격하면 큰 보람을 느껴요.|Học sinh đỗ thì tôi thấy công việc rất ý nghĩa.
+애쓰다||모두가 문제를 해결하려고 애썼다.|Mọi người đều cố gắng giải quyết vấn đề.
+버티다||힘들어도 조금만 더 버티세요.|Dù mệt cũng cố chịu thêm chút nữa.
+힘쓰다||정부는 물가 안정에 힘쓰고 있다.|Chính phủ đang nỗ lực ổn định vật giá.
+지켜보다||부모님은 말없이 지켜보셨다.|Bố mẹ lặng lẽ dõi theo.
+살아오다||저는 평생 정직하게 살아왔어요.|Cả đời tôi sống trung thực.
+일깨우다||이 책은 삶의 의미를 일깨워 준다.|Quyển sách này thức tỉnh về ý nghĩa cuộc sống.
+달성하다||목표를 달성해서 기뻐요.|Tôi vui vì đạt được mục tiêu.
+도망치다||도둑이 뒷문으로 도망쳤다.|Tên trộm chạy trốn qua cửa sau.
+쫓다||경찰이 도둑을 쫓고 있다.|Cảnh sát đang đuổi theo tên trộm.
+꺼리다||사람들은 힘든 일을 꺼린다.|Người ta né tránh việc nặng nhọc.
+당당하다||면접에서 당당하게 대답하세요.|Hãy trả lời thật tự tin khi phỏng vấn.
+만만하다||이번 시험은 만만하지 않아요.|Kỳ thi lần này không dễ xơi đâu.
+불리하다||나이가 많으면 취업에 불리하다.|Lớn tuổi thì bất lợi khi xin việc.
+흔하다||이 이름은 한국에서 아주 흔해요.|Tên này ở Hàn Quốc rất phổ biến.
+유연하다||생각이 유연한 사람이 문제를 잘 푼다.|Người suy nghĩ linh hoạt giải quyết vấn đề giỏi.
+과도하다||과도한 운동은 오히려 해롭다.|Tập quá mức ngược lại có hại.
+일관되다||그의 주장은 처음부터 일관되었다.|Chủ trương của anh ấy nhất quán từ đầu.
+별다르다||아직 별다른 문제는 없어요.|Chưa có vấn đề gì đặc biệt.
+색다른||주말에 색다른 요리를 해 봤어요.|Cuối tuần tôi nấu thử món khác lạ.
+값비싸다||값비싼 선물보다 마음이 중요해요.|Tấm lòng quan trọng hơn món quà đắt tiền.
+노력을 기울이다||품질을 높이는 데 노력을 기울였다.|Đã dồn nỗ lực nâng cao chất lượng.
+큰마음을 먹다||큰마음을 먹고 비싼 컴퓨터를 샀어요.|Tôi bấm bụng mua cái máy tính đắt tiền.
+이를 악물다||이를 악물고 끝까지 달렸다.|Tôi cắn răng chạy đến cùng.
+벽에 부딪히다||계획이 돈 문제로 벽에 부딪혔다.|Kế hoạch bế tắc vì chuyện tiền nong.
+애를 먹다||길을 몰라서 애를 먹었어요.|Không biết đường nên tôi khổ sở.
+좌절을 겪다||여러 번 좌절을 겪었지만 포기하지 않았다.|Thất bại nhiều lần nhưng không bỏ cuộc.
+한숨을 쉬다||그는 성적표를 보고 한숨을 쉬었다.|Anh ấy nhìn bảng điểm rồi thở dài.
+몸을 아끼지 않다||소방관들은 몸을 아끼지 않고 불을 껐다.|Lính cứu hỏa không tiếc sức dập lửa.
+힘을 내다||조금만 더 힘을 내세요.|Cố lên một chút nữa nào.
+용기를 주다||선생님의 말씀이 저에게 용기를 줬어요.|Lời thầy cô tiếp thêm can đảm cho tôi.
+상점||거리의 상점들이 문을 닫았다.|Các cửa hàng trên phố đã đóng cửa.
+전문점||커피 전문점이 많이 생겼어요.|Nhiều cửa hàng cà phê mọc lên.
+이용료||수영장 이용료는 오천 원입니다.|Phí dùng bể bơi là năm nghìn won.
+임대료||임대료가 올라서 가게를 옮겼다.|Tiền thuê tăng nên chuyển cửa hàng.
+집값||서울은 집값이 너무 비싸요.|Giá nhà ở Seoul đắt quá.
+인건비||인건비를 줄이려고 기계를 들여놓았다.|Lắp máy để giảm chi phí nhân công.
+기부금||모은 기부금은 병원에 전달됩니다.|Tiền quyên góp sẽ được chuyển cho bệnh viện.
+특산물||이 지역의 특산물은 사과예요.|Đặc sản vùng này là táo.
+모델||새 모델은 화면이 더 커요.|Mẫu mới có màn hình to hơn.
+구매액||온라인 구매액이 해마다 늘고 있다.|Số tiền mua hàng trên mạng tăng hằng năm.
+서비스업||서비스업에서 일하는 사람이 많아졌다.|Người làm ngành dịch vụ nhiều lên.
+제조업||이 도시는 제조업이 발달했다.|Thành phố này phát triển ngành sản xuất.
+팀장||팀장님께 보고서를 드렸어요.|Tôi đã đưa báo cáo cho trưởng nhóm.
+재택근무||일주일에 이틀은 재택근무를 해요.|Tôi làm việc ở nhà hai ngày một tuần.
+휴직||아이를 낳고 1년 동안 휴직했어요.|Sinh con xong tôi tạm nghỉ một năm.
+신규||신규 회원에게 선물을 드립니다.|Tặng quà cho hội viên mới.
+고가||고가의 제품일수록 잘 살펴봐야 한다.|Hàng giá càng cao càng phải xem kỹ.
+수익금||바자회 수익금은 이웃을 돕는 데 쓴다.|Tiền thu từ hội chợ dùng để giúp hàng xóm.
+출처||글을 쓸 때 출처를 밝혀야 한다.|Khi viết phải ghi rõ nguồn.
+저작권||저작권을 지키는 것은 당연하다.|Tôn trọng bản quyền là đương nhiên.
+불법||여기에 주차하는 것은 불법이에요.|Đỗ xe ở đây là trái luật.
+택하다||그는 돈보다 꿈을 택했다.|Anh ấy chọn ước mơ thay vì tiền.
+어기다||규칙을 어기면 벌금을 내야 해요.|Vi phạm quy định thì phải nộp phạt.
+강요하다||아이에게 공부를 강요하지 마세요.|Đừng ép con học.
+밀리다||밀린 월세를 한꺼번에 냈다.|Trả một lần tiền nhà còn nợ.
+들여오다||외국에서 새 기술을 들여왔다.|Đưa công nghệ mới từ nước ngoài về.
+두드러지다||온라인 판매의 증가가 두드러졌다.|Mức tăng bán hàng trên mạng rõ rệt.
+한하다||할인은 회원에 한합니다.|Giảm giá chỉ dành cho hội viên.
+오래가다||이 배터리는 오래가요.|Pin này dùng bền.
+모자라다||시간이 모자라서 끝까지 못 풀었어요.|Thiếu giờ nên tôi không giải hết.
+이용 후기||호텔을 예약하기 전에 이용 후기를 읽어요.|Trước khi đặt khách sạn tôi đọc đánh giá.
+주의 사항||사용하기 전에 주의 사항을 읽으세요.|Hãy đọc điều cần lưu ý trước khi dùng.
+유통 기한||유통 기한이 지난 우유는 버리세요.|Sữa quá hạn thì bỏ đi.
+돈을 모으다||여행을 가려고 돈을 모으고 있어요.|Tôi đang dành tiền đi du lịch.
+돈이 들다||결혼식에는 돈이 많이 들어요.|Đám cưới tốn nhiều tiền.
+바가지를 쓰다||관광지에서 바가지를 썼어요.|Tôi bị chặt chém ở điểm du lịch.
+빚을 내다||빚을 내서 가게를 열었어요.|Tôi vay nợ để mở quán.
+가격을 매기다||직접 만든 물건에 가격을 매겼다.|Định giá cho đồ tự làm.
+매출이 늘다||광고를 한 뒤 매출이 늘었다.|Sau khi quảng cáo doanh thu tăng.
+불티나게 팔리다||더워지자 선풍기가 불티나게 팔린다.|Trời nóng lên quạt máy bán chạy ào ào.
+개구리||비가 오니까 개구리가 울어요.|Trời mưa nên ếch kêu.
+고래||고래는 바다에 살지만 물고기가 아니다.|Cá voi sống ở biển nhưng không phải là cá.
+낙타||낙타는 물 없이 오래 살 수 있다.|Lạc đà sống được lâu không cần nước.
+개미||개미들이 줄을 지어 간다.|Đàn kiến nối đuôi nhau đi.
+꿀벌||꿀벌이 사라지면 과일도 줄어든다.|Ong mật biến mất thì hoa quả cũng giảm.
+모기||모기 때문에 잠을 못 잤어요.|Tôi không ngủ được vì muỗi.
+벌레||나무에 벌레가 많이 생겼어요.|Cây có nhiều sâu bọ.
+철새||겨울이 되면 철새가 날아온다.|Đến mùa đông chim di cư bay về.
+암컷||암컷이 알을 지키고 있다.|Con cái đang canh trứng.
+수컷||이 새는 수컷이 더 화려하다.|Loài chim này con đực sặc sỡ hơn.
+서식하다||이 강에는 희귀한 물고기가 서식한다.|Con sông này có loài cá hiếm sinh sống.
+먹잇감||사자가 먹잇감을 쫓아간다.|Sư tử đuổi theo con mồi.
+생김새||두 동물은 생김새가 비슷하다.|Hai con vật có hình dáng giống nhau.
+어미||어미 개가 새끼들을 핥아 준다.|Chó mẹ liếm lũ con.
+땅속||개미는 땅속에 집을 짓는다.|Kiến làm tổ trong lòng đất.
+공중||풍선이 공중으로 떠올랐다.|Quả bóng bay lên không trung.
+새다||지붕에서 비가 새요.|Mái nhà bị dột.
+튀다||기름이 튀어서 손을 데었어요.|Dầu bắn nên tôi bị bỏng tay.
+품다||그는 가슴에 큰 꿈을 품고 있다.|Anh ấy ấp ủ giấc mơ lớn trong lòng.
+머금다||꽃잎이 이슬을 머금고 있다.|Cánh hoa đọng sương.
+가로수||가로수 잎이 노랗게 변했어요.|Lá cây ven đường chuyển vàng.
+무지개||비가 그치고 무지개가 떴다.|Mưa tạnh, cầu vồng hiện lên.
+물결||바람에 물결이 일었다.|Gió làm nước gợn sóng.
+안개||안개가 껴서 비행기가 못 떴어요.|Sương mù nên máy bay không cất cánh được.
+연못||연못에 물고기가 살아요.|Trong ao có cá.
+소나무||소나무는 겨울에도 푸르다.|Cây thông xanh cả vào mùa đông.
+녹지||도시에는 녹지가 더 필요하다.|Thành phố cần thêm mảng xanh.
+텃밭||옥상 텃밭에서 상추를 길러요.|Tôi trồng xà lách ở vườn nhỏ trên sân thượng.
+벌집||나무에 큰 벌집이 있어요.|Trên cây có tổ ong lớn.
+달빛||달빛이 창으로 들어왔다.|Ánh trăng rọi vào cửa sổ.
+알을 낳다||닭이 매일 알을 낳아요.|Gà đẻ trứng mỗi ngày.
+싹이 트다||봄이 되자 씨앗에서 싹이 텄다.|Vào xuân hạt nảy mầm.
+개체 수||환경 변화로 북극곰의 개체 수가 줄었다.|Số lượng gấu Bắc Cực giảm vì môi trường thay đổi.
+야생 동물||야생 동물에게 먹이를 주지 마세요.|Đừng cho động vật hoang dã ăn.
+악취가 나다||쓰레기통에서 악취가 나요.|Thùng rác bốc mùi hôi.
+알에서 깨어나다||병아리가 알에서 깨어났어요.|Gà con đã nở từ trứng.
+시치미를 떼다||동생은 과자를 먹고 시치미를 뗐어요.|Em ăn bánh rồi giả vờ không biết.
+쥐 죽은 듯이||교실이 쥐 죽은 듯이 조용했다.|Lớp học im phăng phắc.
+꿩 먹고 알 먹기||운동도 하고 돈도 버니 꿩 먹고 알 먹기예요.|Vừa tập vừa kiếm tiền, một công đôi việc.
+식은 죽 먹기||그 문제는 저에게 식은 죽 먹기예요.|Bài đó với tôi dễ như ăn cháo.
+미각||나이가 들면 미각이 둔해진다.|Có tuổi thì vị giác kém nhạy.
+짠맛||짠맛을 줄이면 건강에 좋아요.|Giảm vị mặn thì tốt cho sức khỏe.
+양념||고기를 양념에 한 시간 재워 두세요.|Ướp thịt trong gia vị một tiếng.
+식빵||아침에 식빵과 우유를 먹어요.|Buổi sáng tôi ăn bánh mì gối và sữa.
+끼니||바빠도 끼니는 꼭 챙겨 드세요.|Dù bận cũng nhớ ăn đủ bữa.
+편식||편식을 하면 영양이 부족해져요.|Kén ăn sẽ thiếu dinh dưỡng.
+식중독||여름에는 식중독을 조심해야 한다.|Mùa hè phải cẩn thận ngộ độc thực phẩm.
+칼슘||우유에는 칼슘이 많아요.|Sữa có nhiều can-xi.
+영양가||콩은 영양가가 높은 음식이다.|Đậu là món có giá trị dinh dưỡng cao.
+초콜릿||선물로 초콜릿을 받았어요.|Tôi được tặng sô-cô-la.
+맛보다||지역 음식을 맛보는 것도 여행의 재미예요.|Nếm món địa phương cũng là cái thú của du lịch.
+들이마시다||맑은 공기를 깊이 들이마셨다.|Tôi hít sâu không khí trong lành.
+내쉬다||숨을 천천히 내쉬세요.|Hãy thở ra từ từ.
+거르다||아침을 거르면 집중하기 어려워요.|Bỏ bữa sáng thì khó tập trung.
+과식하다||저녁에 과식해서 속이 불편해요.|Tối ăn no quá nên khó chịu trong bụng.
+삼키다||알약을 물과 함께 삼키세요.|Hãy nuốt viên thuốc với nước.
+벌리다||입을 크게 벌리세요.|Hãy há miệng to.
+뒤집다||고기를 한 번 뒤집어 주세요.|Lật miếng thịt một lần giúp tôi.
+녹이다||버터를 먼저 녹이세요.|Hãy làm chảy bơ trước.
+배고프다||배고픈데 뭐 좀 먹을까요?|Đói rồi, mình ăn gì nhé?
+정수기||정수기에서 찬물을 받으세요.|Hãy lấy nước lạnh ở máy lọc.
+정육점||정육점에서 소고기를 샀어요.|Tôi mua thịt bò ở hàng thịt.
+야시장||야시장에서 여러 음식을 먹었어요.|Tôi ăn đủ món ở chợ đêm.
+캠핑장||캠핑장에서 고기를 구워 먹었어요.|Chúng tôi nướng thịt ăn ở khu cắm trại.
+빨래방||이불은 빨래방에서 빨아요.|Chăn thì tôi giặt ở tiệm giặt.
+분실물||지하철 분실물 센터에 가 보세요.|Hãy đến trung tâm đồ thất lạc của tàu điện ngầm.
+비닐봉지||비닐봉지 대신 장바구니를 쓰세요.|Hãy dùng túi đi chợ thay cho túi ni-lông.
+표지||책 표지가 예뻐서 샀어요.|Bìa sách đẹp nên tôi mua.
+쪽지||책상 위에 쪽지를 남겼어요.|Tôi để lại mẩu giấy trên bàn.
+겉모습||겉모습만 보고 판단하지 마세요.|Đừng chỉ nhìn bề ngoài mà đánh giá.
+간을 맞추다||소금으로 간을 맞추세요.|Hãy nêm muối cho vừa.
+배가 부르다||배가 불러서 더 못 먹겠어요.|No quá, tôi không ăn thêm được.
+입맛이 없다||더워서 입맛이 없어요.|Nóng nên tôi không muốn ăn.
+한입에 먹다||작은 떡을 한입에 먹었어요.|Tôi ăn chiếc bánh nhỏ một miếng hết.
+입이 짧다||우리 아이는 입이 짧아서 걱정이에요.|Con tôi kén ăn nên tôi lo.
+군침이 돌다||고기 냄새를 맡으니 군침이 돌아요.|Ngửi mùi thịt là thèm chảy nước miếng.
+숟가락을 놓다||입맛이 없어 일찍 숟가락을 놓았다.|Không muốn ăn nên buông thìa sớm.
+밥상을 차리다||어머니가 밥상을 차려 주셨어요.|Mẹ dọn cơm cho tôi.
+배달 음식||주말에는 배달 음식을 시켜 먹어요.|Cuối tuần tôi gọi đồ ăn giao đến.
+영양 성분||포장지에 영양 성분이 적혀 있다.|Bao bì có ghi thành phần dinh dưỡng.
+언급하다||대통령은 경제 문제를 언급했다.|Tổng thống đã nhắc đến vấn đề kinh tế.
+외치다||사람들이 함께 구호를 외쳤다.|Mọi người cùng hô khẩu hiệu.
+소리치다||위험하다고 크게 소리쳤어요.|Tôi hét to là nguy hiểm.
+호소하다||환자가 두통을 호소했다.|Bệnh nhân kêu đau đầu.
+여쭈다||모르는 것은 선생님께 여쭤 보세요.|Điều không biết hãy hỏi thầy cô.
+반론||그의 의견에 반론이 많았다.|Có nhiều ý phản bác ý kiến của anh ấy.
+표준어||뉴스에서는 표준어를 사용한다.|Bản tin dùng ngôn ngữ chuẩn.
+문법||한국어 문법은 어렵지만 재미있어요.|Ngữ pháp tiếng Hàn khó nhưng thú vị.
+말없이||그는 말없이 고개만 끄덕였다.|Anh ấy chỉ lặng lẽ gật đầu.
+중얼거리다||할머니가 혼자 중얼거리셨다.|Bà lẩm bẩm một mình.
+간섭||부모님의 간섭이 싫었어요.|Tôi ghét bố mẹ can thiệp.
+아무렇다||넘어졌는데 아무렇지도 않아요.|Bị ngã nhưng không sao cả.
+공포||어둠은 아이에게 공포를 준다.|Bóng tối làm trẻ sợ hãi.
+본질||문제의 본질을 봐야 한다.|Phải nhìn vào bản chất vấn đề.
+결심하다||담배를 끊기로 결심했어요.|Tôi quyết tâm bỏ thuốc.
+고집하다||그는 자기 방식만 고집한다.|Anh ấy cứ khăng khăng cách của mình.
+거부하다||환자가 치료를 거부했다.|Bệnh nhân từ chối điều trị.
+외면하다||이웃의 어려움을 외면하지 마세요.|Đừng ngoảnh mặt với khó khăn của hàng xóm.
+막연하다||미래에 대한 막연한 불안이 있다.|Có nỗi bất an mơ hồ về tương lai.
+냉정하다||냉정하게 생각해 보세요.|Hãy suy nghĩ thật tỉnh táo.
+심지어||그는 심지어 주말에도 일한다.|Anh ấy thậm chí làm cả cuối tuần.
+어차피||어차피 늦었으니 천천히 가요.|Đằng nào cũng muộn rồi, cứ đi từ từ.
+그다지||그 영화는 그다지 재미없었어요.|Phim đó không hay lắm.
+제법||이제 한국말을 제법 잘하네요.|Giờ bạn nói tiếng Hàn khá đấy.
+다소||가격이 다소 비싼 편이에요.|Giá hơi đắt một chút.
+도대체||도대체 무슨 일이에요?|Rốt cuộc là có chuyện gì?
+미처||그 생각은 미처 못 했어요.|Tôi chưa kịp nghĩ đến điều đó.
+슬쩍||그는 슬쩍 자리를 떠났다.|Anh ấy lén rời chỗ.
+이른바||이것이 이른바 '빨리빨리' 문화이다.|Đây là cái gọi là văn hóa "nhanh nhanh".
+금세||약을 먹으니 금세 좋아졌어요.|Uống thuốc là đỡ ngay.
+말을 꺼내다||부탁이 있는데 말을 꺼내기 어려워요.|Có việc nhờ mà khó mở lời.
+말이 통하다||우리는 처음부터 말이 잘 통했어요.|Chúng tôi nói chuyện hợp ngay từ đầu.
+입을 모으다||전문가들은 위험하다고 입을 모은다.|Các chuyên gia đều nói là nguy hiểm.
+말끝을 흐리다||그는 자신이 없는지 말끝을 흐렸다.|Anh ấy bỏ lửng câu như thiếu tự tin.
+말을 놓다||우리 이제 말을 놓을까요?|Giờ mình nói thân mật nhé?
+말수가 적다||아버지는 말수가 적으세요.|Bố tôi ít nói.
+맞장구를 치다||친구가 제 말에 맞장구를 쳤어요.|Bạn hùa theo lời tôi.
+말을 더듬다||긴장하면 말을 더듬어요.|Căng thẳng là tôi nói lắp.
+말문이 막히다||너무 놀라서 말문이 막혔어요.|Ngạc nhiên quá nên tôi cứng họng.
+손사래를 치다||그는 아니라며 손사래를 쳤다.|Anh ấy xua tay nói không phải.
+농민||가뭄으로 농민들이 걱정하고 있다.|Nông dân lo lắng vì hạn hán.
+여행객||공항이 여행객으로 붐벼요.|Sân bay đông khách du lịch.
+후보자||후보자들이 토론을 했다.|Các ứng cử viên tranh luận.
+보행자||보행자를 위한 길을 넓혔다.|Mở rộng đường cho người đi bộ.
+연구팀||연구팀이 새로운 사실을 밝혔다.|Nhóm nghiên cứu công bố phát hiện mới.
+왕실||왕실에서 쓰던 그릇이 전시된다.|Bát đĩa hoàng gia dùng được trưng bày.
+공동체||마을은 하나의 공동체이다.|Làng là một cộng đồng.
+위원회||위원회가 결과를 발표했다.|Ủy ban công bố kết quả.
+식구||우리 식구는 모두 다섯 명이에요.|Nhà tôi có tất cả năm người.
+손자||할아버지는 손자를 무척 아끼신다.|Ông rất cưng cháu trai.
+법안||국회에서 새 법안을 논의하고 있다.|Quốc hội đang bàn dự luật mới.
+고발하다||시민이 불법 행위를 고발했다.|Người dân tố cáo hành vi phạm pháp.
+통제하다||경찰이 도로를 통제하고 있다.|Cảnh sát đang kiểm soát đường.
+가두다||개를 좁은 곳에 가두지 마세요.|Đừng nhốt chó ở chỗ chật.
+붙잡다||도망가는 도둑을 붙잡았다.|Bắt được tên trộm bỏ chạy.
+밝혀내다||경찰이 사고 원인을 밝혀냈다.|Cảnh sát làm rõ nguyên nhân tai nạn.
+바로잡다||잘못된 정보를 바로잡았다.|Đính chính thông tin sai.
+망치다||비 때문에 여행을 망쳤어요.|Mưa làm hỏng chuyến đi.
+달아나다||범인은 차를 타고 달아났다.|Tên tội phạm lên xe chạy trốn.
+뜯다||선물 포장을 뜯어 봤어요.|Tôi bóc quà ra xem.
+대립||두 정당의 대립이 심해졌다.|Sự đối đầu giữa hai đảng gay gắt hơn.
+실업||청년 실업이 심각한 문제이다.|Thanh niên thất nghiệp là vấn đề nghiêm trọng.
+고령||고령 운전자의 사고가 늘고 있다.|Tai nạn của tài xế cao tuổi đang tăng.
+소수||소수의 의견도 들어야 한다.|Cũng phải nghe ý kiến thiểu số.
+혼잡||출퇴근 시간에는 혼잡이 심해요.|Giờ đi làm về rất đông đúc.
+인종||인종 차별은 사라져야 한다.|Phân biệt chủng tộc phải biến mất.
+인연||우리의 인연은 학교에서 시작됐어요.|Duyên của chúng tôi bắt đầu từ trường học.
+분포||이 지도는 인구 분포를 보여 준다.|Bản đồ này cho thấy phân bố dân số.
+국내외||국내외 작가들이 모였다.|Các nhà văn trong và ngoài nước đã tụ họp.
+상호||두 나라는 상호 협력하기로 했다.|Hai nước quyết định hợp tác lẫn nhau.
+범죄를 저지르다||범죄를 저지르면 벌을 받는다.|Phạm tội thì bị phạt.
+책임을 묻다||사고를 낸 회사에 책임을 물었다.|Truy cứu trách nhiệm công ty gây tai nạn.
+소송을 제기하다||주민들이 시를 상대로 소송을 제기했다.|Người dân khởi kiện thành phố.
+불만을 제기하다||손님들이 서비스에 불만을 제기했다.|Khách phàn nàn về dịch vụ.
+반감을 사다||그의 말은 사람들의 반감을 샀다.|Lời anh ta gây ác cảm cho mọi người.
+의심을 사다||거짓말을 자주 하면 의심을 사요.|Hay nói dối thì bị nghi ngờ.
+선을 넘다||장난이라도 선을 넘으면 안 돼요.|Dù đùa cũng không được quá trớn.
+사회를 보다||친구 결혼식에서 사회를 봤어요.|Tôi dẫn chương trình đám cưới bạn.
+설문에 답하다||학생들이 설문에 답했다.|Học sinh đã trả lời khảo sát.
+뜻을 모으다||주민들이 뜻을 모아 공원을 만들었다.|Người dân đồng lòng làm công viên.
+우주선||우주선이 달에 도착했다.|Tàu vũ trụ đã đến mặt trăng.
+탐사||바다 깊은 곳을 탐사하고 있다.|Đang thăm dò đáy biển sâu.
+기상||기상 상황에 따라 행사가 취소될 수 있습니다.|Sự kiện có thể bị hủy tùy tình hình thời tiết.
+화성||화성에 물이 있었다는 연구가 나왔다.|Có nghiên cứu nói sao Hỏa từng có nước.
+위성||위성을 이용해 날씨를 예측한다.|Dùng vệ tinh để dự báo thời tiết.
+지문||지문은 사람마다 다르다.|Dấu vân tay mỗi người mỗi khác.
+발전소||바닷가에 발전소를 지었다.|Xây nhà máy điện bên bờ biển.
+수온||수온이 올라가면 물고기가 이동한다.|Nhiệt độ nước tăng thì cá di chuyển.
+항공기||안개로 항공기 운항이 중단됐다.|Sương mù khiến máy bay ngừng hoạt động.
+치료법||아직 확실한 치료법이 없다.|Vẫn chưa có cách chữa chắc chắn.
+증발하다||더운 날에는 물이 빨리 증발한다.|Ngày nóng nước bốc hơi nhanh.
+전환||기분 전환을 위해 산책했어요.|Tôi đi dạo cho thay đổi tâm trạng.
+흩어지다||구름이 바람에 흩어졌다.|Mây tản ra theo gió.
+가벼워지다||말하고 나니 마음이 가벼워졌어요.|Nói ra rồi thấy nhẹ lòng.
+뚫리다||터널이 뚫려서 길이 가까워졌다.|Thông hầm nên đường gần hơn.
+찢어지다||가방이 무거워서 끈이 찢어졌어요.|Túi nặng nên quai bị rách.
+굳다||시멘트가 굳을 때까지 기다리세요.|Hãy chờ đến khi xi măng cứng.
+터지다||풍선이 갑자기 터졌어요.|Quả bóng bỗng nổ.
+깨어나다||환자가 이틀 만에 깨어났다.|Bệnh nhân tỉnh lại sau hai ngày.
+휘다||바람에 나무가 휘었다.|Cây cong vì gió.
+굵다||나무줄기가 아주 굵어요.|Thân cây rất to.
+가늘다||그는 손가락이 길고 가늘다.|Ngón tay anh ấy dài và mảnh.
+얕다||아이들은 얕은 물에서 놀아요.|Trẻ con chơi ở chỗ nước nông.
+거칠다||일을 많이 해서 손이 거칠어요.|Làm việc nhiều nên tay thô ráp.
+울퉁불퉁하다||길이 울퉁불퉁해서 차가 흔들려요.|Đường gồ ghề nên xe xóc.
+정교하다||이 탑은 조각이 아주 정교하다.|Chạm khắc trên tháp này rất tinh xảo.
+미세하다||둘 사이에는 미세한 차이가 있다.|Giữa hai cái có khác biệt rất nhỏ.
+견고하다||성은 돌로 견고하게 지어졌다.|Thành được xây bằng đá rất vững chắc.
+색다르다||색다른 경험을 하고 싶어요.|Tôi muốn có trải nghiệm khác lạ.
+생소하다||처음에는 문화가 생소했어요.|Ban đầu tôi thấy văn hóa lạ lẫm.
+우주 비행사||어렸을 때 꿈이 우주 비행사였어요.|Hồi nhỏ tôi mơ làm phi hành gia.
+우주 탐사||여러 나라가 우주 탐사에 투자한다.|Nhiều nước đầu tư thám hiểm vũ trụ.
+태양 전지||이 시계는 태양 전지로 움직여요.|Đồng hồ này chạy bằng pin mặt trời.
+가상 현실||가상 현실로 박물관을 구경했다.|Tham quan bảo tàng bằng thực tế ảo.
+화석 연료||화석 연료의 사용을 줄여야 한다.|Phải giảm dùng nhiên liệu hóa thạch.
+감각 기관||피부도 중요한 감각 기관이다.|Da cũng là cơ quan cảm giác quan trọng.
+면역 체계||잠이 부족하면 면역 체계가 약해진다.|Thiếu ngủ thì hệ miễn dịch yếu đi.
+산산조각이 나다||접시가 떨어져 산산조각이 났다.|Cái đĩa rơi vỡ tan tành.
+한눈에 들어오다||표로 만드니 한눈에 들어와요.|Lập thành bảng thì nhìn là thấy ngay.
+하늘의 별 따기||방학에 표를 구하기는 하늘의 별 따기예요.|Kỳ nghỉ mà kiếm vé thì khó như hái sao.
+이달||이달 말까지 신청하세요.|Hãy đăng ký đến hết tháng này.
+연도||작품이 만들어진 연도를 쓰세요.|Hãy viết năm làm ra tác phẩm.
+단기간||단기간에 살을 빼면 건강에 나빠요.|Giảm cân cấp tốc thì hại sức khỏe.
+시간대||저녁 시간대에 손님이 가장 많아요.|Khung giờ tối đông khách nhất.
+밤중||밤중에 전화가 와서 놀랐어요.|Nửa đêm có điện thoại nên tôi giật mình.
+하루하루||하루하루를 소중하게 보내세요.|Hãy sống trân trọng từng ngày.
+그다음||먼저 씻고 그다음에 밥을 먹어요.|Tôi tắm trước rồi kế đó ăn cơm.
+오래도록||그 말이 오래도록 기억에 남았다.|Câu nói đó đọng mãi trong ký ức.
+이윽고||이윽고 막이 오르고 공연이 시작됐다.|Một lát sau màn kéo lên và buổi diễn bắt đầu.
+줄곧||그는 줄곧 고향에서 살았다.|Anh ấy sống suốt ở quê.
+들어서다||가게에 들어서자 음악이 들렸다.|Vừa bước vào quán đã nghe tiếng nhạc.
+돌아다니다||하루 종일 시내를 돌아다녔어요.|Tôi đi loanh quanh phố cả ngày.
+되돌아오다||길이 막혀 있어서 되돌아왔어요.|Đường bị chặn nên tôi quay lại.
+빠져나오다||사람들 사이를 겨우 빠져나왔다.|Chật vật mới thoát ra khỏi đám đông.
+모여들다||불빛에 벌레들이 모여들었다.|Côn trùng tụ lại chỗ ánh đèn.
+몰려들다||할인 소식에 손님이 몰려들었다.|Nghe tin giảm giá khách ùn ùn kéo đến.
+머물다||호텔에서 사흘 동안 머물 거예요.|Tôi sẽ ở khách sạn ba ngày.
+비키다||잠깐만 비켜 주세요.|Xin tránh ra một chút.
+올라서다||의자 위에 올라서지 마세요.|Đừng đứng lên ghế.
+뛰어가다||아이가 학교로 뛰어갔어요.|Đứa bé chạy đến trường.
+연수||신입 사원 연수가 일주일 동안 있어요.|Nhân viên mới tập huấn một tuần.
+모금||아픈 아이를 위해 모금을 했다.|Quyên tiền cho đứa bé bị ốm.
+작업실||그 화가의 작업실은 산속에 있다.|Xưởng của họa sĩ đó ở trong núi.
+득점||마지막 1분에 득점을 했다.|Ghi điểm ở phút cuối.
+메달||그 선수는 메달을 세 개나 땄다.|Vận động viên đó giành tận ba huy chương.
+졸업식||졸업식에 꽃을 가지고 갈게요.|Tôi sẽ mang hoa đến lễ tốt nghiệp.
+환영회||신입생 환영회에 꼭 오세요.|Nhớ đến tiệc chào tân sinh viên nhé.
+개막||축제 개막 행사가 저녁에 있다.|Buổi tối có lễ khai mạc lễ hội.
+행진||거리에서 행진이 시작됐다.|Cuộc diễu hành bắt đầu trên phố.
+녹음하다||수업을 녹음해도 돼요?|Tôi ghi âm buổi học được không?
+손꼽아 기다리다||아이가 생일을 손꼽아 기다려요.|Đứa bé mong từng ngày đến sinh nhật.
+목이 빠지게 기다리다||합격 소식을 목이 빠지게 기다렸다.|Tôi chờ dài cổ tin đỗ.
+발걸음을 멈추다||음악 소리에 발걸음을 멈췄어요.|Nghe tiếng nhạc tôi dừng bước.
+시간에 쫓기다||시간에 쫓겨서 점심을 못 먹었어요.|Gấp quá nên tôi không ăn trưa.
+때를 놓치다||때를 놓치면 치료가 어려워요.|Lỡ thời điểm thì khó chữa.
+눈 깜짝할 사이||눈 깜짝할 사이에 한 달이 지났어요.|Trong nháy mắt đã qua một tháng.
+쉴 새 없이||손님이 와서 쉴 새 없이 일했어요.|Khách đến nên tôi làm không ngơi nghỉ.
+준비 운동||수영하기 전에 준비 운동을 하세요.|Hãy khởi động trước khi bơi.
+밤늦게까지||밤늦게까지 게임을 했어요.|Tôi chơi game đến tận khuya.
+앞자리에 앉다||잘 보려고 앞자리에 앉았어요.|Tôi ngồi hàng đầu để nhìn rõ.
+감성||그의 노래는 감성이 풍부하다.|Bài hát của anh ấy giàu cảm xúc.
+호감||처음 만났을 때부터 호감을 느꼈어요.|Tôi có thiện cảm ngay lần đầu gặp.
+자부심||그는 자기 일에 자부심을 가지고 있다.|Anh ấy tự hào về công việc của mình.
+아쉬움||마지막 수업이라 아쉬움이 남아요.|Buổi học cuối nên còn nhiều tiếc nuối.
+고마움||편지에 고마움을 담았어요.|Tôi gửi lòng biết ơn vào thư.
+궁금증||책을 읽고 궁금증이 풀렸다.|Đọc sách xong hết thắc mắc.
+여운||영화가 끝난 뒤에도 여운이 길었다.|Phim hết rồi dư âm vẫn còn dài.
+영감||작가는 자연에서 영감을 얻는다.|Nhà văn lấy cảm hứng từ thiên nhiên.
+열기||경기장의 열기가 뜨거웠다.|Không khí sân đấu rất sôi nổi.
+식욕||스트레스를 받으면 식욕이 늘어요.|Căng thẳng thì tôi thèm ăn hơn.
+씩씩하다||아이가 씩씩하게 대답했다.|Đứa bé trả lời dõng dạc.
+엉뚱하다||그는 가끔 엉뚱한 질문을 해요.|Thỉnh thoảng anh ấy hỏi câu kỳ quặc.
+멀쩡하다||떨어뜨렸는데도 전화기가 멀쩡해요.|Rơi mà điện thoại vẫn nguyên.
+이기적||너무 이기적으로 행동하지 마세요.|Đừng cư xử ích kỷ quá.
+능동적||수업에 능동적으로 참여해야 한다.|Phải chủ động tham gia giờ học.
+대견하다||혼자 공부하는 아이가 대견해요.|Đứa bé tự học thật đáng khen.
+뻔뻔하다||거짓말을 하고도 뻔뻔하게 웃었다.|Nói dối mà vẫn trơ trẽn cười.
+빠짐없이||수업 내용을 빠짐없이 적었어요.|Tôi ghi bài không sót gì.
+악하다||그는 악한 사람이 아니에요.|Anh ấy không phải người ác.
+겸손||그의 겸손은 모두에게 본보기가 된다.|Sự khiêm tốn của anh ấy là gương cho mọi người.
+숨소리||교실에 숨소리만 들렸다.|Trong lớp chỉ nghe tiếng thở.
+울음소리||옆집에서 아기 울음소리가 들려요.|Tôi nghe tiếng em bé khóc bên nhà hàng xóm.
+웃음소리||놀이터에 웃음소리가 가득했다.|Sân chơi đầy tiếng cười.
+혼잣말||할머니는 혼잣말을 자주 하세요.|Bà hay nói một mình.
+빨개지다||부끄러워서 얼굴이 빨개졌어요.|Tôi đỏ mặt vì xấu hổ.
+두근거리다||발표 전에 가슴이 두근거렸다.|Trước khi thuyết trình tim tôi đập thình thịch.
+머뭇거리다||그는 대답을 못 하고 머뭇거렸다.|Anh ấy ngập ngừng không trả lời được.
+노려보다||고양이가 개를 노려보고 있다.|Con mèo đang trừng mắt nhìn con chó.
+비웃다||남의 실수를 비웃지 마세요.|Đừng cười nhạo lỗi của người khác.
+갸웃하다||아이는 이해가 안 되는지 고개를 갸웃했다.|Đứa bé nghiêng đầu như không hiểu.
+가슴이 뭉클하다||아들의 편지에 가슴이 뭉클했다.|Đọc thư con trai mà nghẹn ngào.
+가슴을 펴다||가슴을 펴고 당당하게 걸으세요.|Hãy ưỡn ngực bước đi đường hoàng.
+마음을 졸이다||결과를 기다리며 마음을 졸였다.|Tôi thấp thỏm chờ kết quả.
+속이 타다||아이가 안 와서 속이 탔어요.|Con chưa về nên lòng tôi như lửa đốt.
+애를 태우다||소식이 없어서 가족들이 애를 태웠다.|Không có tin nên cả nhà lo sốt vó.
+눈물이 핑 돌다||어머니 편지를 읽고 눈물이 핑 돌았다.|Đọc thư mẹ mà rưng rưng nước mắt.
+풀이 죽다||시험에 떨어져서 풀이 죽었어요.|Thi trượt nên ỉu xìu.
+샘이 나다||동생이 칭찬을 받아서 샘이 났어요.|Em được khen nên tôi ghen tị.
+화를 참다||화를 참고 조용히 말했다.|Nhịn giận và nói nhẹ nhàng.
+기가 죽다||다들 잘해서 기가 죽었어요.|Ai cũng giỏi nên tôi nhụt chí.
+안내소||관광 안내소에서 지도를 받았어요.|Tôi nhận bản đồ ở quầy hướng dẫn du lịch.
+보건소||보건소에서 예방 주사를 맞았어요.|Tôi tiêm phòng ở trạm y tế.
+이발소||아버지는 동네 이발소에 가셨어요.|Bố đi tiệm cắt tóc trong khu.
+빈집||시골에 빈집이 늘고 있다.|Nhà trống ở quê đang tăng.
+복도||복도에서 뛰지 마세요.|Đừng chạy trong hành lang.
+교문||교문 앞에서 만나자.|Gặp nhau trước cổng trường nhé.
+강가||강가에서 자전거를 탔어요.|Tôi đạp xe bên bờ sông.
+언덕||언덕 위에 교회가 있다.|Trên đồi có nhà thờ.
+구석||방 구석에 먼지가 많아요.|Góc phòng nhiều bụi.
+반대편||반대편에서 버스를 타세요.|Hãy đón xe buýt ở phía đối diện.
+차선||차선을 바꿀 때 조심하세요.|Khi chuyển làn hãy cẩn thận.
+차도||아이가 차도로 뛰어나갔다.|Đứa bé chạy ra lòng đường.
+고속||고속 열차로 두 시간 걸려요.|Đi tàu cao tốc mất hai tiếng.
+전동||전동 자전거가 인기를 끌고 있다.|Xe đạp điện đang được ưa chuộng.
+선박||큰 선박이 항구에 들어왔다.|Con tàu lớn vào cảng.
+정거장||다음 정거장에서 내리세요.|Hãy xuống ở trạm kế tiếp.
+터미널||버스 터미널까지 얼마나 걸려요?|Đến bến xe mất bao lâu?
+교통량||명절에는 교통량이 크게 늘어난다.|Ngày lễ lưu lượng xe tăng mạnh.
+통행||공사 때문에 통행이 금지됐다.|Cấm qua lại vì công trình.
+도난||자전거 도난 사고가 잦다.|Hay xảy ra mất trộm xe đạp.
+붐비다||주말이라 백화점이 붐벼요.|Cuối tuần nên trung tâm thương mại đông nghịt.
+달려오다||친구가 손을 흔들며 달려왔어요.|Bạn vẫy tay chạy lại.
+뒤따르다||경찰차가 뒤따라 왔다.|Xe cảnh sát theo sau.
+앞장서다||그는 환경 운동에 앞장섰다.|Anh ấy đi đầu phong trào môi trường.
+접어들다||골목으로 접어들자 조용해졌다.|Rẽ vào ngõ là yên tĩnh hẳn.
+가로지르다||강이 도시를 가로지른다.|Con sông chảy ngang thành phố.
+부서지다||사고로 자동차 앞이 부서졌다.|Đầu xe vỡ nát vì tai nạn.
+미끄럽다||눈이 와서 길이 미끄러워요.|Có tuyết nên đường trơn.
+헤매다||길을 몰라서 한 시간을 헤맸어요.|Không biết đường nên tôi đi lòng vòng cả tiếng.
+깜깜하다||전기가 나가서 집이 깜깜해요.|Mất điện nên nhà tối om.
+차가 막히다||차가 막혀서 30분 늦었어요.|Kẹt xe nên tôi muộn 30 phút.
+사고를 내다||음주 운전으로 사고를 냈다.|Gây tai nạn do lái xe khi say.
+신호를 지키다||운전할 때 신호를 잘 지켜야 해요.|Lái xe phải chấp hành đèn tín hiệu.
+발이 묶이다||폭설로 승객들의 발이 묶였다.|Hành khách bị kẹt lại vì bão tuyết.
+길눈이 어둡다||저는 길눈이 어두워서 지도를 꼭 봐요.|Tôi mù đường nên phải xem bản đồ.
+길을 막다||큰 트럭이 길을 막고 있어요.|Chiếc xe tải lớn đang chặn đường.
+안내 방송||안내 방송을 잘 들으세요.|Hãy nghe kỹ loa thông báo.
+불법 주차||불법 주차 때문에 길이 좁아졌다.|Đường hẹp lại vì xe đỗ trái phép.
+제한 속도||이 도로의 제한 속도는 50km이다.|Tốc độ giới hạn của đường này là 50km.
+왕복 항공권||왕복 항공권을 미리 샀어요.|Tôi mua trước vé khứ hồi.
+손주||할머니는 손주를 돌보세요.|Bà trông cháu.
+소년||한 소년이 강아지를 안고 있다.|Một cậu bé đang ôm chú chó con.
+소녀||소녀는 창가에 앉아 책을 읽었다.|Cô bé ngồi bên cửa sổ đọc sách.
+동창||고등학교 동창을 만났어요.|Tôi gặp bạn học cấp ba.
+중년||중년이 되면 운동이 더 필요하다.|Đến tuổi trung niên càng cần vận động.
+노년기||노년기에는 뼈가 약해진다.|Tuổi già xương yếu đi.
+신인||올해 최고의 신인으로 뽑혔다.|Được chọn là gương mặt mới xuất sắc nhất năm.
+초보자||이 수업은 초보자도 들을 수 있어요.|Người mới cũng học được lớp này.
+보호자||어린이는 보호자와 함께 들어가야 합니다.|Trẻ em phải vào cùng người giám hộ.
+스승||그는 평생 스승을 존경했다.|Anh ấy kính trọng thầy suốt đời.
+양육||양육은 부부가 함께 해야 한다.|Nuôi con là việc vợ chồng cùng làm.
+일손||가을에는 일손이 부족해요.|Mùa thu thiếu tay làm.
+집세||이번 달 집세를 아직 못 냈어요.|Tháng này tôi chưa trả tiền nhà.
+빨다||양말은 손으로 빨아요.|Tất thì tôi giặt tay.
+꾸리다||여행 짐을 꾸리고 있어요.|Tôi đang sắp hành lý đi du lịch.
+돌려보내다||아이를 집으로 돌려보냈다.|Đã cho đứa bé về nhà.
+데려가다||아이를 병원에 데려갔어요.|Tôi đưa con đi bệnh viện.
+업다||엄마가 아기를 업고 있다.|Mẹ đang cõng em bé.
+안기다||아기가 엄마 품에 안겨 잔다.|Em bé ngủ trong lòng mẹ.
+어질러지다||방이 장난감으로 어질러져 있다.|Phòng bừa bộn đồ chơi.
+액자||가족사진을 액자에 넣었어요.|Tôi lồng ảnh gia đình vào khung.
+벽시계||벽시계가 멈췄어요.|Đồng hồ treo tường bị dừng.
+우체통||편지를 우체통에 넣었다.|Bỏ thư vào hòm thư.
+우편함||우편함에 고지서가 있어요.|Trong hộp thư có hóa đơn.
+유리창||유리창을 깨끗이 닦았어요.|Tôi lau cửa kính sạch bóng.
+휠체어||휠체어를 탄 손님을 도와드렸다.|Tôi giúp vị khách đi xe lăn.
+바늘||바늘에 손가락을 찔렸어요.|Tôi bị kim đâm vào tay.
+밥솥||새 밥솥으로 밥을 했어요.|Tôi nấu cơm bằng nồi mới.
+포장지||예쁜 포장지로 선물을 쌌어요.|Tôi gói quà bằng giấy đẹp.
+껍데기||바닷가에서 조개 껍데기를 주웠어요.|Tôi nhặt vỏ sò ở bờ biển.
+발 디딜 틈이 없다||시장이 발 디딜 틈이 없었어요.|Chợ đông không có chỗ chen chân.
+집을 나서다||아침 일곱 시에 집을 나서요.|Tôi ra khỏi nhà lúc bảy giờ sáng.
+형편이 어렵다||형편이 어려운 이웃을 도왔다.|Giúp hàng xóm có hoàn cảnh khó khăn.
+내 집 마련||내 집 마련이 부부의 꿈이에요.|Có nhà riêng là ước mơ của hai vợ chồng.
+허리띠를 풀다||오늘은 허리띠를 풀고 마음껏 드세요.|Hôm nay cứ nới thắt lưng ăn thỏa thích.
+눈에 넣어도 아프지 않다||손녀는 눈에 넣어도 아프지 않아요.|Tôi cưng cháu gái như trứng mỏng.
+세상을 떠나다||할아버지가 작년에 세상을 떠나셨어요.|Ông mất năm ngoái.
+철이 들다||군대에 다녀와서 철이 들었어요.|Đi bộ đội về thì chín chắn hẳn.
+잠투정을 하다||아기가 잠투정을 해서 힘들어요.|Em bé gắt ngủ nên tôi mệt.
+눈을 붙이다||버스에서 잠깐 눈을 붙였어요.|Tôi chợp mắt một lát trên xe buýt.
+시위||광장에서 시위가 열렸다.|Có biểu tình ở quảng trường.
+증거||경찰이 증거를 찾고 있다.|Cảnh sát đang tìm bằng chứng.
+재판||재판은 다음 달에 시작된다.|Phiên tòa bắt đầu tháng sau.
+처지||서로의 처지를 이해해야 해요.|Phải hiểu hoàn cảnh của nhau.
+도표||조사 결과를 도표로 나타냈다.|Thể hiện kết quả khảo sát bằng biểu đồ.
+차이점||두 제품의 차이점이 뭐예요?|Hai sản phẩm khác nhau ở điểm nào?
+해설||박물관에서 해설을 들으며 구경했어요.|Tôi vừa nghe thuyết minh vừa xem bảo tàng.
+철학||그의 말에는 깊은 철학이 있다.|Lời ông ấy có triết lý sâu sắc.
+변수||날씨가 가장 큰 변수이다.|Thời tiết là yếu tố khó lường nhất.
+해법||정부가 해법을 찾고 있다.|Chính phủ đang tìm giải pháp.
+정당하다||그의 요구는 정당하다.|Yêu cầu của anh ấy chính đáng.
+부적절하다||회의에서 부적절한 말을 했다.|Đã nói lời không phù hợp trong cuộc họp.
+형편없다||서비스가 형편없었어요.|Dịch vụ tệ hại.
+유익하다||유익한 강의였습니다.|Đó là bài giảng bổ ích.
+무관하다||이 일은 저와 무관해요.|Việc này không liên quan đến tôi.
+불확실하다||미래는 언제나 불확실하다.|Tương lai luôn bất định.
+간편하다||간편하게 먹을 수 있는 음식이에요.|Đây là món ăn tiện lợi.
+흐릿하다||안경을 벗으면 글자가 흐릿해요.|Bỏ kính ra thì chữ nhòe.
+날카롭다||칼이 날카로우니까 조심하세요.|Dao sắc nên cẩn thận.
+은은하다||방에서 은은한 꽃향기가 났다.|Phòng thoảng mùi hoa dịu nhẹ.
+추측하다||사진을 보고 나이를 추측했다.|Nhìn ảnh đoán tuổi.
+분리하다||쓰레기를 분리해서 버리세요.|Hãy phân loại rác rồi vứt.
+분별하다||옳고 그름을 분별할 줄 알아야 한다.|Phải biết phân định đúng sai.
+맞히다||정답을 맞힌 분께 선물을 드려요.|Tặng quà cho người trả lời đúng.
+판별하다||진짜와 가짜를 판별하는 방법이 있다.|Có cách phân định thật giả.
+납득하다||그 결과를 납득할 수 없어요.|Tôi không thể chấp nhận kết quả đó.
+간과하다||안전 문제를 간과하면 안 된다.|Không được xem nhẹ vấn đề an toàn.
+어긋나다||그의 행동은 규칙에 어긋난다.|Hành động của anh ta trái quy định.
+꼽히다||그 산은 가장 아름다운 산으로 꼽힌다.|Núi đó được xem là đẹp nhất.
+알아차리다||그는 금방 거짓말을 알아차렸다.|Anh ấy nhận ra ngay lời nói dối.
+의문을 던지다||기자가 결과에 의문을 던졌다.|Phóng viên đặt nghi vấn về kết quả.
+염두에 두다||안전을 염두에 두고 만들었습니다.|Chúng tôi làm ra với sự lưu tâm về an toàn.
+눈을 돌리다||기업들이 해외 시장으로 눈을 돌렸다.|Các công ty chuyển hướng sang thị trường nước ngoài.
+기준으로 삼다||가격을 기준으로 삼아 골랐어요.|Tôi chọn lấy giá làm tiêu chuẩn.
+편견을 깨다||이 영화는 장애에 대한 편견을 깬다.|Phim này phá bỏ định kiến về khuyết tật.
+말이 되다||그게 말이 돼요?|Thế mà nghe được à?
+원인을 밝히다||화재 원인을 밝히는 중이다.|Đang làm rõ nguyên nhân hỏa hoạn.
+단정을 짓다||아직 단정을 짓기는 일러요.|Vẫn còn sớm để kết luận.
+제 눈에 안경||제 눈에 안경이라고 제게는 제일 예뻐요.|Yêu nên tốt ghét nên xấu, với tôi là đẹp nhất.
+싼 게 비지떡||싼 게 비지떡이라더니 금방 고장 났어요.|Đúng là của rẻ của ôi, hỏng ngay.
+대륙||아시아는 가장 큰 대륙이다.|Châu Á là lục địa lớn nhất.
+북극||북극의 얼음이 녹고 있다.|Băng ở Bắc Cực đang tan.
+습지||습지에는 다양한 생물이 산다.|Đất ngập nước có nhiều loài sinh sống.
+폭포||폭포 앞에서 사진을 찍었어요.|Tôi chụp ảnh trước thác nước.
+파도||파도가 높아서 수영을 못 했어요.|Sóng cao nên không bơi được.
+골짜기||골짜기에 맑은 물이 흐른다.|Nước trong chảy qua khe núi.
+돌풍||돌풍 때문에 간판이 떨어졌다.|Biển hiệu rơi vì gió giật.
+한파||한파로 수도가 얼었어요.|Đợt rét làm ống nước đóng băng.
+빗방울||빗방울이 떨어지기 시작했다.|Hạt mưa bắt đầu rơi.
+보름달||추석에 보름달을 보고 소원을 빌어요.|Trung thu ngắm trăng rằm và ước nguyện.
+자산||문화도 나라의 자산이다.|Văn hóa cũng là tài sản quốc gia.
+금속||이 책상은 다리가 금속이에요.|Cái bàn này chân bằng kim loại.
+벽돌||벽돌로 담을 쌓았다.|Xây tường bằng gạch.
+자갈||길에 작은 자갈이 깔려 있다.|Đường rải sỏi nhỏ.
+옥수수||옥수수로 연료를 만들기도 한다.|Người ta cũng làm nhiên liệu từ ngô.
+농작물||태풍으로 농작물이 피해를 입었다.|Cây trồng bị thiệt hại vì bão.
+배출량||쓰레기 배출량을 줄여야 한다.|Phải giảm lượng rác thải.
+비료||음식물 쓰레기로 비료를 만든다.|Làm phân bón từ rác thực phẩm.
+염분||국물에는 염분이 많아요.|Nước canh có nhiều muối.
+천연가스||이 버스는 천연가스로 달린다.|Xe buýt này chạy bằng khí tự nhiên.
+뒤덮이다||하늘이 먼지로 뒤덮였다.|Bầu trời bị bụi phủ kín.
+시들다||꽃병의 꽃이 시들었어요.|Hoa trong bình đã héo.
+잦다||봄에는 산불이 잦다.|Mùa xuân hay có cháy rừng.
+흐려지다||오후부터 하늘이 흐려졌어요.|Từ chiều trời âm u.
+굳어지다||표정이 점점 굳어졌다.|Nét mặt dần cứng lại.
+얼어붙다||길이 얼어붙어 차가 못 가요.|Đường đóng băng nên xe không đi được.
+메마르다||비가 안 와서 땅이 메말랐다.|Không mưa nên đất khô cằn.
+고갈되다||석유가 언젠가 고갈될 것이다.|Dầu mỏ rồi sẽ cạn kiệt.
+솟다||땅에서 뜨거운 물이 솟는다.|Nước nóng phun lên từ lòng đất.
+배출하다||공장이 오염 물질을 배출했다.|Nhà máy thải chất ô nhiễm.
+자연 보호||아이들에게 자연 보호를 가르쳐요.|Tôi dạy trẻ bảo vệ thiên nhiên.
+천연 자원||천연 자원을 아껴 써야 한다.|Phải tiết kiệm tài nguyên thiên nhiên.
+대체 에너지||바람은 좋은 대체 에너지이다.|Gió là năng lượng thay thế tốt.
+일회용 컵||카페에서 일회용 컵을 줄이고 있다.|Quán cà phê đang giảm cốc dùng một lần.
+생활 폐기물||생활 폐기물을 줄이는 방법을 알아봅시다.|Hãy tìm hiểu cách giảm rác sinh hoạt.
+환경 보전||환경 보전에 앞장서는 기업이 많아졌다.|Nhiều công ty đi đầu gìn giữ môi trường.
+열섬 현상||열섬 현상 때문에 도시가 더 덥다.|Thành phố nóng hơn vì hiệu ứng đảo nhiệt.
+물에 잠기다||비가 많이 와서 논이 물에 잠겼다.|Mưa to nên ruộng ngập nước.
+물 쓰듯이||돈을 물 쓰듯이 쓰면 안 돼요.|Không được tiêu tiền như nước.
+눈 녹듯이||친구의 말에 걱정이 눈 녹듯이 사라졌다.|Lời bạn nói làm lo lắng tan biến như tuyết.
+사업장||작은 사업장도 안전 교육을 해야 한다.|Cơ sở nhỏ cũng phải huấn luyện an toàn.
+경영진||경영진이 새 계획을 발표했다.|Ban lãnh đạo công bố kế hoạch mới.
+대표팀||한국 대표팀이 결승에 올랐다.|Đội tuyển Hàn Quốc vào chung kết.
+동료애||힘든 일을 함께하며 동료애가 생겼다.|Cùng làm việc khó nên nảy sinh tình đồng nghiệp.
+협업||디자이너와 협업해서 옷을 만들었다.|Hợp tác với nhà thiết kế làm ra quần áo.
+학계||학계에서 새로운 이론이 나왔다.|Giới học thuật có lý thuyết mới.
+학생회||학생회에서 축제를 준비하고 있어요.|Hội học sinh đang chuẩn bị lễ hội.
+참석자||참석자는 모두 오십 명이었다.|Người tham dự có tất cả năm mươi.
+리더||좋은 리더는 팀원의 말을 잘 듣는다.|Lãnh đạo giỏi biết lắng nghe thành viên.
+비서||비서가 일정을 알려 줬어요.|Thư ký cho tôi biết lịch trình.
+계획서||연구 계획서를 이번 주까지 내세요.|Hãy nộp kế hoạch nghiên cứu trong tuần này.
+누리집||자세한 내용은 누리집을 보세요.|Chi tiết xin xem trang web.
+프로젝트||팀이 새 프로젝트를 시작했다.|Nhóm bắt đầu dự án mới.
+시일||공사가 끝나려면 시일이 더 걸린다.|Công trình còn cần thêm thời gian mới xong.
+사용료||인터넷 사용료가 한 달에 3만 원이에요.|Cước mạng một tháng ba mươi nghìn won.
+액수||기부한 액수는 중요하지 않아요.|Số tiền quyên góp không quan trọng.
+수량||주문하신 수량을 확인해 주세요.|Hãy kiểm tra số lượng đã đặt.
+성적표||성적표를 부모님께 보여 드렸어요.|Tôi cho bố mẹ xem bảng điểm.
+확인서||봉사 활동 확인서를 받았어요.|Tôi nhận giấy xác nhận hoạt động tình nguyện.
+책임자||책임자와 이야기하고 싶습니다.|Tôi muốn nói chuyện với người phụ trách.
+앞세우다||개인보다 팀을 앞세워야 한다.|Phải đặt đội lên trước cá nhân.
+짚다||팀장이 문제점을 정확히 짚었다.|Trưởng nhóm chỉ ra đúng vấn đề.
+행하다||말보다 행하는 것이 중요하다.|Làm quan trọng hơn nói.
+신설되다||한국어학과가 신설되었다.|Khoa tiếng Hàn được lập mới.
+사들이다||그는 오래된 책을 사들인다.|Anh ấy mua gom sách cũ.
+돌려받다||빌려준 돈을 돌려받았어요.|Tôi đã nhận lại tiền cho mượn.
+필기하다||강의를 들으며 필기했어요.|Tôi vừa nghe giảng vừa ghi.
+물러나다||사장이 자리에서 물러났다.|Giám đốc đã từ chức.
+맞바꾸다||친구와 자리를 맞바꿨어요.|Tôi đổi chỗ với bạn.
+도모하다||체육 대회로 친목을 도모했다.|Thắt chặt tình thân qua hội thao.
+회사를 그만두다||건강이 나빠져서 회사를 그만뒀어요.|Sức khỏe yếu nên tôi nghỉ việc.
+일자리를 잃다||공장이 문을 닫아 일자리를 잃었다.|Nhà máy đóng cửa nên mất việc.
+일이 손에 잡히지 않다||걱정 때문에 일이 손에 잡히지 않아요.|Lo quá nên tôi không làm được việc gì.
+발 빠르게||기업들이 변화에 발 빠르게 대응했다.|Các công ty ứng phó nhanh với thay đổi.
+호흡을 맞추다||두 배우가 오랜만에 호흡을 맞췄다.|Hai diễn viên lâu rồi mới lại hợp tác.
+신입 직원||신입 직원을 위한 교육이 있다.|Có buổi đào tạo cho nhân viên mới.
+사회 경험||아르바이트로 사회 경험을 쌓았어요.|Tôi tích lũy kinh nghiệm xã hội nhờ làm thêm.
+최저 임금||내년에 최저 임금이 오른다.|Năm sau lương tối thiểu tăng.
+근로 계약서||일하기 전에 근로 계약서를 쓰세요.|Hãy ký hợp đồng lao động trước khi làm.
+손발이 맞다||우리 팀은 손발이 잘 맞아요.|Đội tôi rất ăn ý.
+혈압||짜게 먹으면 혈압이 올라가요.|Ăn mặn thì huyết áp tăng.
+혈액||운동을 하면 혈액 순환이 잘 된다.|Tập thể dục giúp máu lưu thông tốt.
+관절||추우면 관절이 아파요.|Trời lạnh là đau khớp.
+근력||나이가 들수록 근력 운동이 필요하다.|Càng có tuổi càng cần tập cơ.
+손목||컴퓨터를 오래 하면 손목이 아파요.|Dùng máy tính lâu thì đau cổ tay.
+팔꿈치||넘어져서 팔꿈치를 다쳤어요.|Tôi ngã bị thương khuỷu tay.
+허벅지||자전거를 타면 허벅지가 튼튼해져요.|Đi xe đạp thì đùi khỏe.
+손끝||손끝이 차가워요.|Đầu ngón tay lạnh.
+숙면||따뜻한 우유는 숙면에 도움이 된다.|Sữa ấm giúp ngủ sâu.
+하품||지루해서 하품이 나왔어요.|Chán quá nên tôi ngáp.
+알레르기||저는 땅콩 알레르기가 있어요.|Tôi bị dị ứng lạc.
+전염병||전염병을 막으려면 손을 씻어야 한다.|Muốn ngừa bệnh truyền nhiễm phải rửa tay.
+성인병||운동 부족은 성인병의 원인이다.|Thiếu vận động là nguyên nhân bệnh người lớn.
+염증||상처에 염증이 생겼어요.|Vết thương bị viêm.
+화상||뜨거운 물에 화상을 입었어요.|Tôi bị bỏng nước nóng.
+재활||선수는 수술 후 재활을 하고 있다.|Vận động viên đang phục hồi sau mổ.
+당분||음료수에는 당분이 많아요.|Nước ngọt có nhiều đường.
+탄수화물||저녁에는 탄수화물을 줄이세요.|Buổi tối hãy giảm tinh bột.
+구급차||구급차가 5분 만에 왔다.|Xe cứu thương đến sau 5 phút.
+주사기||주사기는 한 번만 사용한다.|Ống tiêm chỉ dùng một lần.
+병들다||병든 나무를 치료했다.|Đã chữa cho cây bị bệnh.
+쑤시다||온몸이 쑤시고 아파요.|Cả người nhức mỏi.
+간지럽다||벌레에 물려서 간지러워요.|Bị côn trùng cắn nên ngứa.
+긁히다||나뭇가지에 팔이 긁혔어요.|Tay bị cành cây cào xước.
+물리다||모기에게 물렸어요.|Tôi bị muỗi đốt.
+저리다||오래 앉아서 다리가 저려요.|Ngồi lâu nên chân tê.
+예민하다||저는 소리에 예민해요.|Tôi nhạy cảm với âm thanh.
+화끈거리다||햇볕에 타서 얼굴이 화끈거려요.|Cháy nắng nên mặt nóng rát.
+매섭다||겨울바람이 매섭게 불었다.|Gió mùa đông thổi buốt.
+무뎌지다||칼이 오래돼서 무뎌졌어요.|Dao cũ nên cùn.
+정신이 없다||아침에는 정신이 없어요.|Buổi sáng tôi bận tối mắt.
+정신을 차리다||정신을 차리고 다시 시작했다.|Tôi trấn tĩnh rồi bắt đầu lại.
+몸이 가볍다||푹 자고 나니 몸이 가벼워요.|Ngủ đẫy giấc nên người nhẹ nhõm.
+기운이 없다||밥을 못 먹어서 기운이 없어요.|Không ăn được nên tôi không có sức.
+열이 내리다||약을 먹고 열이 내렸어요.|Uống thuốc xong tôi hạ sốt.
+힘이 빠지다||실패하고 나니 힘이 빠져요.|Thất bại xong thấy nản.
+만성 질환||만성 질환은 꾸준히 관리해야 한다.|Bệnh mãn tính phải theo dõi đều đặn.
+정신 건강||취미는 정신 건강에 좋아요.|Sở thích tốt cho sức khỏe tinh thần.
+수면 장애||수면 장애로 병원을 찾는 사람이 많다.|Nhiều người đi khám vì rối loạn giấc ngủ.
+체온 조절||아기는 체온 조절이 어렵다.|Em bé khó điều hòa thân nhiệt.
+고분||고분에서 금관이 나왔다.|Tìm thấy vương miện vàng trong mộ cổ.
+석탑||절 앞에 오래된 석탑이 있다.|Trước chùa có tháp đá cổ.
+국보||이 그림은 국보로 지정되었다.|Bức tranh này được công nhận là quốc bảo.
+보물||바다 밑에서 보물을 찾았다.|Tìm thấy báu vật dưới đáy biển.
+민족||여러 민족이 함께 살고 있다.|Nhiều dân tộc cùng chung sống.
+풍속||지방마다 풍속이 다르다.|Mỗi vùng một phong tục.
+세력||북쪽의 세력이 점점 커졌다.|Thế lực phía bắc lớn dần.
+신앙||사람들의 신앙이 담긴 노래이다.|Bài hát chứa đựng tín ngưỡng của người dân.
+불교||불교는 삼국 시대에 들어왔다.|Đạo Phật du nhập vào thời Tam Quốc.
+보석||왕의 관에는 보석이 달려 있다.|Vương miện của vua có gắn đá quý.
+판소리||판소리는 한 사람이 노래로 이야기를 한다.|Pansori là một người kể chuyện bằng lời hát.
+가면||가면을 쓰고 춤을 추는 공연이다.|Đó là màn múa đeo mặt nạ.
+문양||그릇에 구름 문양이 있다.|Bát có hoa văn mây.
+벽화||마을 벽화를 보러 관광객이 온다.|Du khách đến xem tranh tường của làng.
+악보||악보 없이 피아노를 쳤다.|Chơi pi-a-nô không cần bản nhạc.
+무용||그는 전통 무용을 배웠다.|Anh ấy học múa truyền thống.
+희곡||이 희곡은 세 번이나 공연됐다.|Vở kịch này đã được diễn ba lần.
+걸작||이 영화는 시대의 걸작이다.|Phim này là kiệt tác của thời đại.
+특색||지역마다 음식에 특색이 있다.|Món ăn mỗi vùng có nét riêng.
+온돌||온돌 덕분에 방바닥이 따뜻해요.|Nhờ ondol mà sàn phòng ấm.
+등재되다||김장 문화가 유네스코에 등재되었다.|Văn hóa muối kim chi được UNESCO ghi danh.
+엮다||편지를 엮어 책으로 냈다.|Tập hợp thư từ in thành sách.
+읽히다||이 소설은 지금도 널리 읽힌다.|Tiểu thuyết này nay vẫn được đọc rộng rãi.
+복구하다||지워진 파일을 복구했어요.|Tôi khôi phục tệp bị xóa.
+전파하다||해외에 한국 문화를 전파한다.|Truyền bá văn hóa Hàn ra nước ngoài.
+다스리다||왕은 나라를 잘 다스렸다.|Nhà vua trị nước giỏi.
+지배하다||한때 바다를 지배한 나라였다.|Đó là nước từng thống trị biển cả.
+베풀다||그는 이웃에게 친절을 베풀었다.|Ông ấy đối xử tử tế với hàng xóm.
+빌다||가족의 건강을 빌었어요.|Tôi cầu cho gia đình khỏe mạnh.
+물들다||산이 단풍으로 물들었다.|Núi nhuộm màu lá đỏ.
+말할 것도 없다||맛은 말할 것도 없고 값도 싸요.|Vị ngon khỏi nói mà giá lại rẻ.
+세월을 견디다||이 탑은 천 년의 세월을 견뎠다.|Tòa tháp đã chịu nghìn năm tháng.
+대를 잇다||그는 대를 이어 국숫집을 한다.|Anh ấy nối nghiệp gia đình bán mì.
+전통 공예||전통 공예를 배우는 청년이 늘었다.|Thanh niên học thủ công truyền thống tăng lên.
+무형 문화재||그 춤은 무형 문화재로 지정되었다.|Điệu múa đó được công nhận là di sản phi vật thể.
+명맥을 잇다||젊은이들이 전통의 명맥을 잇고 있다.|Người trẻ đang giữ cho truyền thống khỏi mai một.
+빛을 보다||오랜 연구가 드디어 빛을 보았다.|Nghiên cứu lâu năm cuối cùng được biết đến.
+가치가 있다||한 번쯤 읽어 볼 가치가 있어요.|Đáng đọc một lần.
+눈길을 사로잡다||화려한 무대가 관객의 눈길을 사로잡았다.|Sân khấu lộng lẫy hút hồn khán giả.
+고개가 절로 숙여지다||그의 희생에 고개가 절로 숙여진다.|Bất giác cúi đầu trước sự hy sinh của ông.
+캐릭터||아이들이 좋아하는 캐릭터예요.|Đây là nhân vật trẻ em thích.
+네트워크||네트워크가 끊겨서 일을 못 했다.|Mất mạng nên không làm việc được.
+베스트셀러||이 책은 3년 동안 베스트셀러였다.|Quyển này bán chạy suốt 3 năm.
+채널||채널을 다른 곳으로 돌려 주세요.|Chuyển sang kênh khác giúp tôi.
+방송사||방송사에서 인터뷰를 하러 왔어요.|Đài truyền hình đến phỏng vấn.
+예보||일기 예보가 틀렸어요.|Dự báo thời tiết sai rồi.
+음성||음성으로 검색할 수 있어요.|Có thể tìm kiếm bằng giọng nói.
+신문고||불편한 점을 신문고에 올렸다.|Đăng điều bất tiện lên cổng khiếu nại.
+오디션||배우가 되려고 오디션을 봤어요.|Tôi dự buổi thử vai để thành diễn viên.
+배터리||배터리가 거의 다 됐어요.|Pin sắp hết rồi.
+가상||가상의 인물이 광고에 나온다.|Nhân vật ảo xuất hiện trong quảng cáo.
+최신||최신 휴대폰을 샀어요.|Tôi mua điện thoại đời mới nhất.
+국산||이 가방은 국산이에요.|Túi này là hàng nội địa.
+대면||대면 수업이 다시 시작됐다.|Lớp học trực tiếp bắt đầu lại.
+신뢰도||이 조사는 신뢰도가 높다.|Khảo sát này có độ tin cậy cao.
+집중도||음악이 집중도를 떨어뜨린다.|Âm nhạc làm giảm tập trung.
+의존도||스마트폰 의존도가 높아졌다.|Mức phụ thuộc điện thoại tăng lên.
+고화질||고화질 영상으로 공연을 봤어요.|Tôi xem buổi diễn bằng video nét cao.
+무선||무선 이어폰을 샀어요.|Tôi mua tai nghe không dây.
+화질||이 텔레비전은 화질이 선명하다.|Ti vi này hình rất nét.
+흘러나오다||라디오에서 옛 노래가 흘러나왔다.|Bài hát xưa phát ra từ đài.
+전송하다||사진을 컴퓨터로 전송했어요.|Tôi gửi ảnh sang máy tính.
+띄우다||화면에 사진을 띄웠어요.|Tôi cho ảnh lên màn hình.
+끌어들이다||새 광고로 고객을 끌어들였다.|Thu hút khách bằng quảng cáo mới.
+엿보다||그림에서 당시 생활을 엿볼 수 있다.|Qua tranh có thể thấy được phần nào cuộc sống thời đó.
+퍼뜨리다||거짓 소문을 퍼뜨리지 마세요.|Đừng phát tán tin đồn sai.
+삭제하다||필요 없는 사진을 삭제했어요.|Tôi xóa ảnh không cần.
+탑재되다||새 휴대폰에 번역 기능이 탑재되었다.|Điện thoại mới được tích hợp chức năng dịch.
+포착하다||사진가가 특별한 순간을 포착했다.|Nhiếp ảnh gia bắt được khoảnh khắc đặc biệt.
+조작하다||이 기계는 조작하기 쉬워요.|Máy này dễ vận hành.
+악성 댓글||배우가 악성 댓글 때문에 힘들어했다.|Diễn viên khổ sở vì bình luận ác ý.
+기사를 싣다||신문이 그의 기사를 실었다.|Báo đăng bài về anh ấy.
+화면을 넘기다||손가락으로 화면을 넘기세요.|Hãy lướt màn hình bằng ngón tay.
+사생활 침해||허락 없이 찍으면 사생활 침해예요.|Chụp không xin phép là xâm phạm đời tư.
+메시지를 담다||이 노래는 평화의 메시지를 담고 있다.|Bài hát này chứa thông điệp hòa bình.
+정보 검색||도서관에서 정보 검색을 배웠어요.|Tôi học tra cứu thông tin ở thư viện.
+화상 회의||내일 화상 회의가 있어요.|Mai có họp trực tuyến.
+입소문이 나다||입소문이 나서 손님이 많아졌어요.|Tiếng lành đồn xa nên khách đông lên.
+발 없는 말이 천 리 간다||발 없는 말이 천 리 간다고 조심하세요.|Lời nói bay xa ngàn dặm nên hãy cẩn thận.
+긴장을 늦추다||끝날 때까지 긴장을 늦추면 안 돼요.|Đến phút cuối cũng không được lơi lỏng.
+몹시||어제는 몹시 추웠어요.|Hôm qua lạnh vô cùng.
+마냥||버스를 마냥 기다릴 수는 없어요.|Không thể cứ chờ xe buýt mãi được.
+한결||창문을 여니 한결 시원해요.|Mở cửa sổ ra mát hẳn.
+그토록||그토록 바라던 꿈을 이루었다.|Đã đạt được ước mơ hằng mong đến thế.
+무려||무려 세 시간이나 기다렸어요.|Tôi chờ đến tận ba tiếng.
+적어도||하루에 적어도 30분은 걸으세요.|Mỗi ngày hãy đi bộ ít nhất 30 phút.
+대강||내용을 대강 읽어 봤어요.|Tôi đã đọc qua nội dung.
+극히||이런 일은 극히 드물다.|Việc như vậy cực kỳ hiếm.
+꼼짝||다리가 아파서 꼼짝도 못 하겠어요.|Đau chân nên tôi không nhúc nhích nổi.
+온갖||시장에는 온갖 물건이 다 있어요.|Chợ có đủ mọi thứ.
+그제야||설명을 듣고 그제야 이해했어요.|Nghe giải thích xong tôi mới hiểu.
+이따||이따 저녁에 전화할게요.|Lát nữa buổi tối tôi gọi.
+간혹||간혹 길에서 그를 본다.|Thỉnh thoảng tôi gặp anh ấy trên đường.
+제때||약은 제때 드셔야 해요.|Phải uống thuốc đúng giờ.
+서서히||비행기가 서서히 움직였다.|Máy bay từ từ chuyển động.
+급히||전화를 받고 급히 나갔어요.|Nghe điện thoại xong tôi vội ra ngoài.
+지금껏||지금껏 한 번도 늦은 적이 없다.|Đến giờ chưa muộn lần nào.
+그간||그간 잘 지내셨어요?|Thời gian qua bạn vẫn khỏe chứ?
+훗날||훗날 그는 유명한 작가가 되었다.|Sau này ông thành nhà văn nổi tiếng.
+모처럼||모처럼 가족이 다 모였어요.|Lâu lắm cả nhà mới tụ họp.
+어쩐지||어쩐지 오늘 기분이 좋더라고요.|Hèn gì hôm nay thấy vui.
+도저히||너무 매워서 도저히 못 먹겠어요.|Cay quá tôi không tài nào ăn nổi.
+좀처럼||그는 좀처럼 화를 내지 않는다.|Anh ấy hiếm khi nổi giận.
+도리어||잘못한 사람이 도리어 화를 냈다.|Người sai lại quay ra nổi giận.
+뜻밖에||뜻밖에 옛 친구를 만났어요.|Tôi bất ngờ gặp bạn cũ.
+더구나||날도 춥고 더구나 비까지 왔다.|Trời lạnh, hơn nữa còn mưa.
+하긴||하긴 그 말도 맞아요.|Kể ra lời đó cũng đúng.
+실은||실은 부탁이 있어서 왔어요.|Thật ra tôi đến vì có việc nhờ.
+그야말로||경기는 그야말로 드라마였다.|Trận đấu quả đúng là một vở kịch.
+틀림없다||이 글씨는 동생이 쓴 게 틀림없어요.|Chữ này chắc chắn là em tôi viết.
+말이 필요 없다||이 집 음식 맛은 말이 필요 없어요.|Đồ ăn quán này khỏi phải bàn.
+그럴 수밖에 없다||돈이 없으니 그럴 수밖에 없어요.|Không có tiền nên đành phải thế.
+말할 수 없이||부모님께 말할 수 없이 죄송해요.|Tôi vô cùng có lỗi với bố mẹ.
+두말할 필요가 없다||건강의 중요성은 두말할 필요가 없다.|Tầm quan trọng của sức khỏe khỏi cần nói thêm.
+시간 가는 줄 모르다||게임을 하느라 시간 가는 줄 몰랐어요.|Mải chơi game nên quên cả thời gian.
+눈코 뜰 새 없다||연말이라 눈코 뜰 새 없이 바빠요.|Cuối năm nên bận tối mặt.
+꿈에도 생각지 못하다||제가 1등을 할 줄은 꿈에도 생각지 못했어요.|Tôi nằm mơ cũng không ngờ mình đứng nhất.
+하늘을 찌르다||선수들의 자신감이 하늘을 찔렀다.|Sự tự tin của các cầu thủ cao ngất trời.
+둘도 없는||그는 저에게 둘도 없는 친구예요.|Anh ấy là người bạn có một không hai của tôi.
+갈 길이 멀다||성공하려면 아직 갈 길이 멀다.|Muốn thành công còn cả chặng đường dài.
+씌우다||아이에게 모자를 씌웠어요.|Tôi đội mũ cho con.
+긋다||중요한 부분에 줄을 그으세요.|Hãy gạch chân phần quan trọng.
+뚫다||산을 뚫어 터널을 만들었다.|Đục xuyên núi làm đường hầm.
+박다||벽에 못을 박아 그림을 걸었어요.|Tôi đóng đinh lên tường treo tranh.
+푸다||밥을 그릇에 푸세요.|Hãy xới cơm ra bát.
+집다||젓가락으로 콩을 집었어요.|Tôi gắp hạt đậu bằng đũa.
+찌르다||손가락으로 옆구리를 찔렀다.|Lấy ngón tay chọc vào sườn.
+건드리다||제 물건을 건드리지 마세요.|Đừng động vào đồ của tôi.
+집어넣다||옷을 가방에 집어넣었어요.|Tôi nhét quần áo vào túi.
+터뜨리다||아이가 풍선을 터뜨렸어요.|Đứa bé làm nổ bóng bay.
+주저앉다||다리가 풀려서 바닥에 주저앉았다.|Chân bủn rủn nên ngồi sụp xuống sàn.
+올라타다||막 출발하는 버스에 올라탔어요.|Tôi leo lên chiếc xe buýt sắp chạy.
+뛰어내리다||높은 곳에서 뛰어내리면 위험해요.|Nhảy từ chỗ cao xuống rất nguy hiểm.
+뛰어오르다||물고기가 물 위로 뛰어올랐다.|Con cá nhảy lên khỏi mặt nước.
+따라오다||강아지가 집까지 따라왔어요.|Con chó con theo về đến nhà.
+쫓아다니다||기자들이 배우를 쫓아다녔다.|Phóng viên bám theo diễn viên khắp nơi.
+도망가다||고양이가 놀라서 도망갔어요.|Con mèo giật mình bỏ chạy.
+돌아서다||그는 말없이 돌아섰다.|Anh ấy lặng lẽ quay đi.
+튀어나오다||골목에서 자전거가 튀어나왔다.|Chiếc xe đạp lao ra từ ngõ.
+구르다||공이 언덕 아래로 굴러갔다.|Quả bóng lăn xuống dốc.
+지르다||놀라서 소리를 질렀어요.|Tôi giật mình hét lên.
+짖다||개가 밤새 짖었어요.|Con chó sủa cả đêm.
+들려오다||멀리서 노랫소리가 들려왔다.|Tiếng hát vọng lại từ xa.
+빛나다||밤하늘에 별이 빛나요.|Sao sáng trên trời đêm.
+눈부시다||햇빛이 눈부셔서 눈을 감았다.|Nắng chói nên tôi nhắm mắt.
+캄캄하다||터널 안은 캄캄했다.|Trong hầm tối đen.
+포근하다||이 이불은 정말 포근해요.|Chăn này thật ấm áp.
+서늘하다||약은 서늘한 곳에 보관하세요.|Hãy cất thuốc nơi mát.
+습하다||여름에는 덥고 습해요.|Mùa hè nóng và ẩm.
+쓸쓸하다||혼자 밥을 먹으니 쓸쓸해요.|Ăn cơm một mình thấy hiu quạnh.
+눈을 비비다||아이가 졸려서 눈을 비벼요.|Đứa bé buồn ngủ nên dụi mắt.
+손을 흔들다||기차에서 손을 흔들며 인사했다.|Vẫy tay chào từ trên tàu.
+손을 젓다||그는 괜찮다고 손을 저었다.|Anh ấy xua tay bảo không sao.
+고개를 들다||고개를 들고 앞을 보세요.|Hãy ngẩng đầu nhìn phía trước.
+발을 구르다||아이가 화가 나서 발을 굴렀다.|Đứa bé tức giận giậm chân.
+발을 동동 구르다||지갑을 잃어버려 발을 동동 굴렀어요.|Mất ví nên tôi cuống cả lên.
+엉덩이가 무겁다||그는 엉덩이가 무거워서 한번 앉으면 안 일어나요.|Anh ấy ngồi lì, đã ngồi là không đứng dậy.
+손이 닿다||선반이 높아서 손이 안 닿아요.|Giá cao quá tôi không với tới.
+힘이 세다||형은 힘이 아주 세요.|Anh trai tôi rất khỏe.
+땀이 나다||조금만 걸어도 땀이 나요.|Đi bộ một chút cũng ra mồ hôi.
+출신||그는 시골 출신이다.|Anh ấy gốc nông thôn.
+천재||사람들은 그를 천재라고 불렀다.|Người ta gọi ông là thiên tài.
+어린애||어린애처럼 울지 마.|Đừng khóc như trẻ con.
+음악가||그의 아버지도 음악가였다.|Bố ông cũng là nhạc sĩ.
+사회자||사회자가 손님을 소개했다.|Người dẫn chương trình giới thiệu khách.
+정치인||정치인은 국민의 말을 들어야 한다.|Chính trị gia phải lắng nghe người dân.
+가입자||이 앱의 가입자가 백만 명을 넘었다.|Người đăng ký ứng dụng này vượt một triệu.
+장사꾼||장사꾼이 물건값을 깎아 주었다.|Người bán bớt giá cho.
+손녀||할머니가 손녀에게 책을 읽어 주신다.|Bà đọc sách cho cháu gái.
+상대편||상대편 선수가 넘어졌다.|Cầu thủ đối phương bị ngã.
+진실||언젠가는 진실이 밝혀질 것이다.|Sẽ có ngày sự thật được sáng tỏ.
+군대||동생은 지금 군대에 있어요.|Em trai tôi đang trong quân đội.
+벌금||쓰레기를 버리면 벌금을 내야 한다.|Vứt rác thì phải nộp phạt.
+감옥||그는 감옥에서 10년을 보냈다.|Ông ở tù mười năm.
+민심||정치인은 민심을 잘 읽어야 한다.|Chính trị gia phải hiểu lòng dân.
+민주||민주 사회에서는 누구나 말할 수 있다.|Trong xã hội dân chủ ai cũng được lên tiếng.
+근로||근로 시간이 줄어들었다.|Giờ lao động đã giảm.
+허가||공사를 하려면 허가를 받아야 한다.|Muốn thi công phải xin phép.
+소유||이 땅은 시의 소유이다.|Mảnh đất này thuộc sở hữu của thành phố.
+다툼||작은 일로 다툼이 생겼어요.|Cãi nhau vì chuyện nhỏ.
+침착하다||사고가 나도 침착하게 행동하세요.|Dù có sự cố cũng hãy bình tĩnh.
+정직하다||아이에게 정직하게 말하는 법을 가르쳤다.|Dạy con nói thật.
+선하다||그는 마음이 선한 사람이다.|Anh ấy là người tốt bụng.
+귀중하다||귀중한 물건은 맡겨 주세요.|Xin gửi lại đồ quý giá.
+합하다||두 사람의 돈을 합해서 샀어요.|Gộp tiền hai người lại để mua.
+훔치다||누가 자전거를 훔쳐 갔어요.|Ai đó đã lấy trộm xe đạp.
+비기다||축구 경기에서 1대1로 비겼다.|Trận bóng hòa 1-1.
+들어주다||고민을 들어줘서 고마워요.|Cảm ơn vì đã nghe tâm sự của tôi.
+간호하다||밤새 아픈 아이를 간호했어요.|Tôi chăm con ốm cả đêm.
+면하다||다행히 큰 사고는 면했다.|May mà thoát được tai nạn lớn.
+죄를 짓다||거짓말을 하니 죄를 지은 기분이에요.|Nói dối nên tôi thấy như mắc tội.
+대가를 치르다||욕심을 부리다가 큰 대가를 치렀다.|Tham lam nên phải trả giá đắt.
+신세를 지다||친구 집에서 한 달 동안 신세를 졌어요.|Tôi làm phiền ở nhà bạn một tháng.
+손을 내밀다||어려운 이웃에게 손을 내밀어 주세요.|Hãy chìa tay giúp hàng xóm khó khăn.
+등을 지다||그는 가족과 등을 지고 산다.|Anh ấy sống bất hòa với gia đình.
+본보기가 되다||부모가 먼저 본보기가 되어야 한다.|Cha mẹ phải làm gương trước.
+뜻을 같이하다||뜻을 같이하는 사람들이 모였다.|Những người cùng chí hướng tụ họp.
+위로를 건네다||친구에게 따뜻한 위로를 건넸어요.|Tôi an ủi bạn ấm áp.
+법을 지키다||모든 국민은 법을 지켜야 한다.|Mọi công dân phải tuân thủ pháp luật.
+가는 말이 고와야 오는 말이 곱다||가는 말이 고와야 오는 말이 곱다고 해요.|Người ta bảo nói lời hay thì nhận lời đẹp.
+배낭||배낭을 메고 산에 갔어요.|Tôi đeo ba lô đi núi.
+쿠폰||쿠폰이 있으면 10% 할인돼요.|Có phiếu thì được giảm 10%.
+풍선||아이에게 풍선을 사 줬어요.|Tôi mua bóng bay cho con.
+허리띠||아버지께 허리띠를 선물했어요.|Tôi tặng bố chiếc thắt lưng.
+보자기||선물을 보자기에 쌌다.|Gói quà bằng khăn vải.
+호주머니||호주머니에 동전이 있어요.|Trong túi có tiền xu.
+나침반||산에서 나침반으로 길을 찾았다.|Tìm đường trong núi bằng la bàn.
+스피커||스피커 소리를 줄여 주세요.|Vặn nhỏ loa giúp tôi.
+마이크||마이크를 켜고 말씀하세요.|Hãy bật micrô rồi nói.
+단말기||카드를 단말기에 대세요.|Hãy chạm thẻ vào máy.
+거스름돈||거스름돈을 확인하세요.|Hãy kiểm tra tiền thối.
+공짜||음료수는 공짜예요.|Nước ngọt miễn phí.
+유료||이 주차장은 유료입니다.|Bãi xe này có thu phí.
+단골||여기는 제 단골 식당이에요.|Đây là quán quen của tôi.
+한정판||한정판 운동화를 샀어요.|Tôi mua giày bản giới hạn.
+시식||마트에서 과일을 시식했어요.|Tôi nếm thử hoa quả ở siêu thị.
+진열하다||가게 앞에 빵을 진열했다.|Bày bánh trước cửa hàng.
+사용처||상품권의 사용처를 확인하세요.|Hãy kiểm tra nơi dùng được phiếu mua hàng.
+구경거리||시장에는 구경거리가 많아요.|Chợ có nhiều thứ để xem.
+조미료||조미료를 넣지 않고 만들었어요.|Tôi làm không cho bột nêm.
+나들이||봄이라 가족 나들이가 많아요.|Mùa xuân nhiều gia đình đi chơi.
+해돋이||새해에 해돋이를 보러 갔어요.|Năm mới tôi đi ngắm bình minh.
+하룻밤||산에서 하룻밤을 보냈다.|Tôi qua một đêm trên núi.
+승강장||승강장에서 기차를 기다렸어요.|Tôi chờ tàu ở sân ga.
+탑승||탑승 시간은 열 시입니다.|Giờ lên máy bay là mười giờ.
+면세점||공항 면세점에서 화장품을 샀어요.|Tôi mua mỹ phẩm ở cửa hàng miễn thuế sân bay.
+퀴즈||퀴즈를 맞혀서 상품을 받았어요.|Giải đúng câu đố nên tôi nhận quà.
+바둑||할아버지는 바둑을 좋아하세요.|Ông thích chơi cờ vây.
+결승전||결승전 표가 다 팔렸다.|Vé trận chung kết đã bán hết.
+발레||딸이 발레를 배우고 있어요.|Con gái tôi đang học ba lê.
+안내 책자||안내 책자는 입구에 있습니다.|Sách hướng dẫn có ở lối vào.
+표가 매진되다||공연 표가 하루 만에 매진되었다.|Vé diễn bán hết trong một ngày.
+무료 입장||어린이는 무료 입장입니다.|Trẻ em vào cửa miễn phí.
+중고 거래||중고 거래로 책상을 샀어요.|Tôi mua bàn qua mua bán đồ cũ.
+할인 행사||백화점에서 할인 행사를 해요.|Trung tâm thương mại đang giảm giá.
+씀씀이가 크다||월급이 오르자 씀씀이가 커졌어요.|Lương tăng nên tiêu nhiều hơn.
+손이 크다||어머니는 손이 커서 음식을 많이 하세요.|Mẹ rộng tay nên nấu rất nhiều.
+발품을 팔다||발품을 팔아서 싼 방을 찾았어요.|Chịu khó đi nên tìm được phòng rẻ.
+금강산도 식후경||금강산도 식후경이니 밥부터 먹어요.|Có thực mới vực được đạo, ăn cơm đã.
+더위를 식히다||강에서 더위를 식혔어요.|Chúng tôi giải nhiệt ở sông.
+뒤엉키다||실이 뒤엉켜서 풀기 어려워요.|Chỉ rối vào nhau nên khó gỡ.
+틀어지다||갑자기 일이 생겨 계획이 틀어졌다.|Có việc đột xuất nên kế hoạch hỏng.
+흐트러지다||바람에 머리가 흐트러졌어요.|Tóc rối vì gió.
+뭉치다||힘을 뭉치면 못 할 일이 없다.|Chung sức thì không gì không làm được.
+부풀다||빵 반죽이 크게 부풀었다.|Bột bánh nở to.
+고이다||길에 빗물이 고였어요.|Nước mưa đọng trên đường.
+깊어지다||가을이 깊어지자 낙엽이 쌓였다.|Thu sâu dần, lá rụng chất đầy.
+늘어지다||더워서 몸이 축 늘어져요.|Nóng quá người rũ ra.
+녹슬다||오래된 문이 녹슬었어요.|Cánh cửa cũ bị gỉ.
+뒤바뀌다||두 사람의 가방이 뒤바뀌었다.|Túi của hai người bị đổi lẫn.
+더디다||공사가 생각보다 더뎌요.|Công trình chậm hơn tôi nghĩ.
+주춤하다||오르던 집값이 주춤하고 있다.|Giá nhà đang tăng thì chững lại.
+늦춰지다||비 때문에 출발이 늦춰졌어요.|Giờ đi bị lùi vì mưa.
+뒤늦다||뒤늦은 후회는 소용이 없다.|Hối hận muộn màng cũng vô ích.
+이어받다||아들이 가게를 이어받았다.|Con trai tiếp quản cửa hàng.
+번갈다||부부가 번갈아 아이를 돌봐요.|Vợ chồng thay phiên trông con.
+끊이다||손님의 발길이 끊이지 않아요.|Khách ra vào không ngớt.
+단축||작업 시간 단축이 목표이다.|Mục tiêu là rút ngắn thời gian làm việc.
+중반||그는 삼십 대 중반이다.|Anh ấy khoảng giữa ba mươi.
+말기||조선 말기에 지은 집이다.|Ngôi nhà xây cuối thời Joseon.
+뒤섞이다||여러 색이 뒤섞여 있다.|Nhiều màu lẫn vào nhau.
+빚어지다||작은 실수로 큰 사고가 빚어졌다.|Lỗi nhỏ gây ra tai nạn lớn.
+뒤지다||한국은 기술에서 뒤지지 않는다.|Hàn Quốc không thua kém về công nghệ.
+빗나가다||공이 골대를 빗나갔다.|Bóng đi chệch khung thành.
+가려지다||달이 구름에 가려졌어요.|Mặt trăng bị mây che.
+묻히다||사고로 사람들이 눈에 묻혔다.|Người bị vùi trong tuyết.
+무너뜨리다||홍수가 다리를 무너뜨렸다.|Lũ làm sập cầu.
+완주하다||마라톤을 처음 완주했어요.|Lần đầu tôi chạy hết chặng ma-ra-tông.
+승패||작은 차이가 승패를 갈랐다.|Khác biệt nhỏ quyết định thắng thua.
+결과물||노력의 결과물이 전시되었다.|Thành quả của nỗ lực được trưng bày.
+자리를 내주다||1위 자리를 다른 회사에 내주었다.|Nhường vị trí số một cho công ty khác.
+제자리를 찾다||물가가 점점 제자리를 찾고 있다.|Vật giá đang dần trở lại bình thường.
+활기를 되찾다||시장이 활기를 되찾았다.|Chợ sôi động trở lại.
+한 걸음 나아가다||실패를 통해 한 걸음 나아갔다.|Tiến thêm một bước nhờ thất bại.
+줄을 잇다||축하 전화가 줄을 이었다.|Điện thoại chúc mừng liên tiếp gọi đến.
+균형이 깨지다||생태계의 균형이 깨졌다.|Hệ sinh thái mất cân bằng.
+고비를 넘기다||환자가 큰 고비를 넘겼다.|Bệnh nhân đã qua cơn nguy kịch.
+마침표를 찍다||10년간의 연구에 마침표를 찍었다.|Kết thúc mười năm nghiên cứu.
+첫발을 떼다||작은 가게로 사업의 첫발을 뗐다.|Khởi đầu kinh doanh bằng cửa hàng nhỏ.
+고생 끝에 낙이 온다||고생 끝에 낙이 온다고 조금만 참아요.|Khổ tận cam lai, cố chịu một chút.
+침묵||긴 침묵이 흘렀다.|Một khoảng im lặng dài trôi qua.
+핑계||바쁘다는 핑계로 안 갔어요.|Tôi viện cớ bận nên không đi.
+꾸중||숙제를 안 해서 꾸중을 들었어요.|Không làm bài tập nên tôi bị mắng.
+연설||대통령의 연설이 방송되었다.|Bài phát biểu của tổng thống được phát sóng.
+억양||억양이 다르면 뜻도 달라질 수 있다.|Ngữ điệu khác thì nghĩa cũng có thể khác.
+큰소리||그는 이길 수 있다고 큰소리쳤다.|Anh ta lớn tiếng bảo sẽ thắng.
+가르침||스승의 가르침을 잊지 않겠습니다.|Tôi sẽ không quên lời thầy dạy.
+깨달음||여행에서 큰 깨달음을 얻었다.|Tôi nhận ra nhiều điều từ chuyến đi.
+속담||한국 속담을 하나 배웠어요.|Tôi học được một câu tục ngữ Hàn.
+일기장||어릴 때 쓰던 일기장을 찾았어요.|Tôi tìm thấy sổ nhật ký hồi nhỏ.
+소망||새해 소망이 뭐예요?|Ước nguyện năm mới của bạn là gì?
+각오||실패할 각오를 하고 도전했다.|Tôi thử sức với tinh thần sẵn sàng thất bại.
+예감||왠지 좋은 예감이 들어요.|Không hiểu sao tôi có linh cảm tốt.
+근심||어머니 얼굴에 근심이 가득했다.|Mặt mẹ đầy lo âu.
+괴로움||괴로움을 술로 풀면 안 돼요.|Không nên giải sầu bằng rượu.
+미련||떠난 일에 미련을 갖지 마세요.|Đừng luyến tiếc chuyện đã qua.
+싫증||아이가 장난감에 금방 싫증을 냈어요.|Đứa bé nhanh chán đồ chơi.
+양심||양심에 따라 행동하세요.|Hãy hành động theo lương tâm.
+자존감||칭찬은 아이의 자존감을 높인다.|Lời khen nâng cao lòng tự trọng của trẻ.
+설움||혼자 사는 설움을 느꼈다.|Tôi thấy tủi vì sống một mình.
+머리말||책의 머리말을 먼저 읽어 보세요.|Hãy đọc lời nói đầu trước.
+눈빛||아이의 눈빛이 맑았다.|Ánh mắt đứa bé trong veo.
+손길||도움의 손길이 필요합니다.|Cần những bàn tay giúp đỡ.
+흉내||동생이 가수 흉내를 냈어요.|Em bắt chước ca sĩ.
+못생기다||못생긴 과일이 더 맛있을 때도 있다.|Có khi quả xấu lại ngon hơn.
+수동적||수동적인 태도로는 발전할 수 없다.|Thái độ thụ động thì không tiến bộ được.
+간절하다||합격을 간절하게 바라요.|Tôi tha thiết mong đỗ.
+엄숙하다||엄숙한 분위기에서 행사가 진행됐다.|Buổi lễ diễn ra trang nghiêm.
+딱하다||사정이 딱해서 도와줬어요.|Hoàn cảnh tội nghiệp nên tôi giúp.
+태연하다||그는 놀라지 않고 태연하게 말했다.|Anh ấy không giật mình mà nói thản nhiên.
+마음에 두다||제 말을 마음에 두지 마세요.|Đừng để bụng lời tôi nói.
+머리를 식히다||머리를 식히려고 산책했어요.|Tôi đi dạo cho đầu óc thư giãn.
+생각에 잠기다||그는 창가에서 생각에 잠겼다.|Anh ấy trầm tư bên cửa sổ.
+눈에 선하다||고향의 모습이 눈에 선해요.|Hình ảnh quê nhà hiện rõ trước mắt.
+한 귀로 듣고 한 귀로 흘리다||동생은 제 말을 한 귀로 듣고 한 귀로 흘려요.|Em nghe lời tôi tai này lọt tai kia.
+뜸을 들이다||뜸을 들이지 말고 빨리 말해요.|Đừng úp mở nữa, nói nhanh đi.
+말을 돌리다||그는 대답하지 않고 말을 돌렸다.|Anh ấy không trả lời mà lảng chuyện.
+속이 풀리다||다 말하고 나니 속이 풀렸어요.|Nói hết ra thấy nhẹ cả người.
+낮말은 새가 듣고 밤말은 쥐가 듣는다||낮말은 새가 듣고 밤말은 쥐가 듣는다니 조심해요.|Tai vách mạch rừng nên hãy cẩn thận.
+말 한마디로 천 냥 빚을 갚는다||말 한마디로 천 냥 빚을 갚는다고 하잖아요.|Người ta bảo lời nói khéo đáng giá ngàn vàng mà.
+뾰족하다||연필 끝이 뾰족해요.|Đầu bút chì nhọn.
+납작하다||납작한 돌을 골라 던졌다.|Chọn hòn đá dẹt mà ném.
+네모나다||네모난 상자에 담으세요.|Hãy cho vào hộp vuông.
+조그맣다||조그만 강아지가 뛰어왔어요.|Chú chó con nhỏ xíu chạy đến.
+가느다랗다||가느다란 실로 옷을 만들었다.|May áo bằng sợi chỉ mảnh.
+누렇다||오래된 종이가 누렇게 변했다.|Giấy cũ ngả vàng.
+검다||검은 구름이 몰려오고 있다.|Mây đen đang kéo đến.
+빽빽하다||나무가 빽빽하게 서 있다.|Cây mọc dày đặc.
+반듯하다||책을 반듯하게 놓으세요.|Hãy đặt sách ngay ngắn.
+빼곡하다||책장에 책이 빼곡하게 꽂혀 있다.|Kệ kín đặc sách.
+꼭대기||산꼭대기까지 두 시간 걸려요.|Lên đến đỉnh núi mất hai tiếng.
+가장자리||종이 가장자리에 이름을 쓰세요.|Hãy viết tên ở mép giấy.
+모서리||책상 모서리에 부딪혔어요.|Tôi va vào góc bàn.
+둘레||호수 둘레를 걸었어요.|Tôi đi bộ quanh hồ.
+너머||산 너머에 마을이 있다.|Bên kia núi có ngôi làng.
+부근||학교 부근에 서점이 있어요.|Gần trường có hiệu sách.
+정면||건물 정면에 시계가 있다.|Mặt trước tòa nhà có đồng hồ.
+뒤편||집 뒤편에 작은 산이 있어요.|Sau nhà có ngọn núi nhỏ.
+안팎||참가자는 백 명 안팎이다.|Người tham gia khoảng một trăm.
+사방||사방이 바다로 둘러싸여 있다.|Bốn phía đều là biển.
+빛깔||이 옷은 빛깔이 참 고와요.|Áo này màu thật đẹp.
+그림자||저녁이 되자 그림자가 길어졌다.|Chiều đến bóng dài ra.
+풍기다||빵집에서 맛있는 냄새가 풍겼다.|Mùi thơm tỏa ra từ tiệm bánh.
+탁하다||방 공기가 탁하니 창문을 여세요.|Không khí phòng ngột ngạt, hãy mở cửa sổ.
+반짝이다||바다가 햇빛에 반짝였다.|Biển lấp lánh dưới nắng.
+쓴맛||이 채소는 쓴맛이 나요.|Rau này có vị đắng.
+고체||얼음은 고체이다.|Đá là chất rắn.
+농도||소금물의 농도를 조절한다.|Điều chỉnh nồng độ nước muối.
+찌꺼기||커피 찌꺼기는 냄새를 없애 준다.|Bã cà phê khử mùi.
+가스||가스 냄새가 나면 창문을 여세요.|Có mùi ga thì mở cửa sổ.
+폭이 넓다||선택의 폭이 넓어서 좋아요.|Nhiều lựa chọn nên thích.
+눈이 부시다||눈이 부셔서 선글라스를 썼어요.|Chói mắt nên tôi đeo kính râm.
+키가 훤칠하다||그 배우는 키가 훤칠해요.|Diễn viên đó cao ráo.
+빛이 나다||노력하는 사람은 언제나 빛이 나요.|Người nỗ lực luôn tỏa sáng.
+구석구석을 살피다||집을 사기 전에 구석구석을 살폈어요.|Trước khi mua nhà tôi xem từng ngóc ngách.
+속이 비다||대나무는 속이 비어 있다.|Tre rỗng ruột.
+모양을 내다||칼로 과일에 모양을 냈다.|Tỉa hoa quả bằng dao.
+짝이 맞다||양말의 짝이 안 맞아요.|Tất không đúng đôi.
+흠을 잡다||남의 흠을 잡지 마세요.|Đừng bới móc người khác.
+보기 좋은 떡이 먹기도 좋다||보기 좋은 떡이 먹기도 좋다고 예쁘게 담았어요.|Đẹp mắt thì ngon miệng nên tôi bày thật đẹp.
+아래층||아래층 사람이 시끄럽다고 했어요.|Người tầng dưới bảo ồn.
+현관문||현관문을 꼭 잠그세요.|Nhớ khóa cửa ra vào.
+방바닥||방바닥에 앉아서 밥을 먹어요.|Tôi ngồi ăn cơm trên sàn.
+담장||담장에 꽃이 피었어요.|Hoa nở trên tường rào.
+잔디||잔디에 들어가지 마세요.|Xin đừng giẫm lên cỏ.
+우물||마을 가운데에 우물이 있었다.|Giữa làng từng có cái giếng.
+대합실||대합실에서 기차를 기다렸다.|Tôi chờ tàu ở phòng chờ.
+대기실||대기실에서 이름을 부를 때까지 기다리세요.|Hãy chờ ở phòng chờ đến khi gọi tên.
+시외||시외로 나가면 공기가 좋아요.|Ra ngoại thành không khí tốt.
+공공시설||공공시설을 깨끗이 사용합시다.|Hãy giữ sạch công trình công cộng.
+헬기||헬기로 환자를 옮겼다.|Chở bệnh nhân bằng trực thăng.
+철도||두 나라를 잇는 철도가 생겼다.|Có đường sắt nối hai nước.
+주행||이 차는 주행 거리가 길다.|Xe này chạy được quãng đường dài.
+엔진||엔진에서 이상한 소리가 나요.|Động cơ có tiếng lạ.
+보행로||보행로에 물건을 두지 마세요.|Đừng để đồ trên lối đi bộ.
+빙판길||빙판길에서 넘어졌어요.|Tôi ngã trên đường đóng băng.
+출입증||출입증이 없으면 들어갈 수 없습니다.|Không có thẻ thì không được vào.
+운항||태풍으로 배 운항이 중단됐다.|Tàu ngừng chạy vì bão.
+구조대||구조대가 산에서 사람을 구했다.|Đội cứu hộ cứu người trên núi.
+시설물||공원의 시설물이 낡았다.|Cơ sở vật chất trong công viên đã cũ.
+정오||정오에 만나기로 했어요.|Chúng tôi hẹn gặp giữa trưa.
+밤낮||밤낮으로 열심히 연습했어요.|Tôi luyện tập chăm chỉ ngày đêm.
+귀가||늦은 밤에는 귀가를 서두르세요.|Đêm khuya hãy nhanh về nhà.
+볼일||볼일이 있어서 먼저 갈게요.|Tôi có việc nên về trước.
+심부름||어머니 심부름으로 시장에 갔어요.|Tôi đi chợ theo lời mẹ sai.
+배웅||공항까지 친구를 배웅했어요.|Tôi tiễn bạn ra sân bay.
+만점||수학 시험에서 만점을 받았어요.|Tôi được điểm tuyệt đối môn toán.
+반장||우리 반 반장은 친절해요.|Lớp trưởng lớp tôi tử tế.
+낙엽||공원에 낙엽이 쌓였어요.|Lá rụng chất đầy công viên.
+농사일||주말에 부모님의 농사일을 도와요.|Cuối tuần tôi giúp bố mẹ việc đồng áng.
+일상으로 돌아가다||휴가가 끝나고 일상으로 돌아갔어요.|Hết kỳ nghỉ tôi trở lại đời thường.
+불이 나가다||태풍 때문에 불이 나갔어요.|Mất điện vì bão.
+시간을 때우다||카페에서 시간을 때웠어요.|Tôi giết thời gian ở quán cà phê.
+알람을 맞추다||아침 여섯 시로 알람을 맞췄어요.|Tôi đặt báo thức sáu giờ sáng.
+짐을 맡기다||역에 짐을 맡기고 구경했어요.|Tôi gửi hành lý ở ga rồi đi chơi.
+1인 가구||1인 가구를 위한 작은 가구가 인기예요.|Đồ nội thất nhỏ cho hộ một người được ưa chuộng.
+고층 건물||시내에 고층 건물이 많아요.|Trong phố nhiều nhà cao tầng.
+휴게 시설||공원에 휴게 시설이 부족해요.|Công viên thiếu khu nghỉ ngơi.
+층간 소음||층간 소음 때문에 이웃과 다퉜어요.|Tôi cãi nhau với hàng xóm vì tiếng ồn giữa các tầng.
+가까운 이웃이 먼 친척보다 낫다||가까운 이웃이 먼 친척보다 낫다고 하잖아요.|Bán anh em xa mua láng giềng gần mà.
+교장||교장 선생님이 인사말을 하셨다.|Thầy hiệu trưởng phát biểu chào mừng.
+학비||아르바이트로 학비를 벌어요.|Tôi làm thêm kiếm học phí.
+재학||재학 증명서가 필요해요.|Tôi cần giấy chứng nhận đang học.
+진도||수업 진도가 너무 빨라요.|Tiến độ học quá nhanh.
+문항||시험은 모두 50문항입니다.|Bài thi có tất cả 50 câu.
+정답||정답은 3번이에요.|Đáp án đúng là số 3.
+입문서||철학 입문서를 읽고 있어요.|Tôi đang đọc sách nhập môn triết học.
+공식||수학 공식을 외웠어요.|Tôi đã thuộc công thức toán.
+국어||저는 국어 시간이 제일 좋았어요.|Tôi thích nhất giờ quốc ngữ.
+시험공부||도서관에서 시험공부를 했어요.|Tôi ôn thi ở thư viện.
+교직||어머니는 30년간 교직에 계셨다.|Mẹ tôi làm nghề giáo 30 năm.
+직업인||좋은 직업인이 되고 싶어요.|Tôi muốn thành người làm nghề giỏi.
+일터||안전한 일터를 만들어야 한다.|Phải tạo nơi làm việc an toàn.
+파견||해외 파견 근무를 신청했어요.|Tôi đăng ký đi làm ở nước ngoài.
+교대||밤 열 시에 교대를 해요.|Mười giờ đêm tôi đổi ca.
+팀원||팀원들과 의견을 나눴다.|Tôi trao đổi ý kiến với thành viên nhóm.
+담임||담임 선생님과 상담했어요.|Tôi đã trao đổi với giáo viên chủ nhiệm.
+선원||선원들은 석 달 만에 집에 왔다.|Thủy thủ về nhà sau ba tháng.
+생물학자||생물학자가 새로운 종을 발견했다.|Nhà sinh vật học phát hiện loài mới.
+역사학자||역사학자들의 의견이 달랐다.|Ý kiến các nhà sử học khác nhau.
+탐구하다||과학자는 자연을 탐구한다.|Nhà khoa học tìm tòi về tự nhiên.
+몰두하다||그는 연구에만 몰두했다.|Anh ấy chỉ vùi đầu nghiên cứu.
+열중하다||아이가 게임에 열중하고 있어요.|Đứa bé đang say sưa chơi game.
+응시하다||올해 토픽 시험에 응시할 거예요.|Năm nay tôi sẽ dự thi TOPIK.
+참조하다||자세한 내용은 안내문을 참조하세요.|Chi tiết xin xem bản hướng dẫn.
+나열하다||장점을 세 가지 나열해 보세요.|Hãy liệt kê ba ưu điểm.
+기재하다||신청서에 주소를 기재하세요.|Hãy ghi địa chỉ vào đơn.
+섭외하다||행사에 유명 가수를 섭외했다.|Mời ca sĩ nổi tiếng cho sự kiện.
+필사하다||좋은 글을 노트에 필사해요.|Tôi chép tay bài văn hay vào vở.
+숙련되다||숙련된 기술자가 필요하다.|Cần thợ lành nghề.
+밑줄을 긋다||중요한 단어에 밑줄을 그으세요.|Hãy gạch chân từ quan trọng.
+진로 상담||선생님께 진로 상담을 받았어요.|Tôi được thầy cô tư vấn hướng nghiệp.
+적성 검사||적성 검사 결과가 나왔어요.|Có kết quả trắc nghiệm năng khiếu.
+답을 고르다||알맞은 답을 고르세요.|Hãy chọn đáp án đúng.
+성적을 거두다||우리 팀이 최고의 성적을 거두었다.|Đội tôi đạt thành tích tốt nhất.
+머리를 쥐어짜다||머리를 쥐어짜도 답이 안 나와요.|Vắt óc cũng không ra đáp án.
+한 우물을 파다||성공하려면 한 우물을 파야 해요.|Muốn thành công phải kiên trì một việc.
+문턱이 높다||대기업은 취업 문턱이 높다.|Công ty lớn khó vào làm.
+시작이 반이다||시작이 반이니 일단 해 보세요.|Khởi đầu là xong một nửa, cứ thử đi.
+원숭이도 나무에서 떨어진다||원숭이도 나무에서 떨어진다니 힘내세요.|Khỉ cũng có lúc ngã cây, cố lên nhé.
+양극화||소득 양극화가 심해지고 있다.|Phân hóa thu nhập ngày càng nặng.
+희소성||희소성이 있는 물건은 값이 비싸다.|Đồ hiếm thì giá cao.
+악순환||가난의 악순환을 끊어야 한다.|Phải cắt đứt vòng luẩn quẩn của nghèo đói.
+경영난||경영난으로 가게가 문을 닫았다.|Cửa hàng đóng cửa vì kinh doanh khó khăn.
+경제력||부모의 경제력이 교육에 영향을 준다.|Kinh tế của cha mẹ ảnh hưởng đến giáo dục.
+생산력||기계 덕분에 생산력이 높아졌다.|Nhờ máy móc sức sản xuất tăng.
+판매율||포장을 바꾸자 판매율이 올랐다.|Đổi bao bì thì tỷ lệ bán tăng.
+연체료||책을 늦게 돌려줘서 연체료를 냈어요.|Trả sách muộn nên tôi nộp phí phạt.
+고액||고액 기부자의 이름을 벽에 새겼다.|Khắc tên người góp số tiền lớn lên tường.
+상권||지하철역이 생겨 상권이 발달했다.|Có ga tàu điện nên khu buôn bán phát triển.
+개척하다||회사가 새로운 시장을 개척했다.|Công ty khai phá thị trường mới.
+보유하다||그 회사는 많은 특허를 보유하고 있다.|Công ty đó nắm nhiều bằng sáng chế.
+책정하다||입장료를 만 원으로 책정했다.|Ấn định vé vào cửa mười nghìn won.
+증식하다||재산을 증식하는 방법을 배웠다.|Học cách làm tài sản sinh sôi.
+환수하다||잘못 지급된 지원금을 환수했다.|Thu hồi tiền hỗ trợ cấp sai.
+협의하다||가격은 만나서 협의합시다.|Giá cả hãy gặp rồi bàn.
+탈바꿈하다||낡은 공장이 미술관으로 탈바꿈했다.|Nhà máy cũ lột xác thành bảo tàng mỹ thuật.
+고안하다||노인을 위한 숟가락을 고안했다.|Sáng chế chiếc thìa cho người già.
+착안하다||새의 날개에 착안해 비행기를 만들었다.|Làm máy bay từ ý tưởng cánh chim.
+저조하다||올해 판매가 저조하다.|Năm nay bán ra kém.
+막심하다||홍수로 인한 피해가 막심했다.|Thiệt hại do lũ vô cùng lớn.
+방대하다||도서관에는 방대한 자료가 있다.|Thư viện có kho tư liệu đồ sộ.
+비약적||의학이 비약적으로 발전했다.|Y học phát triển vượt bậc.
+가시적||아직 가시적인 효과는 없다.|Chưa có hiệu quả thấy rõ.
+누적되다||피로가 누적되면 병이 난다.|Mệt mỏi tích tụ thì sinh bệnh.
+빠듯하다||이번 달은 생활비가 빠듯해요.|Tháng này sinh hoạt phí eo hẹp.
+양질||양질의 일자리를 만들어야 한다.|Phải tạo việc làm chất lượng.
+총량||오염 물질의 총량을 제한한다.|Giới hạn tổng lượng chất ô nhiễm.
+전액||수익금 전액을 기부했다.|Quyên góp toàn bộ tiền lãi.
+수위||비가 와서 강의 수위가 높아졌다.|Mưa nên mực nước sông dâng cao.
+박차를 가하다||기업이 신제품 개발에 박차를 가하고 있다.|Doanh nghiệp đang dốc sức phát triển sản phẩm mới.
+적자를 보다||첫해에는 적자를 봤어요.|Năm đầu chúng tôi bị lỗ.
+덕을 보다||날씨 덕을 봐서 장사가 잘됐다.|Nhờ thời tiết mà buôn bán tốt.
+값을 치르다||물건 값을 치르고 나왔다.|Trả tiền hàng rồi đi ra.
+이익을 챙기다||그는 자기 이익만 챙긴다.|Anh ta chỉ lo lợi mình.
+주머니 사정이 어렵다||월말이라 주머니 사정이 어려워요.|Cuối tháng nên túi tiền eo hẹp.
+허리가 휘다||학비 때문에 부모님 허리가 휜다.|Bố mẹ còng lưng vì học phí.
+가격 경쟁||가게들의 가격 경쟁이 심하다.|Các cửa hàng cạnh tranh giá gay gắt.
+배보다 배꼽이 더 크다||수리비가 새것보다 비싸니 배보다 배꼽이 더 커요.|Tiền sửa đắt hơn đồ mới, phụ lớn hơn chính.
+울며 겨자 먹기||비싸지만 울며 겨자 먹기로 샀어요.|Đắt nhưng tôi cắn răng mua.
+법규||교통 법규를 지키지 않으면 위험하다.|Không tuân luật giao thông thì nguy hiểm.
+법령||새 법령이 다음 달부터 적용된다.|Pháp lệnh mới áp dụng từ tháng sau.
+특별법||피해자를 돕는 특별법이 만들어졌다.|Ban hành luật đặc biệt giúp nạn nhân.
+유권자||유권자의 60%가 투표했다.|60% cử tri đã bỏ phiếu.
+정치권||정치권에서도 이 문제를 논의하고 있다.|Giới chính trị cũng đang bàn vấn đề này.
+변방||변방을 지키는 군인들이 있었다.|Có những người lính giữ vùng biên.
+비리||회사의 비리가 드러났다.|Sai phạm của công ty bị lộ.
+안건||오늘 회의의 안건은 두 가지입니다.|Cuộc họp hôm nay có hai vấn đề.
+국경||음악에는 국경이 없다.|Âm nhạc không có biên giới.
+권익||소비자의 권익을 보호해야 한다.|Phải bảo vệ quyền lợi người tiêu dùng.
+제정||법의 제정에 시간이 걸렸다.|Việc ban hành luật mất nhiều thời gian.
+폐지하다||오래된 제도를 폐지했다.|Bãi bỏ chế độ cũ.
+의무화하다||안전띠 착용을 의무화했다.|Quy định bắt buộc thắt dây an toàn.
+개편||입시 제도 개편이 필요하다.|Cần cải tổ chế độ thi tuyển.
+보강하다||낡은 다리를 보강했다.|Gia cố cây cầu cũ.
+확충하다||공공 도서관을 확충할 계획이다.|Có kế hoạch mở thêm thư viện công.
+견제하다||국회는 정부를 견제한다.|Quốc hội giám sát chính phủ.
+구축하다||안전한 통신망을 구축했다.|Xây dựng mạng thông tin an toàn.
+철거||낡은 건물의 철거가 시작됐다.|Bắt đầu tháo dỡ tòa nhà cũ.
+유보하다||시는 결정을 유보했다.|Thành phố hoãn quyết định.
+공평하다||선물을 공평하게 나누어 주세요.|Hãy chia quà công bằng.
+전면||도로가 전면 통제되었다.|Đường bị cấm toàn bộ.
+일률적||일률적인 기준은 문제가 있다.|Tiêu chuẩn cào bằng có vấn đề.
+청렴하다||공무원은 청렴해야 한다.|Công chức phải liêm khiết.
+불가피하다||요금 인상은 불가피하다.|Việc tăng cước là không tránh khỏi.
+실효성||이 정책은 실효성이 낮다.|Chính sách này ít hiệu quả thực tế.
+시의||시의 적절한 대책이 나왔다.|Đã có biện pháp kịp thời.
+긴밀하다||두 기관은 긴밀하게 협력한다.|Hai cơ quan hợp tác chặt chẽ.
+거창하다||거창한 계획보다 실천이 중요하다.|Thực hành quan trọng hơn kế hoạch to tát.
+한시적||한시적으로 버스 요금을 내린다.|Giảm vé xe buýt có thời hạn.
+법에 어긋나다||이런 광고는 법에 어긋난다.|Quảng cáo kiểu này trái pháp luật.
+실시간 감시||카메라로 도로를 실시간 감시한다.|Giám sát đường theo thời gian thực bằng camera.
+찬반 투표||학교에서 교복 찬반 투표를 했다.|Trường bỏ phiếu thuận chống về đồng phục.
+법망을 피하다||법망을 피해 돈을 버는 사람들이 있다.|Có người lách luật kiếm tiền.
+제도를 도입하다||회사는 자율 근무 제도를 도입했다.|Công ty áp dụng chế độ làm việc linh hoạt.
+도마 위에 오르다||정치인의 말이 도마 위에 올랐다.|Lời của chính trị gia bị đem ra mổ xẻ.
+칼을 빼 들다||정부가 불법 광고에 칼을 빼 들었다.|Chính phủ ra tay mạnh với quảng cáo trái phép.
+솜방망이 처벌||솜방망이 처벌로는 범죄를 못 막는다.|Phạt nhẹ cho có thì không ngăn được tội phạm.
+소 잃고 외양간 고치기||사고 후의 대책은 소 잃고 외양간 고치기다.|Biện pháp sau tai nạn là mất bò mới lo làm chuồng.
+눈 가리고 아웅||이런 대책은 눈 가리고 아웅일 뿐이다.|Biện pháp này chỉ là che mắt thế gian.
+물체||물체가 떨어지는 속도를 쟀다.|Đo tốc độ rơi của vật thể.
+알갱이||모래 알갱이가 신발에 들어갔어요.|Hạt cát lọt vào giày.
+렌즈||저는 안경 대신 렌즈를 껴요.|Tôi đeo kính áp tròng thay kính gọng.
+자석||자석으로 메모를 냉장고에 붙였어요.|Tôi dính giấy nhớ lên tủ lạnh bằng nam châm.
+주파수||라디오 주파수를 맞추세요.|Hãy chỉnh tần số đài.
+오차||측정 결과에 작은 오차가 있다.|Kết quả đo có sai số nhỏ.
+불순물||물속의 불순물을 걸러 낸다.|Lọc tạp chất trong nước.
+수증기||수증기가 식으면 물이 된다.|Hơi nước nguội thì thành nước.
+풍력||제주도에는 풍력 발전소가 많다.|Đảo Jeju có nhiều nhà máy điện gió.
+평면||지도는 땅을 평면에 그린 것이다.|Bản đồ là vẽ mặt đất lên mặt phẳng.
+효소||효소는 소화를 돕는다.|Enzym giúp tiêu hóa.
+혈관||담배는 혈관을 좁게 만든다.|Thuốc lá làm hẹp mạch máu.
+행성||지구는 태양계의 세 번째 행성이다.|Trái Đất là hành tinh thứ ba của hệ Mặt Trời.
+광합성||식물은 햇빛으로 광합성을 한다.|Cây quang hợp nhờ ánh nắng.
+천문대||천문대에서 별을 관찰했어요.|Tôi ngắm sao ở đài thiên văn.
+인공위성||인공위성이 사진을 보내왔다.|Vệ tinh nhân tạo gửi ảnh về.
+후각||개는 후각이 아주 뛰어나다.|Chó có khứu giác rất nhạy.
+촉각||손끝의 촉각이 가장 예민하다.|Xúc giác đầu ngón tay nhạy nhất.
+표본||박물관에 나비 표본이 있다.|Bảo tàng có tiêu bản bướm.
+실험실||실험실에서는 장갑을 껴야 한다.|Trong phòng thí nghiệm phải đeo găng.
+관측하다||밤마다 별의 움직임을 관측했다.|Đêm nào cũng quan trắc chuyển động của sao.
+식별하다||어두워서 얼굴을 식별할 수 없었다.|Tối nên không nhận dạng được mặt.
+유추하다||앞뒤 문장으로 뜻을 유추해 보세요.|Hãy suy ra nghĩa từ câu trước và sau.
+도출되다||실험에서 새로운 결론이 도출되었다.|Kết luận mới được rút ra từ thí nghiệm.
+방출되다||운동할 때 열이 방출된다.|Khi vận động nhiệt được tỏa ra.
+빨아들이다||이 수건은 물을 잘 빨아들여요.|Khăn này hút nước tốt.
+채취하다||강물을 채취해 검사했다.|Lấy mẫu nước sông xét nghiệm.
+가속화되다||기후 변화가 가속화되고 있다.|Biến đổi khí hậu đang tăng tốc.
+구현되다||상상이 화면에 구현되었다.|Trí tưởng tượng được hiện lên màn hình.
+비례하다||노력과 결과가 항상 비례하지는 않는다.|Nỗ lực và kết quả không phải lúc nào cũng tỷ lệ.
+만유인력||뉴턴은 만유인력을 발견했다.|Newton phát hiện vạn vật hấp dẫn.
+유전자 조작||유전자 조작 식품에 대한 걱정이 크다.|Người ta rất lo về thực phẩm biến đổi gen.
+생명 공학||대학에서 생명 공학을 전공했다.|Tôi học chuyên ngành công nghệ sinh học.
+인공 심장||인공 심장 수술이 성공했다.|Ca mổ tim nhân tạo thành công.
+자율 주행||자율 주행 버스가 다니기 시작했다.|Xe buýt tự lái bắt đầu chạy.
+가설을 세우다||과학자는 먼저 가설을 세운다.|Nhà khoa học lập giả thuyết trước.
+베일에 싸이다||무덤의 주인은 아직 베일에 싸여 있다.|Chủ nhân ngôi mộ vẫn còn là bí ẩn.
+수수께끼를 풀다||과학자들이 공룡의 수수께끼를 풀었다.|Các nhà khoa học giải được bí ẩn khủng long.
+새 장을 열다||이 발견은 의학의 새 장을 열었다.|Phát hiện này mở ra trang mới cho y học.
+오차 범위||두 후보의 차이는 오차 범위 안에 있다.|Chênh lệch hai ứng viên nằm trong phạm vi sai số.
+돌고래||돌고래는 소리로 대화한다.|Cá heo trò chuyện bằng âm thanh.
+원숭이||원숭이가 바나나를 먹고 있어요.|Con khỉ đang ăn chuối.
+코끼리||코끼리는 기억력이 좋다.|Voi có trí nhớ tốt.
+기린||기린은 목이 길어요.|Hươu cao cổ có cổ dài.
+펭귄||펭귄은 추위를 잘 견딘다.|Chim cánh cụt chịu lạnh giỏi.
+해파리||바다에서 해파리에 쏘였어요.|Tôi bị sứa đốt ở biển.
+텃새||참새는 한국의 텃새이다.|Chim sẻ là chim định cư của Hàn Quốc.
+곰팡이||벽에 곰팡이가 생겼어요.|Tường bị mốc.
+해초||해초에는 영양분이 많다.|Rong biển nhiều dinh dưỡng.
+오동나무||오동나무로 악기를 만든다.|Làm nhạc cụ bằng gỗ ngô đồng.
+겨울잠||곰은 겨울잠을 잔다.|Gấu ngủ đông.
+남극||남극에도 연구 기지가 있다.|Nam Cực cũng có trạm nghiên cứu.
+생장||햇빛은 식물의 생장에 필요하다.|Ánh nắng cần cho cây sinh trưởng.
+독성||이 버섯은 독성이 강하다.|Nấm này độc tính mạnh.
+갈래||길이 두 갈래로 나뉜다.|Đường chia làm hai ngả.
+몸통||이 물고기는 몸통에 줄무늬가 있다.|Con cá này có sọc trên thân.
+날갯짓||벌새는 날갯짓이 아주 빠르다.|Chim ruồi vỗ cánh rất nhanh.
+연안||연안에서 물고기를 잡는다.|Đánh cá ven bờ.
+염전||염전에서 소금을 만든다.|Làm muối ở ruộng muối.
+강수량||올여름은 강수량이 적었다.|Hè này lượng mưa ít.
+잡아먹다||큰 물고기가 작은 물고기를 잡아먹는다.|Cá lớn nuốt cá bé.
+사냥하다||호랑이는 밤에 사냥한다.|Hổ săn mồi ban đêm.
+웅크리다||고양이가 추워서 몸을 웅크렸다.|Mèo co mình vì lạnh.
+자라나다||아이들이 건강하게 자라났다.|Bọn trẻ lớn lên khỏe mạnh.
+떠다니다||바다에 쓰레기가 떠다닌다.|Rác trôi nổi trên biển.
+교란하다||외래종이 생태계를 교란한다.|Loài ngoại lai làm rối loạn hệ sinh thái.
+무해하다||이 물질은 사람에게 무해하다.|Chất này vô hại với người.
+척박하다||척박한 땅에서도 자라는 식물이다.|Đây là cây mọc được cả trên đất cằn.
+극심하다||극심한 가뭄이 계속되었다.|Hạn hán nghiêm trọng kéo dài.
+혹독하다||혹독한 겨울을 견뎌 냈다.|Chịu qua mùa đông khắc nghiệt.
+씨가 마르다||이 물고기는 거의 씨가 말랐다.|Loài cá này gần như tuyệt giống.
+먹이 사슬||벌레가 사라지면 먹이 사슬이 무너진다.|Côn trùng biến mất thì chuỗi thức ăn sụp đổ.
+천연 기념물||이 새는 천연 기념물로 보호받는다.|Loài chim này được bảo hộ như di sản thiên nhiên.
+보호색을 띠다||개구리는 보호색을 띠어 몸을 숨긴다.|Ếch có màu ngụy trang để ẩn mình.
+뿌리를 내리다||나무가 땅에 깊이 뿌리를 내렸다.|Cây bén rễ sâu vào đất.
+꽃을 피우다||이 시대에 문화가 꽃을 피웠다.|Văn hóa nở rộ trong thời đại này.
+가뭄에 콩 나듯||그는 가뭄에 콩 나듯 연락한다.|Anh ấy hiếm hoi lắm mới liên lạc.
+하룻강아지 범 무서운 줄 모른다||하룻강아지 범 무서운 줄 모른다더니 겁이 없네요.|Đúng là điếc không sợ súng, chẳng biết sợ.
+고래 싸움에 새우 등 터진다||고래 싸움에 새우 등 터진다고 작은 가게만 망했다.|Trâu bò húc nhau ruồi muỗi chết, chỉ quán nhỏ phá sản.
+호랑이도 제 말 하면 온다||호랑이도 제 말 하면 온다더니 저기 오네요.|Nhắc Tào Tháo là Tào Tháo đến ngay kìa.
+내면||외모보다 내면이 중요해요.|Nội tâm quan trọng hơn ngoại hình.
+본성||사람의 본성은 쉽게 변하지 않는다.|Bản tính con người khó thay đổi.
+정체성||청소년기에 정체성을 찾는다.|Tuổi thiếu niên là lúc tìm kiếm cái tôi.
+자긍심||우리 문화에 자긍심을 느낀다.|Tôi tự hào về văn hóa nước mình.
+공감대||두 세대가 공감대를 만들었다.|Hai thế hệ tạo được sự đồng cảm.
+포만감||천천히 먹으면 포만감을 느끼기 쉽다.|Ăn chậm dễ có cảm giác no.
+허기||물을 마시며 허기를 참았다.|Uống nước để nén cơn đói.
+갈증||운동을 하니 갈증이 나요.|Tập thể dục nên khát nước.
+방황||그는 긴 방황 끝에 꿈을 찾았다.|Sau thời gian dài lạc lối anh ấy tìm được ước mơ.
+경각심||이 사건은 사회에 경각심을 주었다.|Vụ việc khiến xã hội cảnh giác.
+서글프다||나이가 드는 것이 서글퍼요.|Già đi thật buồn.
+서먹하다||싸운 뒤로 친구와 서먹해요.|Từ khi cãi nhau tôi với bạn gượng gạo.
+무안하다||아무도 안 웃어서 무안했어요.|Không ai cười nên tôi ngượng.
+죄송스럽다||자주 못 찾아봬서 죄송스러워요.|Tôi áy náy vì không đến thăm thường xuyên.
+절실하다||지금은 도움이 절실하다.|Bây giờ rất cần giúp đỡ.
+진솔하다||그의 진솔한 이야기에 감동했다.|Tôi cảm động vì câu chuyện chân thành của anh ấy.
+울적하다||비가 와서 기분이 울적해요.|Trời mưa nên tâm trạng u uất.
+잔인하다||이 영화는 너무 잔인해서 못 보겠어요.|Phim này tàn nhẫn quá tôi không xem nổi.
+상쾌하다||아침 공기가 상쾌해요.|Không khí buổi sáng thật sảng khoái.
+간사하다||사람의 마음은 참 간사하다.|Lòng người thật dễ đổi thay.
+자아내다||그의 이야기는 눈물을 자아냈다.|Câu chuyện của anh ấy khiến người ta rơi lệ.
+사로잡히다||두려움에 사로잡혀 움직이지 못했다.|Bị nỗi sợ xâm chiếm nên không cử động được.
+이끌리다||노래에 이끌려 가게에 들어갔다.|Bị bài hát cuốn hút mà bước vào quán.
+빠져들다||이야기에 점점 빠져들었어요.|Tôi dần chìm đắm vào câu chuyện.
+감수하다||위험을 감수하고 불 속에 들어갔다.|Chấp nhận nguy hiểm xông vào lửa.
+표출하다||감정을 솔직하게 표출해도 괜찮아요.|Cứ thẳng thắn bộc lộ cảm xúc cũng được.
+포용하다||다른 의견도 포용할 줄 알아야 한다.|Phải biết bao dung ý kiến khác.
+동정하다||사람들은 그의 처지를 동정했다.|Mọi người thương cảm cảnh ngộ của anh.
+내뱉다||화가 나서 심한 말을 내뱉었다.|Tức giận nên buột miệng nói nặng lời.
+등지다||그는 고향을 등지고 도시로 갔다.|Anh ấy bỏ quê lên thành phố.
+마음을 다잡다||마음을 다잡고 다시 공부를 시작했다.|Tôi lấy lại quyết tâm và học lại.
+마음을 비우다||마음을 비우니 오히려 잘됐어요.|Không kỳ vọng thì lại suôn sẻ.
+마음이 무겁다||거절하고 나니 마음이 무거워요.|Từ chối xong tôi thấy nặng lòng.
+마음이 약하다||저는 마음이 약해서 거절을 못 해요.|Tôi mềm lòng nên không từ chối được.
+속이 깊다||동생이지만 속이 깊어요.|Tuy là em nhưng rất chín chắn.
+속을 썩이다||어렸을 때 부모님 속을 많이 썩였어요.|Hồi nhỏ tôi làm bố mẹ khổ tâm nhiều.
+가슴에 와닿다||노래 가사가 가슴에 와닿았다.|Lời bài hát chạm đến trái tim.
+가슴에 못을 박다||부모님 가슴에 못을 박는 말을 했다.|Tôi đã nói lời làm tổn thương bố mẹ.
+이성을 잃다||그는 화가 나서 이성을 잃었다.|Anh ấy tức đến mất lý trí.
+마음에 걸리다||친구에게 한 말이 마음에 걸려요.|Lời nói với bạn làm tôi áy náy.
+미술가||젊은 미술가들이 전시회를 열었다.|Các nghệ sĩ trẻ mở triển lãm.
+음악인||많은 음악인이 무대에 올랐다.|Nhiều nghệ sĩ âm nhạc lên sân khấu.
+소리꾼||소리꾼이 세 시간 동안 노래했다.|Nghệ nhân hát suốt ba tiếng.
+오케스트라||오케스트라 공연을 보러 갔어요.|Tôi đi xem dàn nhạc giao hưởng.
+판화||나무에 새겨 판화를 만들었다.|Khắc lên gỗ làm tranh in.
+원곡||이 노래는 원곡보다 더 유명하다.|Bài này nổi hơn bản gốc.
+배역||그는 작은 배역도 열심히 했다.|Vai nhỏ anh ấy cũng diễn hết mình.
+주역||그는 우승의 주역이다.|Anh ấy là nhân tố chính của chiến thắng.
+단편||이 단편은 고등학교 교과서에 실렸다.|Truyện ngắn này được đưa vào sách cấp ba.
+작가상||올해의 작가상을 받았다.|Nhận giải nhà văn của năm.
+생동감||그림에 생동감이 넘친다.|Bức tranh tràn đầy sống động.
+색감||이 화가는 색감이 뛰어나다.|Họa sĩ này có cảm quan màu xuất sắc.
+절정||단풍이 절정이에요.|Lá đỏ đang đẹp nhất.
+흠집||새 차에 흠집이 났어요.|Xe mới bị xước.
+쾌거||세계 대회에서 우승하는 쾌거를 이루었다.|Lập thành tích vang dội vô địch thế giới.
+감각적||감각적인 디자인으로 인기를 끌었다.|Được ưa chuộng nhờ thiết kế tinh tế.
+절묘하다||두 색이 절묘하게 어울린다.|Hai màu hợp nhau một cách tuyệt diệu.
+강렬하다||강렬한 빨간색이 눈에 들어왔다.|Màu đỏ rực đập vào mắt.
+난해하다||현대 미술은 난해하다고 한다.|Người ta bảo mỹ thuật hiện đại khó hiểu.
+경이롭다||자연은 언제 봐도 경이롭다.|Thiên nhiên lúc nào nhìn cũng kỳ diệu.
+편곡하다||민요를 현대적으로 편곡했다.|Cải biên dân ca theo lối hiện đại.
+담아내다||서민의 삶을 글에 담아냈다.|Thể hiện cuộc sống bình dân trong bài viết.
+풀어내다||어려운 역사를 재미있게 풀어냈다.|Diễn giải lịch sử khó một cách thú vị.
+암시하다||첫 장면이 결말을 암시한다.|Cảnh đầu ám chỉ kết cục.
+전개되다||이야기가 빠르게 전개된다.|Câu chuyện diễn tiến nhanh.
+비평하다||전문가가 새 소설을 비평했다.|Chuyên gia phê bình cuốn tiểu thuyết mới.
+옹호하다||그는 약한 사람들을 옹호했다.|Ông ấy bênh vực người yếu thế.
+대변하다||이 노래는 청년의 마음을 대변한다.|Bài hát này nói thay lòng người trẻ.
+지칭하다||이 말은 노인을 지칭한다.|Từ này chỉ người già.
+극찬하다||평론가들이 그 영화를 극찬했다.|Giới phê bình khen hết lời bộ phim.
+막을 내리다||한 달간의 축제가 막을 내렸다.|Lễ hội một tháng đã hạ màn.
+막이 오르다||공연의 막이 올랐다.|Buổi diễn mở màn.
+눈을 떼지 못하다||관객들은 무대에서 눈을 떼지 못했다.|Khán giả không rời mắt khỏi sân khấu.
+찬사를 받다||그의 연기는 찬사를 받았다.|Diễn xuất của anh ấy được ca ngợi.
+혼을 담다||장인은 그릇에 혼을 담는다.|Nghệ nhân đặt cả tâm hồn vào chiếc bát.
+막바지에 이르다||영화 촬영이 막바지에 이르렀다.|Việc quay phim đã đến giai đoạn cuối.
+재능을 살리다||재능을 살려 봉사 활동을 해요.|Tôi phát huy tài năng để làm tình nguyện.
+한 획을 긋다||그 영화는 영화 역사에 한 획을 그었다.|Phim đó tạo dấu mốc trong lịch sử điện ảnh.
+진가를 발휘하다||위기에서 그의 진가를 발휘했다.|Anh ấy thể hiện giá trị thật lúc nguy khó.
+박수갈채를 받다||공연은 관객의 박수갈채를 받았다.|Buổi diễn được khán giả vỗ tay tán thưởng.
+왕비||왕비의 무덤이 발견되었다.|Phát hiện mộ hoàng hậu.
+여왕||신라에는 여왕이 있었다.|Thời Silla từng có nữ hoàng.
+부대||형은 다른 부대로 옮겼다.|Anh tôi chuyển sang đơn vị khác.
+군중||군중 속에서 친구를 잃어버렸다.|Lạc mất bạn trong đám đông.
+활자||금속 활자는 책을 빠르게 만들게 했다.|Chữ in kim loại giúp làm sách nhanh.
+은화||바다에서 옛 은화가 나왔다.|Tìm thấy đồng bạc cổ dưới biển.
+흉년||흉년에는 먹을 것이 부족했다.|Năm mất mùa thì thiếu ăn.
+생활상||그림에 당시의 생활상이 담겼다.|Tranh ghi lại đời sống thời ấy.
+자손||자손에게 깨끗한 땅을 물려주자.|Hãy để lại đất sạch cho con cháu.
+도읍||왕은 도읍을 옮겼다.|Vua dời đô.
+의례||결혼은 중요한 의례이다.|Hôn lễ là nghi lễ quan trọng.
+예법||차를 마시는 예법을 배웠어요.|Tôi học lễ nghi uống trà.
+성경||할머니는 매일 성경을 읽으세요.|Bà đọc Kinh Thánh mỗi ngày.
+속설||비 오는 날의 속설이 많다.|Có nhiều lời đồn dân gian về ngày mưa.
+미신||그것은 미신일 뿐이에요.|Đó chỉ là mê tín.
+동상||광장에 왕의 동상이 있다.|Quảng trường có tượng đồng nhà vua.
+보금자리||신혼부부가 작은 보금자리를 마련했다.|Vợ chồng mới cưới có tổ ấm nhỏ.
+무명||그는 10년간 무명 배우였다.|Anh ấy mười năm là diễn viên vô danh.
+세계관||책은 우리의 세계관을 넓혀 준다.|Sách mở rộng thế giới quan của ta.
+이념||두 나라는 이념이 달랐다.|Hai nước khác ý thức hệ.
+허물다||낡은 담을 허물었다.|Phá bức tường cũ.
+허름하다||허름하지만 맛있는 식당이에요.|Quán xập xệ nhưng ngon.
+볼품없다||볼품없는 돌이 보석이었다.|Hòn đá xấu xí hóa ra là đá quý.
+한산하다||평일 오전에는 시장이 한산해요.|Sáng ngày thường chợ vắng.
+화사하다||봄에는 화사한 옷을 입어요.|Mùa xuân tôi mặc đồ tươi tắn.
+번화하다||명동은 번화한 거리이다.|Myeongdong là con phố sầm uất.
+휩쓸리다||사람들은 유행에 쉽게 휩쓸린다.|Người ta dễ bị cuốn theo mốt.
+패배하다||우리 팀이 결승에서 패배했다.|Đội tôi thua ở chung kết.
+내걸다||가게에 새 간판을 내걸었다.|Treo biển hiệu mới ở cửa hàng.
+기리다||영웅을 기리는 행사가 열렸다.|Tổ chức lễ tưởng nhớ anh hùng.
+제사를 지내다||설날 아침에 제사를 지내요.|Sáng mùng một chúng tôi cúng tổ tiên.
+복을 빌다||새해에 가족의 복을 빌었다.|Đầu năm cầu phúc cho gia đình.
+세배를 드리다||설날에 할아버지께 세배를 드렸어요.|Mùng một tôi lạy mừng tuổi ông.
+전통을 이어가다||마을 사람들이 전통을 이어가고 있다.|Dân làng đang tiếp nối truyền thống.
+나라를 세우다||왕은 새 나라를 세웠다.|Nhà vua dựng nước mới.
+목숨을 바치다||군인들은 나라를 위해 목숨을 바쳤다.|Những người lính hiến dâng mạng sống vì nước.
+미신을 믿다||저는 미신을 믿지 않아요.|Tôi không tin dị đoan.
+세월이 흐르다||세월이 흘러 아이가 어른이 되었다.|Năm tháng trôi, đứa trẻ đã thành người lớn.
+대대로 내려오다||우리 집안에 대대로 내려오는 그릇이다.|Đây là chiếc bát truyền đời của nhà tôi.
+로마에 가면 로마법을 따르라||로마에 가면 로마법을 따르라는 말이 있다.|Có câu nhập gia tùy tục.
+피부병||더러운 물 때문에 피부병이 생겼다.|Bị bệnh ngoài da do nước bẩn.
+당뇨병||단것을 많이 먹으면 당뇨병에 걸리기 쉽다.|Ăn nhiều đồ ngọt dễ bị tiểu đường.
+증후군||새집 증후군으로 머리가 아파요.|Tôi đau đầu vì hội chứng nhà mới.
+포도당||뇌는 포도당을 에너지로 쓴다.|Não dùng đường glu-cô làm năng lượng.
+세척||그릇 세척이 끝났습니다.|Đã rửa xong bát đĩa.
+소변||소변 검사를 받으세요.|Mời đi xét nghiệm nước tiểu.
+붕대||다친 손에 붕대를 감았어요.|Tôi quấn băng vào tay bị thương.
+약초||산에서 약초를 캤다.|Đào cây thuốc trên núi.
+항균||항균 비누로 손을 씻으세요.|Hãy rửa tay bằng xà phòng kháng khuẩn.
+체형||체형에 맞는 옷을 고르세요.|Hãy chọn đồ hợp vóc dáng.
+치명적||작은 실수가 치명적일 수 있다.|Lỗi nhỏ có thể chí mạng.
+선천적||그는 선천적으로 귀가 들리지 않는다.|Anh ấy khiếm thính bẩm sinh.
+취약하다||노인은 더위에 취약하다.|Người già dễ bị ảnh hưởng bởi cái nóng.
+열악하다||열악한 환경에서 일하고 있다.|Đang làm việc trong môi trường tồi tệ.
+멍하니||멍하니 창밖을 바라봤어요.|Tôi thẫn thờ nhìn ra cửa sổ.
+과하다||술이 과하면 몸에 해롭다.|Rượu quá chén thì hại người.
+위독하다||할아버지가 위독하시다는 연락을 받았다.|Tôi nhận tin ông nguy kịch.
+호전되다||환자의 상태가 호전되고 있다.|Tình trạng bệnh nhân đang tốt lên.
+창백하다||얼굴이 창백한데 어디 아파요?|Mặt tái nhợt thế, bạn ốm à?
+소생하다||환자가 기적처럼 소생했다.|Bệnh nhân hồi sinh như phép màu.
+미용||녹차는 미용에도 좋다.|Trà xanh cũng tốt cho sắc đẹp.
+손등||손등에 크림을 바르세요.|Hãy bôi kem lên mu bàn tay.
+정강이||축구를 하다가 정강이를 다쳤어요.|Tôi bị thương ống chân khi đá bóng.
+눈가||웃으면 눈가에 주름이 생겨요.|Cười là quanh mắt có nếp nhăn.
+수축시키다||추위는 혈관을 수축시킨다.|Lạnh làm co mạch máu.
+구부리다||무릎을 구부리고 앉으세요.|Hãy gập gối rồi ngồi.
+경련||수영하다가 다리에 경련이 났어요.|Đang bơi thì chân tôi bị chuột rút.
+곪다||상처가 곪아서 병원에 갔어요.|Vết thương mưng mủ nên tôi đi viện.
+베이다||종이에 손가락이 베였어요.|Tôi bị giấy cứa vào ngón tay.
+토하다||속이 안 좋아서 토했어요.|Khó chịu trong bụng nên tôi nôn.
+심폐 소생술||학교에서 심폐 소생술을 배웠어요.|Tôi học hồi sức tim phổi ở trường.
+응급 상황||응급 상황에는 119에 전화하세요.|Tình huống khẩn cấp hãy gọi 119.
+맥이 풀리다||긴장이 풀리자 맥이 풀렸다.|Hết căng thẳng là người rã rời.
+코를 골다||아버지는 코를 크게 고세요.|Bố ngáy to.
+수술을 받다||어머니가 무릎 수술을 받으셨어요.|Mẹ tôi đã phẫu thuật đầu gối.
+몸살이 나다||무리했더니 몸살이 났어요.|Làm quá sức nên tôi đổ bệnh.
+병을 고치다||의사는 많은 사람의 병을 고쳤다.|Bác sĩ chữa khỏi bệnh cho nhiều người.
+증상이 나타나다||이틀 뒤에 증상이 나타났다.|Hai ngày sau triệu chứng xuất hiện.
+건강을 해치다||담배는 건강을 해친다.|Thuốc lá hại sức khỏe.
+병 주고 약 주기||때리고 달래다니 병 주고 약 주기네요.|Đánh rồi lại dỗ, đúng là vừa đấm vừa xoa.
+속도전||배달업의 속도전이 문제가 되고 있다.|Cuộc đua tốc độ của ngành giao hàng thành vấn đề.
+귀농||은퇴 후 귀농을 준비하고 있다.|Đang chuẩn bị về quê làm nông sau khi nghỉ hưu.
+정보화||정보화 교육을 받는 노인이 많다.|Nhiều người già học tin học.
+지구촌||지구촌 곳곳에서 축제가 열린다.|Lễ hội diễn ra khắp nơi trên thế giới.
+범죄율||가로등을 늘리자 범죄율이 줄었다.|Thêm đèn đường thì tỷ lệ tội phạm giảm.
+획일성||교육의 획일성이 문제로 지적된다.|Sự rập khuôn của giáo dục bị chỉ ra là vấn đề.
+실태||청소년의 수면 실태를 조사했다.|Khảo sát thực trạng giấc ngủ của thanh thiếu niên.
+실상||화려해 보이지만 실상은 다르다.|Trông hào nhoáng nhưng thực tế khác.
+이면||성공의 이면에는 눈물이 있다.|Đằng sau thành công là nước mắt.
+위상||한국 영화의 위상이 높아졌다.|Vị thế điện ảnh Hàn đã nâng cao.
+애호가||커피 애호가가 늘고 있다.|Người mê cà phê đang tăng.
+사업체||작은 사업체를 운영하고 있어요.|Tôi đang điều hành cơ sở kinh doanh nhỏ.
+제조사||고장 나면 제조사에 문의하세요.|Hỏng thì hãy hỏi hãng sản xuất.
+업종||업종에 따라 월급이 다르다.|Lương khác nhau tùy ngành.
+개개인||개개인의 노력이 모여 큰 힘이 된다.|Nỗ lực từng người góp thành sức mạnh lớn.
+사외||사외 전문가의 의견을 들었다.|Nghe ý kiến chuyên gia ngoài công ty.
+현역||그는 일흔에도 현역 배우이다.|Bảy mươi tuổi ông vẫn là diễn viên đang hoạt động.
+연대||시민들의 연대가 큰 힘이 되었다.|Sự đoàn kết của người dân thành sức mạnh.
+선택권||학생에게 과목 선택권을 준다.|Cho học sinh quyền chọn môn.
+업자||공사 업자가 견적을 냈다.|Nhà thầu đưa báo giá.
+잦아지다||요즘 지진이 잦아졌다.|Dạo này động đất thường xuyên hơn.
+가중되다||서민들의 부담이 가중되고 있다.|Gánh nặng của người dân đang nặng thêm.
+직면하다||회사가 위기에 직면했다.|Công ty đối mặt khủng hoảng.
+기인하다||이 문제는 오해에 기인한다.|Vấn đề này bắt nguồn từ hiểu lầm.
+치우치다||한쪽에 치우친 의견은 위험하다.|Ý kiến thiên lệch rất nguy hiểm.
+지양하다||지나친 경쟁은 지양해야 한다.|Nên tránh cạnh tranh quá mức.
+배제하다||그 가능성을 배제할 수 없다.|Không thể loại trừ khả năng đó.
+도태되다||변하지 않는 기업은 도태된다.|Doanh nghiệp không thay đổi sẽ bị đào thải.
+만연하다||거짓 정보가 만연하고 있다.|Thông tin sai đang lan tràn.
+밀집하다||이곳은 회사가 밀집해 있다.|Khu này tập trung nhiều công ty.
+핵가족화||핵가족화로 혼자 사는 노인이 늘었다.|Gia đình nhỏ đi nên người già sống một mình tăng.
+사회적 약자||사회적 약자를 배려해야 한다.|Phải quan tâm người yếu thế.
+고독사||혼자 사는 노인의 고독사가 늘고 있다.|Người già sống một mình chết cô độc đang tăng.
+빈부 격차||빈부 격차가 점점 벌어진다.|Khoảng cách giàu nghèo ngày càng giãn.
+삶의 만족도||취미가 있으면 삶의 만족도가 높다.|Có sở thích thì hài lòng với cuộc sống hơn.
+문제를 떠안다||결국 가족이 문제를 떠안았다.|Cuối cùng gia đình phải gánh vấn đề.
+사각지대에 놓이다||복지의 사각지대에 놓인 사람들이 있다.|Có người rơi vào vùng bỏ sót của phúc lợi.
+설 자리를 잃다||동네 서점이 설 자리를 잃고 있다.|Hiệu sách nhỏ đang mất chỗ đứng.
+열띤 토론||수업에서 열띤 토론이 벌어졌다.|Lớp học tranh luận sôi nổi.
+강 건너 불구경||이웃의 일을 강 건너 불구경하듯 보면 안 된다.|Không được bàng quan trước chuyện hàng xóm.
+끌어당기다||의자를 앞으로 끌어당겼어요.|Tôi kéo ghế lên phía trước.
+끌어내다||선생님은 학생의 재능을 끌어냈다.|Thầy khơi được tài năng của học sinh.
+떠밀다||뒤에서 떠밀지 마세요.|Đừng xô từ phía sau.
+뿌리치다||유혹을 뿌리치기가 어려워요.|Khó cưỡng lại cám dỗ.
+가로막다||큰 나무가 길을 가로막았다.|Cây to chắn ngang đường.
+넘어뜨리다||바람이 자전거를 넘어뜨렸다.|Gió làm đổ xe đạp.
+붙들다||아이가 엄마 손을 꼭 붙들었다.|Đứa bé nắm chặt tay mẹ.
+달려들다||개가 갑자기 달려들었어요.|Con chó đột nhiên lao vào.
+메우다||구멍을 흙으로 메웠다.|Lấp lỗ bằng đất.
+휘두르다||아이가 막대기를 휘둘렀다.|Đứa bé vung cây gậy.
+늘어놓다||아이가 장난감을 늘어놓았어요.|Đứa bé bày đồ chơi la liệt.
+늘어서다||가게 앞에 사람들이 늘어섰다.|Người xếp hàng dài trước quán.
+놓아두다||열쇠를 책상 위에 놓아두세요.|Hãy để chìa khóa trên bàn.
+내려놓다||무거운 짐을 내려놓으세요.|Hãy đặt đồ nặng xuống.
+잡아당기다||줄을 세게 잡아당기세요.|Hãy kéo mạnh dây.
+처박다||옷을 서랍에 처박아 두었다.|Nhét bừa quần áo vào ngăn kéo.
+손질하다||생선을 손질해서 냉장고에 넣으세요.|Sơ chế cá rồi cho vào tủ lạnh.
+부착하다||가방에 이름표를 부착하세요.|Hãy gắn thẻ tên lên túi.
+맞잡다||두 회사가 손을 맞잡았다.|Hai công ty bắt tay nhau.
+흘려보내다||시간을 의미 없이 흘려보냈다.|Để thời gian trôi qua vô nghĩa.
+올려다보다||밤하늘을 올려다보았다.|Ngước nhìn trời đêm.
+훑어보다||신문을 대충 훑어봤어요.|Tôi lướt qua tờ báo.
+주시하다||세계가 이 회담을 주시하고 있다.|Thế giới đang theo dõi hội đàm này.
+스치다||바람이 얼굴을 스쳤다.|Gió lướt qua mặt.
+타오르다||불이 활활 타올랐다.|Lửa cháy bùng bùng.
+흘러내리다||눈물이 볼을 타고 흘러내렸다.|Nước mắt chảy dài trên má.
+몰려오다||졸음이 몰려왔어요.|Cơn buồn ngủ kéo đến.
+잘리다||사진에서 머리 부분이 잘렸어요.|Phần đầu bị cắt trong ảnh.
+탈출하다||사람들이 불난 건물에서 탈출했다.|Mọi người thoát khỏi tòa nhà cháy.
+침입하다||도둑이 창문으로 침입했다.|Trộm đột nhập qua cửa sổ.
+소매를 걷어붙이다||주민들이 소매를 걷어붙이고 청소했다.|Người dân xắn tay áo dọn dẹp.
+팔을 걷고 나서다||동네 청년들이 팔을 걷고 나섰다.|Thanh niên trong xóm xắn tay vào làm.
+발뺌을 하다||그는 자기 잘못이 아니라고 발뺌을 했다.|Anh ta chối bay là không phải lỗi mình.
+몸을 사리다||위험한 일에는 모두 몸을 사렸다.|Việc nguy hiểm thì ai cũng né.
+어깨를 나란히 하다||세계적인 선수들과 어깨를 나란히 했다.|Sánh vai với các vận động viên thế giới.
+한 발 물러서다||서로 한 발 물러서서 생각해 봅시다.|Hãy cùng lùi một bước mà suy nghĩ.
+손이 발이 되도록 빌다||손이 발이 되도록 빌어서 용서를 받았다.|Van xin hết lời mới được tha thứ.
+팔짱을 끼다||그는 팔짱을 끼고 서 있었다.|Anh ấy đứng khoanh tay.
+무릎을 꿇다||그는 무릎을 꿇고 빌었다.|Anh ấy quỳ gối cầu xin.
+엎친 데 덮친 격||비에 정전까지 엎친 데 덮친 격이에요.|Mưa lại còn mất điện, đúng là họa vô đơn chí.
+세밀하다||그림이 아주 세밀하다.|Bức tranh rất chi tiết.
+정밀하다||병원에서 정밀한 검사를 받았다.|Được khám kỹ ở bệnh viện.
+광범위하다||광범위한 조사가 필요하다.|Cần điều tra trên diện rộng.
+탄탄하다||기초가 탄탄해야 실력이 는다.|Nền tảng vững thì năng lực mới tăng.
+순조롭다||일이 순조롭게 진행되고 있다.|Công việc đang tiến triển suôn sẻ.
+잔잔하다||오늘은 바다가 잔잔해요.|Hôm nay biển êm.
+따스하다||따스한 봄 햇살이 비친다.|Nắng xuân ấm áp chiếu xuống.
+분주하다||시장은 새벽부터 분주하다.|Chợ tất bật từ rạng sáng.
+소원하다||이사한 뒤로 친구와 소원해졌다.|Từ khi chuyển nhà thì xa cách với bạn.
+아득하다||어릴 때 기억이 아득해요.|Ký ức hồi nhỏ thật xa xăm.
+인위적||인위적인 냄새가 싫어요.|Tôi không thích mùi nhân tạo.
+맹목적||맹목적인 믿음은 위험하다.|Niềm tin mù quáng rất nguy hiểm.
+이례적||5월에 눈이 오는 것은 이례적이다.|Tháng năm có tuyết là chuyện hiếm.
+윤리적||동물 실험은 윤리적 문제가 있다.|Thí nghiệm động vật có vấn đề đạo đức.
+점진적||점진적인 변화가 더 안전하다.|Thay đổi từng bước an toàn hơn.
+유동적||일정은 유동적입니다.|Lịch trình còn có thể thay đổi.
+지배적||부정적인 의견이 지배적이다.|Ý kiến tiêu cực chiếm ưu thế.
+잠재적||잠재적인 고객을 찾고 있다.|Đang tìm khách hàng tiềm năng.
+악의적||악의적인 소문이 퍼졌다.|Tin đồn ác ý lan ra.
+궁극적||궁극적인 목표는 평화이다.|Mục tiêu cuối cùng là hòa bình.
+얼떨결에||얼떨결에 그러겠다고 대답했어요.|Luống cuống nên tôi trả lời đồng ý.
+샅샅이||방을 샅샅이 뒤졌지만 없었다.|Lục khắp phòng mà không có.
+말끔히||방을 말끔히 치웠어요.|Tôi dọn phòng tinh tươm.
+감쪽같이||고장 난 곳을 감쪽같이 고쳤다.|Sửa chỗ hỏng không còn dấu vết.
+구석구석||집 안 구석구석을 청소했어요.|Tôi dọn mọi ngóc ngách trong nhà.
+삽시간에||불이 삽시간에 번졌다.|Lửa lan trong chớp mắt.
+단번에||시험에 단번에 합격했어요.|Tôi thi một lần đỗ luôn.
+즉각||문제가 생기면 즉각 연락하세요.|Có vấn đề hãy liên lạc ngay.
+자칫||자칫 큰 사고가 날 뻔했다.|Suýt nữa xảy ra tai nạn lớn.
+애초||애초 계획과는 많이 달라졌다.|Đã khác nhiều so với kế hoạch ban đầu.
+예외 없이||모든 학생이 예외 없이 참가했다.|Tất cả học sinh tham gia không ngoại lệ.
+끝이 없다||공부에는 끝이 없어요.|Việc học không có điểm dừng.
+흔적도 없이||눈이 흔적도 없이 녹았다.|Tuyết tan không dấu vết.
+손색이 없다||선물로도 손색이 없어요.|Làm quà cũng không thua kém gì.
+이루 말할 수 없다||기쁨은 이루 말할 수 없었다.|Niềm vui không sao tả xiết.
+더할 나위 없다||날씨가 더할 나위 없이 좋아요.|Thời tiết không gì tuyệt hơn.
+둘째가라면 서럽다||그는 노래라면 둘째가라면 서러운 사람이다.|Về hát thì anh ấy thuộc hàng nhất nhì.
+불 보듯 뻔하다||결과는 불 보듯 뻔해요.|Kết quả rõ như ban ngày.
+코앞에 닥치다||시험이 코앞에 닥쳤어요.|Kỳ thi đã sát ngay trước mắt.
+빙산의 일각||이번 사건은 빙산의 일각일 뿐이다.|Vụ này chỉ là phần nổi của tảng băng.
+관행||잘못된 관행을 바꿔야 한다.|Phải thay đổi thông lệ sai.
+맹신||건강식품에 대한 맹신은 위험하다.|Tin mù quáng thực phẩm chức năng là nguy hiểm.
+반목||두 마을은 오랜 반목을 끝냈다.|Hai làng chấm dứt bất hòa lâu năm.
+동조||그의 말에 동조하는 사람이 많다.|Nhiều người đồng tình với anh ấy.
+근원||스트레스는 병의 근원이다.|Căng thẳng là căn nguyên của bệnh.
+실체||사건의 실체가 드러났다.|Bản chất vụ việc đã lộ ra.
+성패||작은 차이가 성패를 가른다.|Khác biệt nhỏ quyết định thành bại.
+사태||사태가 점점 나빠지고 있다.|Tình hình ngày càng xấu.
+일례||일례로 서울의 버스를 들 수 있다.|Lấy xe buýt Seoul làm một ví dụ.
+일각||일각에서는 반대하는 의견도 있다.|Một bộ phận có ý kiến phản đối.
+거론되다||그의 이름이 후보로 거론되었다.|Tên anh ấy được nhắc đến như ứng viên.
+대두되다||환경 문제가 새롭게 대두되었다.|Vấn đề môi trường mới nổi lên.
+항변하다||그는 잘못이 없다고 항변했다.|Anh ấy biện bạch là không có lỗi.
+질타하다||국민들이 정부를 질타했다.|Người dân quở trách chính phủ.
+논하다||미래의 교육을 논하는 자리였다.|Đó là buổi bàn về giáo dục tương lai.
+단언하다||결과를 단언하기는 어렵다.|Khó mà khẳng định chắc kết quả.
+피력하다||그는 자기 의견을 피력했다.|Anh ấy bày tỏ ý kiến của mình.
+시사하다||이 결과는 많은 것을 시사한다.|Kết quả này gợi ra nhiều điều.
+치부하다||그 일을 단순한 실수로 치부했다.|Cho việc đó chỉ là lỗi đơn thuần.
+논박하다||그는 상대의 주장을 논박했다.|Anh ấy bác bỏ lập luận đối phương.
+타당하다||그의 주장은 타당하다.|Lập luận của anh ấy hợp lý.
+모호하다||답변이 모호해서 다시 물었다.|Câu trả lời mơ hồ nên tôi hỏi lại.
+명백하다||이것은 명백한 실수이다.|Đây là lỗi hiển nhiên.
+무색하다||봄이라는 말이 무색하게 추워요.|Lạnh đến mức chẳng còn ra mùa xuân.
+합당하다||노력에 합당한 보상을 받아야 한다.|Phải nhận đền đáp xứng đáng với nỗ lực.
+터무니없다||터무니없는 가격을 불렀다.|Hét giá vô lý.
+석연치 않다||그의 설명은 석연치 않다.|Lời giải thích của anh ta chưa thỏa đáng.
+엄연히||이것은 엄연히 법을 어긴 일이다.|Đây rõ ràng là việc phạm luật.
+필히||회의에 필히 참석해 주십시오.|Xin nhất thiết tham dự cuộc họp.
+딱히||딱히 할 말이 없어요.|Tôi không hẳn có gì để nói.
+말뚝을 박다||땅에 말뚝을 박아 줄을 쳤다.|Đóng cọc xuống đất rồi giăng dây.
+이의를 제기하다||결과에 이의를 제기했다.|Phản đối kết quả.
+쐐기를 박다||마지막 골로 승리에 쐐기를 박았다.|Bàn cuối chốt hạ chiến thắng.
+꼬리를 물다||질문이 꼬리를 물고 이어졌다.|Câu hỏi nối tiếp không dứt.
+꼬투리를 잡다||그는 작은 일에도 꼬투리를 잡아요.|Anh ấy hay bắt bẻ chuyện nhỏ.
+말꼬리를 잡다||말꼬리를 잡지 말고 끝까지 들으세요.|Đừng bắt bẻ mà hãy nghe hết.
+정곡을 찌르다||그의 질문은 정곡을 찔렀다.|Câu hỏi của anh ấy trúng tim đen.
+입에 담다||그런 말은 입에 담지 마세요.|Đừng nói ra lời như thế.
+동전의 양면||자유와 책임은 동전의 양면이다.|Tự do và trách nhiệm là hai mặt đồng xu.
+아니 땐 굴뚝에 연기 나랴||아니 땐 굴뚝에 연기 나랴는 말도 있잖아요.|Có câu không có lửa sao có khói mà.
+고충||직원들의 고충을 들어 보았다.|Lắng nghe khó khăn của nhân viên.
+근무지||근무지가 부산으로 바뀌었어요.|Nơi làm việc của tôi chuyển sang Busan.
+복귀||선수가 1년 만에 복귀를 했다.|Cầu thủ trở lại sau một năm.
+성과급||연말에 성과급을 받았어요.|Cuối năm tôi nhận thưởng thành tích.
+작정||올해 안에 취직할 작정이에요.|Tôi định xin được việc trong năm nay.
+지장||소음 때문에 공부에 지장이 있다.|Tiếng ồn gây trở ngại việc học.
+처우||직원의 처우를 개선하기로 했다.|Quyết định cải thiện đãi ngộ nhân viên.
+적임자||그 일에는 그가 적임자다.|Anh ấy là người hợp việc đó.
+성취도||학생들의 학업 성취도가 높아졌다.|Mức độ đạt được trong học tập tăng.
+근무제||주 4일 근무제를 시작한 회사가 있다.|Có công ty bắt đầu chế độ làm bốn ngày.
+자청하다||그는 어려운 일을 자청했다.|Anh ấy tự nguyện nhận việc khó.
+이행하다||계약을 제대로 이행해야 한다.|Phải thực hiện đúng hợp đồng.
+감축하다||회사가 직원을 감축했다.|Công ty cắt giảm nhân viên.
+충당하다||아르바이트로 생활비를 충당해요.|Tôi trang trải sinh hoạt bằng làm thêm.
+떠맡다||바쁜 동료의 일까지 떠맡았다.|Gánh cả việc của đồng nghiệp bận.
+꾀하다||회사는 변화를 꾀하고 있다.|Công ty đang tìm cách thay đổi.
+선별하다||좋은 과일만 선별해서 팔아요.|Chúng tôi chỉ chọn trái ngon để bán.
+발탁하다||사장은 젊은 직원을 팀장으로 발탁했다.|Giám đốc cất nhắc nhân viên trẻ làm trưởng nhóm.
+재촉하다||사장이 일을 빨리 끝내라고 재촉했다.|Giám đốc giục xong việc nhanh.
+완료되다||신청이 완료되었습니다.|Đăng ký đã hoàn tất.
+고되다||농사일은 정말 고돼요.|Việc đồng áng thật nặng nhọc.
+버겁다||혼자 하기에는 버거운 일이에요.|Việc này một mình làm thì quá sức.
+능숙하다||그는 기계를 능숙하게 다룬다.|Anh ấy dùng máy thành thạo.
+고단하다||하루 종일 서서 일하니 고단해요.|Đứng làm cả ngày nên mệt nhọc.
+미숙하다||운전이 미숙해서 사고를 냈다.|Lái chưa thạo nên gây tai nạn.
+깍듯하다||직원들이 손님을 깍듯하게 대한다.|Nhân viên tiếp khách rất lễ phép.
+여의치 않다||사정이 여의치 않아 못 갔다.|Hoàn cảnh không cho phép nên không đi được.
+도통||무슨 말인지 도통 모르겠어요.|Tôi hoàn toàn không hiểu nói gì.
+틈틈이||틈틈이 한국어를 공부해요.|Tôi tranh thủ học tiếng Hàn.
+하루빨리||하루빨리 건강해지세요.|Chúc bạn sớm khỏe.
+차질이 생기다||비 때문에 공사에 차질이 생겼다.|Công trình trục trặc vì mưa.
+손에 익다||일이 손에 익어서 빨라졌어요.|Quen tay nên làm nhanh hơn.
+진땀을 빼다||아이를 달래느라 진땀을 뺐어요.|Tôi toát mồ hôi dỗ con.
+발등에 불이 떨어지다||발등에 불이 떨어져야 일을 시작해요.|Nước đến chân mới bắt đầu làm.
+일에 치이다||일에 치여서 쉴 시간이 없어요.|Ngập đầu trong việc nên không có giờ nghỉ.
+밥 먹듯이 하다||그는 야근을 밥 먹듯이 해요.|Anh ấy tăng ca như cơm bữa.
+한숨을 돌리다||시험이 끝나서 한숨을 돌렸어요.|Thi xong nên tôi thở phào.
+급한 불을 끄다||돈을 빌려서 급한 불을 껐어요.|Tôi vay tiền giải quyết việc gấp trước.
+사표를 내다||그는 어제 사표를 냈다.|Hôm qua anh ấy nộp đơn thôi việc.
+열 번 찍어 안 넘어가는 나무 없다||열 번 찍어 안 넘어가는 나무 없으니 다시 해 봐요.|Có công mài sắt có ngày nên kim, thử lại đi.
+친분||우리는 오래전부터 친분이 있어요.|Chúng tôi quen thân từ lâu.
+면모||그의 새로운 면모를 보았다.|Tôi thấy khía cạnh mới của anh ấy.
+기색||그는 피곤한 기색이 없었다.|Anh ấy không có vẻ mệt.
+덩치||그는 덩치는 크지만 마음은 여려요.|Anh ấy to xác nhưng mềm lòng.
+처신||사람들 앞에서 처신을 조심해야 한다.|Phải giữ ý cách cư xử trước mọi người.
+험담||친구의 험담을 하지 마세요.|Đừng nói xấu bạn.
+선입견||선입견 없이 사람을 만나세요.|Hãy gặp gỡ mà không thành kiến.
+다름||서로의 다름을 인정해야 한다.|Phải thừa nhận sự khác biệt của nhau.
+인품||그는 인품이 훌륭한 사람이다.|Anh ấy là người có nhân phẩm tốt.
+뒷이야기||영화의 뒷이야기가 재미있어요.|Chuyện hậu trường phim rất thú vị.
+우러러보다||제자들은 스승을 우러러보았다.|Học trò kính trọng thầy.
+두둔하다||어머니는 막내만 두둔하셨다.|Mẹ chỉ bênh con út.
+따돌리다||친구를 따돌리면 안 돼요.|Không được cho bạn ra rìa.
+헐뜯다||서로 헐뜯는 선거는 그만해야 한다.|Phải chấm dứt kiểu tranh cử gièm pha nhau.
+얕보다||나이가 어리다고 얕보지 마세요.|Đừng coi thường vì còn nhỏ tuổi.
+떠받들다||팬들은 그를 영웅으로 떠받들었다.|Người hâm mộ tôn sùng anh như anh hùng.
+헤아리다||부모님의 마음을 헤아리지 못했다.|Tôi đã không thấu hiểu lòng bố mẹ.
+타이르다||선생님은 학생을 조용히 타일렀다.|Thầy nhẹ nhàng khuyên bảo học sinh.
+나무라다||할머니가 손자를 나무라셨다.|Bà trách cháu.
+북돋우다||응원이 선수들의 힘을 북돋웠다.|Cổ vũ tiếp sức cho cầu thủ.
+너그럽다||할머니는 마음이 너그러우세요.|Bà rộng lượng.
+까칠하다||피곤해서 말투가 까칠했어요.|Mệt nên giọng tôi gắt.
+다정하다||두 사람이 다정하게 걸어간다.|Hai người đi bên nhau thân thiết.
+무뚝뚝하다||아버지는 무뚝뚝하지만 따뜻해요.|Bố ít lời nhưng ấm áp.
+정중하다||정중하게 거절했어요.|Tôi đã từ chối lịch sự.
+무례하다||처음 본 사람에게 반말은 무례해요.|Nói trống không với người mới gặp là vô lễ.
+살갑다||며느리가 참 살가워요.|Con dâu thật tình cảm.
+각별하다||두 사람은 각별한 사이예요.|Hai người có quan hệ đặc biệt thân.
+옹졸하다||그런 일로 화내면 옹졸해 보여요.|Giận vì chuyện đó trông hẹp hòi.
+듬직하다||아들이 이제 듬직해요.|Con trai giờ đáng tin cậy rồi.
+비위를 맞추다||사장님 비위를 맞추기가 힘들어요.|Chiều lòng sếp thật khó.
+체면을 차리다||체면을 차리느라 더 달라고 못 했어요.|Giữ thể diện nên tôi không dám xin thêm.
+코가 납작해지다||자랑하다가 져서 코가 납작해졌다.|Khoe khoang rồi thua nên bẽ mặt.
+정을 떼다||강아지와 정을 떼기가 어려웠어요.|Thật khó dứt tình với chú chó.
+눈 밖에 나다||자주 늦어서 사장님 눈 밖에 났어요.|Hay muộn nên bị sếp ghét.
+거리를 두다||그는 동료들과 거리를 두고 지낸다.|Anh ấy giữ khoảng cách với đồng nghiệp.
+금이 가는 사이||돈 때문에 금이 가는 사이가 되었다.|Vì tiền mà quan hệ rạn nứt.
+허물이 없다||우리는 허물이 없는 친구예요.|Chúng tôi là bạn thân không khách sáo.
+팔이 안으로 굽다||팔이 안으로 굽는다고 동생 편을 들었다.|Người ta hay bênh người nhà, tôi đứng về phía em.
+열 길 물속은 알아도 한 길 사람 속은 모른다||열 길 물속은 알아도 한 길 사람 속은 모른다고 하죠.|Dò sông dò biển dễ dò, mấy ai lấy thước mà đo lòng người.
+수화기||수화기를 들고 번호를 눌렀다.|Nhấc ống nghe rồi bấm số.
+문구||광고 문구가 재미있어요.|Câu quảng cáo thú vị.
+조회||인터넷으로 배송 조회를 했어요.|Tôi tra cứu giao hàng trên mạng.
+저작물||남의 저작물을 함부로 쓰면 안 된다.|Không được tùy tiện dùng tác phẩm của người khác.
+개요||글을 쓰기 전에 개요를 만드세요.|Hãy lập dàn ý trước khi viết.
+부록||책의 부록에 단어장이 있다.|Phụ lục sách có bảng từ vựng.
+발췌||이 글은 책에서 발췌를 한 것이다.|Bài này trích từ sách.
+원본||원본은 버리지 마세요.|Đừng vứt bản gốc.
+특종||기자가 특종을 잡았다.|Phóng viên có tin độc quyền.
+사설||신문 사설을 읽으면 어휘가 늘어요.|Đọc xã luận thì vốn từ tăng.
+송출하다||경기가 전 세계에 송출되었다.|Trận đấu được phát khắp thế giới.
+열람하다||도서관에서 옛 신문을 열람했다.|Xem báo cũ ở thư viện.
+게재하다||잡지에 글을 게재했다.|Đăng bài trên tạp chí.
+제보하다||시민이 사고 영상을 제보했다.|Người dân cung cấp video tai nạn.
+왜곡하다||역사를 왜곡하면 안 된다.|Không được bóp méo lịch sử.
+유포하다||가짜 뉴스를 유포하면 처벌받는다.|Tung tin giả sẽ bị phạt.
+은폐하다||회사가 사고를 은폐했다.|Công ty che giấu tai nạn.
+폭로하다||직원이 회사의 비밀을 폭로했다.|Nhân viên vạch trần bí mật công ty.
+정정하다||신문사가 잘못된 기사를 정정했다.|Tòa báo đính chính bài viết sai.
+수신하다||외국 방송도 수신할 수 있다.|Bắt được cả đài nước ngoài.
+허위||허위 신고를 하면 벌금을 낸다.|Báo tin giả thì bị phạt.
+자극적||제목이 너무 자극적이에요.|Tiêu đề giật gân quá.
+무분별하다||무분별한 외국어 사용이 늘고 있다.|Việc dùng ngoại ngữ bừa bãi đang tăng.
+편향되다||편향된 뉴스만 보지 마세요.|Đừng chỉ xem tin thiên lệch.
+진부하다||이야기가 진부해서 재미없어요.|Chuyện sáo mòn nên chán.
+단편적||단편적인 정보만으로 판단하지 마세요.|Đừng phán đoán chỉ bằng thông tin rời rạc.
+간결하다||문장은 간결할수록 좋다.|Câu càng ngắn gọn càng tốt.
+장황하다||설명이 장황해서 지루했어요.|Giải thích dài dòng nên chán.
+익명||익명으로 글을 올렸다.|Đăng bài ẩn danh.
+은밀하다||두 사람은 은밀하게 만났다.|Hai người gặp nhau bí mật.
+가짜 뉴스||가짜 뉴스를 믿지 마세요.|Đừng tin tin giả.
+언론의 자유||언론의 자유는 민주 사회의 기본이다.|Tự do báo chí là nền tảng xã hội dân chủ.
+도배를 하다||봄에 방에 도배를 했어요.|Mùa xuân tôi dán giấy tường phòng.
+파문이 일다||배우의 발언으로 파문이 일었다.|Phát ngôn của diễn viên gây xôn xao.
+이목을 끌다||독특한 옷으로 이목을 끌었다.|Thu hút sự chú ý bằng quần áo độc đáo.
+베일을 벗다||새 휴대폰이 드디어 베일을 벗었다.|Điện thoại mới cuối cùng đã hé lộ.
+소문이 돌다||그가 결혼한다는 소문이 돌아요.|Có tin đồn anh ấy kết hôn.
+세상을 떠들썩하게 하다||그 사건은 세상을 떠들썩하게 했다.|Vụ đó gây chấn động dư luận.
+고개를 갸우뚱하다||이상한 말에 고개를 갸우뚱했다.|Nghe lời lạ nên nghiêng đầu nghi hoặc.
+백문이 불여일견||백문이 불여일견이니 직접 가 봅시다.|Trăm nghe không bằng một thấy, hãy đến tận nơi.
+여정||인생은 긴 여정이다.|Đời người là hành trình dài.
+이치||봄이 가고 여름이 오는 것은 자연의 이치이다.|Xuân qua hè tới là lẽ tự nhiên.
+섭리||태어나고 죽는 것은 자연의 섭리이다.|Sinh tử là quy luật tự nhiên.
+허상||인기는 허상일 수도 있다.|Sự nổi tiếng có thể là ảo ảnh.
+집착||돈에 대한 집착을 버리세요.|Hãy bỏ sự bám víu vào tiền.
+연륜||그의 연기에는 연륜이 느껴진다.|Diễn xuất của ông cho thấy bề dày kinh nghiệm.
+역경||역경 속에서도 웃음을 잃지 않았다.|Trong nghịch cảnh vẫn không mất nụ cười.
+시련||시련은 사람을 강하게 만든다.|Thử thách làm con người mạnh mẽ.
+번뇌||산에 오르니 번뇌가 사라졌다.|Lên núi thì phiền não tan biến.
+회한||그는 회한의 눈물을 흘렸다.|Ông rơi nước mắt ân hận.
+깨우치다||실패를 통해 많은 것을 깨우쳤다.|Qua thất bại tôi vỡ lẽ nhiều điều.
+성찰하다||하루를 성찰하며 일기를 썼다.|Viết nhật ký xem xét lại một ngày.
+거스르다||자연을 거스르며 살 수는 없다.|Không thể sống ngược với tự nhiên.
+좇다||꿈을 좇아 서울로 갔다.|Theo đuổi ước mơ mà lên Seoul.
+초월하다||사랑은 국경을 초월한다.|Tình yêu vượt qua biên giới.
+연연하다||결과에 연연하지 마세요.|Đừng quá để tâm kết quả.
+안주하다||현실에 안주하면 발전이 없다.|An phận với hiện tại thì không tiến bộ.
+되새기다||선생님의 말씀을 되새겨 보았다.|Tôi nghiền ngẫm lại lời thầy.
+도약하다||회사가 세계 시장으로 도약했다.|Công ty vươn ra thị trường thế giới.
+짊어지다||그는 무거운 책임을 짊어졌다.|Anh ấy gánh trách nhiệm nặng nề.
+덧없다||인생은 덧없는 꿈과 같다.|Đời người như giấc mộng phù du.
+고귀하다||모든 생명은 고귀하다.|Mọi sinh mệnh đều cao quý.
+숭고하다||소방관의 숭고한 희생을 기억하자.|Hãy nhớ sự hy sinh cao cả của lính cứu hỏa.
+부질없다||지난 일을 후회해도 부질없어요.|Hối tiếc chuyện đã qua cũng vô ích.
+무상하다||세월이 무상하게 느껴진다.|Thấy năm tháng thật vô thường.
+초라하다||비싼 옷 앞에서 제가 초라해 보였어요.|Trước quần áo đắt tiền tôi thấy mình thảm hại.
+절박하다||상황이 절박해서 도움을 청했다.|Tình thế cấp bách nên tôi xin giúp đỡ.
+거룩하다||어머니의 사랑은 거룩하다.|Tình mẹ thật thiêng liêng.
+영원하다||영원한 것은 없다.|Không có gì là vĩnh cửu.
+허무하다||한 골 차이로 져서 허무해요.|Thua một bàn thấy hụt hẫng.
+삶의 지혜||속담에는 삶의 지혜가 담겨 있다.|Tục ngữ chứa trí tuệ cuộc sống.
+눈앞이 캄캄하다||지갑을 잃어버려 눈앞이 캄캄했어요.|Mất ví nên thấy tối sầm trước mắt.
+산전수전을 겪다||할아버지는 산전수전을 다 겪으셨다.|Ông đã trải đủ sóng gió.
+전화위복이 되다||실패가 전화위복이 되었다.|Thất bại hóa ra lại là may.
+첫 단추를 끼우다||첫 단추를 잘 끼우는 것이 중요해요.|Khởi đầu đúng là rất quan trọng.
+미운 정 고운 정이 들다||10년을 살며 미운 정 고운 정이 들었어요.|Sống mười năm nên gắn bó cả yêu lẫn ghét.
+빈손으로 왔다가 빈손으로 가다||사람은 빈손으로 왔다가 빈손으로 간다.|Con người đến tay không và đi tay không.
+쥐구멍에도 볕 들 날 있다||쥐구멍에도 볕 들 날 있다니 희망을 가지세요.|Hết cơn bĩ cực đến hồi thái lai, hãy hy vọng.
+비 온 뒤에 땅이 굳어진다||비 온 뒤에 땅이 굳어진다고 둘은 더 친해졌다.|Qua khó khăn hai người càng thân.
+뿌린 대로 거둔다||뿌린 대로 거둔다고 노력하면 결과가 와요.|Gieo gì gặt nấy, nỗ lực sẽ có kết quả.
+주체||학습의 주체는 학생이다.|Chủ thể của việc học là học sinh.
+기밀||회사 기밀이 밖으로 새어 나갔다.|Bí mật công ty lọt ra ngoài.
+개선책||정부가 교통 개선책을 내놓았다.|Chính phủ đưa ra biện pháp cải thiện giao thông.
+본선||그 팀은 본선에 올라갔다.|Đội đó vào vòng chung kết.
+심층||기자가 심층 취재를 했다.|Phóng viên lấy tin chuyên sâu.
+세부||세부 내용은 홈페이지에 있습니다.|Nội dung chi tiết có trên trang chủ.
+중요도||중요도에 따라 일을 나누세요.|Hãy chia việc theo mức quan trọng.
+축산||축산 농가가 큰 피해를 봤다.|Các hộ chăn nuôi thiệt hại lớn.
+어업||이 마을은 어업으로 살아간다.|Làng này sống bằng nghề cá.
+산물||이 기술은 오랜 연구의 산물이다.|Công nghệ này là kết quả nghiên cứu lâu dài.
+관여하다||저는 그 일에 관여하지 않았어요.|Tôi không can dự việc đó.
+저항하다||시민들이 독재에 저항했다.|Người dân chống lại độc tài.
+제고하다||서비스의 질을 제고해야 한다.|Phải nâng cao chất lượng dịch vụ.
+자초하다||그는 실패를 자초했다.|Anh ta tự chuốc lấy thất bại.
+수반하다||변화는 고통을 수반한다.|Thay đổi kéo theo đau đớn.
+함양하다||독서는 교양을 함양한다.|Đọc sách bồi dưỡng tri thức.
+상충하다||두 의견이 상충한다.|Hai ý kiến mâu thuẫn.
+지향하다||우리 사회는 평등을 지향한다.|Xã hội ta hướng tới bình đẳng.
+종용하다||회사는 그에게 퇴사를 종용했다.|Công ty thúc ép anh ấy nghỉ việc.
+타개하다||위기를 타개할 방법을 찾았다.|Tìm được cách tháo gỡ khủng hoảng.
+긴박하다||긴박한 순간에도 침착했다.|Vẫn bình tĩnh trong lúc gấp rút.
+부실하다||부실한 공사가 사고를 불렀다.|Thi công kém chất lượng gây tai nạn.
+미비하다||서류가 미비해서 접수가 안 됐다.|Hồ sơ chưa đủ nên không nhận.
+방만하다||방만한 운영으로 빚이 늘었다.|Nợ tăng vì điều hành lỏng lẻo.
+괄목할 만하다||괄목할 만한 발전을 이루었다.|Đạt bước tiến đáng kinh ngạc.
+희박하다||성공 가능성이 희박하다.|Khả năng thành công rất thấp.
+파격적||파격적인 할인 행사를 한다.|Có đợt giảm giá phá cách.
+고질적||고질적인 교통 문제를 해결했다.|Giải quyết vấn đề giao thông kinh niên.
+면밀하다||자료를 면밀하게 검토했다.|Xem xét tài liệu kỹ lưỡng.
+천문학적||천문학적인 돈이 들었다.|Tốn số tiền khổng lồ.
+갑론을박을 벌이다||이 문제로 갑론을박을 벌였다.|Tranh cãi qua lại về vấn đề này.
+일석이조의 효과||걷기는 일석이조의 효과가 있다.|Đi bộ có hiệu quả một công đôi việc.
+작심삼일로 끝나다||올해 운동도 작심삼일로 끝났어요.|Năm nay việc tập cũng chỉ được ba bữa.
+자업자득이다||공부를 안 했으니 자업자득이다.|Không học thì tự làm tự chịu.
+유비무환의 자세||유비무환의 자세로 태풍에 대비했다.|Phòng bão với tinh thần chuẩn bị trước.
+우여곡절을 겪다||우여곡절을 겪고 결혼했어요.|Trải qua nhiều trắc trở rồi mới cưới.
+동분서주하다||돈을 구하려고 동분서주했다.|Chạy ngược chạy xuôi xoay tiền.
+설상가상으로||길이 막혔고 설상가상으로 비까지 왔다.|Đường tắc, đã thế trời còn mưa.
+대기만성형||그는 대기만성형 배우이다.|Anh ấy là diễn viên thành công muộn.
+시행착오를 거치다||여러 시행착오를 거쳐 완성했다.|Hoàn thành sau nhiều lần thử và sai.
+금자탑||그는 과학계에 금자탑을 세웠다.|Ông lập nên thành tựu để đời cho khoa học.
+자질||그는 가수의 자질이 있다.|Anh ấy có tư chất ca sĩ.
+공로||그는 공로를 인정받아 상을 받았다.|Ông được ghi nhận công lao và nhận giải.
+초석||교육은 나라 발전의 초석이다.|Giáo dục là nền móng phát triển đất nước.
+영예||그는 대상의 영예를 안았다.|Anh ấy nhận vinh dự giải nhất.
+성숙||이별은 성숙의 과정이다.|Chia ly là quá trình trưởng thành.
+포부||신입생들이 포부를 밝혔다.|Tân sinh viên nói lên hoài bão.
+사명감||의사는 사명감이 필요한 직업이다.|Bác sĩ là nghề cần tinh thần sứ mệnh.
+끈기||외국어 공부에는 끈기가 필요해요.|Học ngoại ngữ cần kiên trì.
+밑거름||실패가 성공의 밑거름이 되었다.|Thất bại thành nền tảng của thành công.
+매듭짓다||올해 안에 일을 매듭짓기로 했다.|Quyết định giải quyết xong trong năm nay.
+일구다||부부가 작은 농장을 일구었다.|Hai vợ chồng gây dựng nông trại nhỏ.
+쟁취하다||노력해서 승리를 쟁취했다.|Nỗ lực giành chiến thắng.
+거듭나다||낡은 역이 문화 공간으로 거듭났다.|Nhà ga cũ được hồi sinh thành không gian văn hóa.
+도맡다||형이 집안일을 도맡아 해요.|Anh tôi đảm nhận hết việc nhà.
+아우르다||모든 세대를 아우르는 노래이다.|Bài hát dành cho mọi thế hệ.
+헌신하다||그는 평생 환자들에게 헌신했다.|Ông tận tụy với bệnh nhân suốt đời.
+고취하다||칭찬이 학습 의욕을 고취한다.|Lời khen khơi dậy hứng thú học tập.
+갈고닦다||10년 동안 실력을 갈고닦았다.|Mài giũa năng lực suốt mười năm.
+정진하다||앞으로 연구에 정진하겠습니다.|Tôi sẽ chuyên tâm nghiên cứu.
+벅차다||합격 소식에 가슴이 벅찼어요.|Nghe tin đỗ lòng tôi dâng trào.
+눈물겹다||눈물겨운 노력 끝에 성공했다.|Thành công sau nỗ lực cảm động.
+값지다||여행은 값진 경험이었어요.|Chuyến đi là trải nghiệm quý giá.
+굳건하다||두 나라의 관계는 굳건하다.|Quan hệ hai nước vững vàng.
+끈질기다||끈질긴 노력으로 꿈을 이루었다.|Đạt ước mơ nhờ nỗ lực bền bỉ.
+기특하다||동생을 돌보는 아이가 기특해요.|Đứa bé trông em thật đáng khen.
+남다르다||그의 노력은 남달랐다.|Nỗ lực của anh ấy hơn người.
+한결같이||그는 30년을 한결같이 일했다.|Ông làm 30 năm trước sau như một.
+기어이||그는 기어이 꿈을 이루었다.|Anh ấy đạt được ước mơ bằng được.
+꿋꿋이||어려움 속에서도 꿋꿋이 살아간다.|Vẫn sống kiên cường trong khó khăn.
+유종의 미를 거두다||끝까지 노력해 유종의 미를 거둡시다.|Hãy nỗ lực đến cùng để kết thúc tốt đẹp.
+결실을 맺다||오랜 연구가 결실을 맺었다.|Nghiên cứu lâu năm đã đơm hoa kết trái.
+날개를 펴다||젊은이들이 날개를 펼 기회가 필요하다.|Người trẻ cần cơ hội tung cánh.
+한계를 뛰어넘다||그 선수는 자신의 한계를 뛰어넘었다.|Vận động viên đó vượt qua giới hạn bản thân.
+첫 삽을 뜨다||도서관 공사가 첫 삽을 떴다.|Công trình thư viện đã khởi công.
+어깨가 무겁다||팀장이 되니 어깨가 무거워요.|Làm trưởng nhóm thấy trách nhiệm nặng nề.
+희망의 끈을 놓지 않다||가족들은 희망의 끈을 놓지 않았다.|Gia đình không buông hy vọng.
+우물을 파도 한 우물을 파라||우물을 파도 한 우물을 파라는 말을 믿어요.|Tôi tin câu làm gì cũng phải chuyên một việc.
+낙숫물이 댓돌을 뚫는다||낙숫물이 댓돌을 뚫는다고 매일 하면 돼요.|Nước chảy đá mòn, cứ làm mỗi ngày là được.
+공든 탑이 무너지랴||공든 탑이 무너지랴는 말을 믿고 공부했다.|Tin rằng công sức không uổng nên tôi đã học.
 `;

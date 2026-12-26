@@ -1,4 +1,5 @@
 // Từ vựng TOPIK II, theo bảng "Từ mới" trong sách học sinh: "= buổi | tên", "# nhóm", "từ | Hán Việt | nghĩa | ghi chú"
+// Buổi 47–100: từ và quán dụng ngữ rút từ các đề trên web, xếp từ hay gặp đến ít gặp và khó dần, mỗi buổi 4 nhóm × 10
 window.TWORDS=`
 = 1 | Nghe 1–2, 4–7
 # Từ mới
@@ -2376,6 +2377,2436 @@ window.TWORDS=`
 주식 | chu thức | cổ phiếu | 주식 còn nghĩa “lương thực chính” (主食): 쌀은 한국인의 주식이다.
 주가 | chu giá | giá cổ phiếu
 행위 | hành vi | hành vi
+= 47 | Từ gặp nhiều nhất trong đề
+# Nối ý và làm rõ
+또한 |  | hơn nữa, ngoài ra
+반면 | phản diện | trái lại, ngược lại
+또는 |  | hoặc
+비로소 |  | mãi đến lúc đó mới
+오늘날 |  | ngày nay
+그러므로 |  | vì vậy, do đó
+다만 |  | chỉ có điều, tuy nhiên
+달리 |  | khác với
+이어서 |  | tiếp theo, tiếp đó
+그중 |  | trong số đó
+# Con người
+인간 | nhân gian | con người
+경험 | kinh nghiệm | kinh nghiệm, trải nghiệm
+세상 | thế thượng | thế gian, đời
+덕분 | đức phận | nhờ (ai, việc gì)
+도움 |  | sự giúp đỡ
+중심 | trung tâm | trung tâm
+인물 | nhân vật | nhân vật
+본인 | bản nhân | chính người đó, đương sự
+화가 | họa gia | họa sĩ
+저자 | trứ giả | tác giả (sách)
+# Hành động
+옮기다 |  | chuyển, dời
+지키다 |  | giữ, tuân thủ
+맡다 |  | đảm nhận, phụ trách
+답하다 | đáp | trả lời
+붙이다 |  | dán, gắn
+걸리다 |  | mất (thời gian); bị treo, mắc
+풀다 |  | giải, tháo, gỡ
+갖다 |  | có, mang
+나타내다 |  | thể hiện, biểu thị
+내놓다 |  | đưa ra, tung ra
+# Cụm từ và quán dụng ngữ
+뒤를 잇다 |  | tiếp nối, đứng kế sau
+신경을 쓰다 | thần kinh | để tâm, bận tâm
+도움이 되다 |  | có ích, giúp ích
+주목을 받다 | chú mục | được chú ý
+책임을 지다 | trách nhiệm | chịu trách nhiệm
+무리가 가다 | vô lý | bị quá sức, hại
+균형을 잡다 | quân hành | giữ thăng bằng, cân bằng
+습관을 들이다 | tập quán | tạo thói quen
+봉사 활동 | phụng sự hoạt động | hoạt động tình nguyện
+큰돈을 들이다 |  | bỏ ra số tiền lớn
+= 48 | Thiên nhiên và thời tiết
+# Khí hậu
+기후 | khí hậu | khí hậu
+겨울철 |  | mùa đông
+여름철 |  | mùa hè
+얼다 |  | đóng băng
+얼음 |  | đá, băng
+햇볕 |  | nắng
+산불 |  | cháy rừng
+바깥 |  | bên ngoài
+창밖 |  | ngoài cửa sổ
+그늘 |  | bóng râm
+# Cây cỏ và con vật
+나뭇잎 |  | lá cây
+줄기 |  | thân cây; dòng (nước)
+화분 | hoa bồn | chậu cây
+피다 |  | nở
+향기 | hương khí | hương thơm
+바위 |  | tảng đá
+새끼 |  | con non (của động vật)
+날개 |  | cánh
+숨다 |  | trốn, ẩn nấp
+날아다니다 |  | bay lượn
+# Màu sắc và trạng thái
+붉다 |  | đỏ
+푸르다 |  | xanh (trời, cây)
+진하다 |  | đậm, đặc
+짙다 |  | dày, đậm (sương, màu)
+환하다 |  | sáng sủa, rạng rỡ
+비다 |  | trống
+수많다 | số | vô số, rất nhiều
+놀랍다 |  | đáng kinh ngạc
+뚜렷하다 |  | rõ rệt
+거대하다 | cự đại | khổng lồ
+# Cụm từ và quán dụng ngữ
+물속에 잠기다 |  | chìm dưới nước
+미세 먼지 | vi tế | bụi mịn
+첫눈이 오다 |  | tuyết đầu mùa rơi
+열매를 맺다 |  | kết trái; đạt kết quả
+씨를 뿌리다 |  | gieo hạt
+해가 뜨다 |  | mặt trời mọc
+해가 지다 |  | mặt trời lặn
+바람을 쐬다 |  | hóng gió, đi dạo cho thoáng
+멸종 위기 | diệt chủng nguy cơ | nguy cơ tuyệt chủng
+눈에 덮이다 |  | bị tuyết phủ
+= 49 | Học tập và tri thức
+# Trường lớp, sách vở
+글자 |  | chữ
+문자 | văn tự | chữ viết; tin nhắn
+수학 | số học | môn toán
+유학생 | lưu học sinh | du học sinh
+학자 | học giả | học giả
+결론 | kết luận | kết luận
+그래프 |  | biểu đồ
+도구 | đạo cụ | công cụ
+이론 | lý luận | lý thuyết
+기억력 | ký ức lực | trí nhớ
+# Tư duy
+비법 | bí pháp | bí quyết
+그림책 | sách | sách tranh
+자체 | tự thể | bản thân (việc, vật đó)
+동시 | đồng thời | đồng thời, cùng lúc
+본래 | bản lai | vốn dĩ
+근본적 | căn bản đích | mang tính căn bản
+배열하다 | bài liệt | sắp xếp theo thứ tự
+정의하다 | định nghĩa | định nghĩa
+따지다 |  | xét kỹ, tính toán; vặn hỏi
+들여다보다 |  | nhìn kỹ vào, ngó vào
+# Trạng từ hay gặp
+흔히 |  | thường, hay
+가령 | giả lệnh | giả sử, ví dụ như
+톡톡 |  | (vỗ, gõ) nhè nhẹ
+한꺼번에 |  | cùng một lúc, dồn một lần
+가까이 |  | gần, lại gần
+괜히 |  | tự dưng, vô cớ
+가만히 |  | yên, lặng yên
+유난히 |  | đặc biệt, khác thường
+한동안 |  | một thời gian
+당분간 | đương phân gian | tạm thời, trong thời gian tới
+# Cụm từ và quán dụng ngữ
+초점을 맞추다 | tiêu điểm | tập trung vào
+중점을 두다 | trọng điểm | đặt trọng tâm vào
+목표를 세우다 | mục tiêu | đặt mục tiêu
+질문을 던지다 | chất vấn | đặt câu hỏi
+이해를 돕다 | lý giải | giúp dễ hiểu
+시험을 망치다 | thí nghiệm | làm hỏng bài thi
+문제를 풀다 | vấn đề | giải bài
+설문 조사 | thiết vấn điều tra | khảo sát bằng câu hỏi
+전문 지식 | chuyên môn tri thức | kiến thức chuyên môn
+일리가 있다 | nhất lý | có lý
+= 50 | Công việc và kinh tế
+# Làm việc
+작업 | tác nghiệp | công việc, thao tác
+인력 | nhân lực | nhân lực
+노동자 | lao động giả | người lao động
+임금 | nhẫm kim | tiền lương
+책임감 | trách nhiệm cảm | tinh thần trách nhiệm
+로봇 |  | rô-bốt
+휴대 | huề đới | mang theo người
+유통 | lưu thông | phân phối, lưu thông
+손해 | tổn hại | thiệt hại, lỗ
+메시지 |  | tin nhắn, thông điệp
+# Xã hội
+국제 | quốc tế | quốc tế
+민간 | dân gian | dân gian; tư nhân
+권력 | quyền lực | quyền lực
+계층 | giai tầng | tầng lớp
+외교 | ngoại giao | ngoại giao
+공유 | cộng hữu | chia sẻ, dùng chung
+기반 | cơ bàn | nền tảng
+업종별 | nghiệp chủng biệt | theo từng ngành nghề
+장애 | chướng ngại | khuyết tật; trở ngại
+방문객 | phỏng vấn khách | khách đến thăm
+# Động từ công việc
+거치다 |  | trải qua, đi qua
+거두다 |  | thu được, gặt hái
+넘기다 |  | vượt quá; lật; giao cho
+늦추다 |  | lùi lại, làm chậm
+앞서다 |  | đi trước, dẫn trước
+측정하다 | trắc định | đo
+작용하다 | tác dụng | tác động, có tác dụng
+이뤄지다 |  | được thực hiện; thành hiện thực
+다하다 |  | dốc hết; hết
+주고받다 |  | trao đổi qua lại
+# Cụm từ và quán dụng ngữ
+위주로 하다 | vi chủ | lấy … làm chính
+경력을 쌓다 | kinh lịch | tích lũy kinh nghiệm làm việc
+휴가를 내다 | hưu hạ | xin nghỉ phép
+비용이 들다 | phí dụng | tốn chi phí
+효과를 거두다 | hiệu quả | đạt hiệu quả
+문을 닫다 | môn | đóng cửa; ngừng kinh doanh
+반응이 뜨겁다 | phản ứng | phản hồi nồng nhiệt
+인기를 얻다 | nhân khí | được yêu thích
+눈에 띄게 |  | rõ rệt, trông thấy
+큰돈을 벌다 |  | kiếm được nhiều tiền
+= 51 | Cơ thể và sức khỏe
+# Cơ thể
+고개 |  | đầu, cổ; con dốc
+시력 | thị lực | thị lực
+치아 | xỉ nha | răng
+수염 | tu nhiêm | râu
+손톱 |  | móng tay
+발바닥 |  | lòng bàn chân
+생명 | sinh mệnh | sinh mạng, sự sống
+몸속 |  | trong cơ thể
+머릿속 |  | trong đầu
+뒷모습 |  | bóng lưng
+# Bệnh và chữa trị
+질병 | tật bệnh | bệnh tật
+수술 | thủ thuật | phẫu thuật
+고통 | khổ thống | sự đau đớn
+응급실 | ứng cấp thất | phòng cấp cứu
+교통사고 | giao thông sự cố | tai nạn giao thông
+면허 | miễn hứa | giấy phép, bằng
+검진 | kiểm chẩn | khám sức khỏe
+앓다 |  | mắc bệnh, đau ốm
+해치다 | hại | làm hại
+건지다 |  | vớt; cứu được (mạng)
+# Cử động
+숙이다 |  | cúi
+내밀다 |  | chìa ra
+뻗다 |  | duỗi, vươn
+일어서다 |  | đứng dậy
+떨다 |  | run
+당기다 |  | kéo
+두드리다 |  | gõ
+쏘다 |  | bắn
+따라가다 |  | đi theo
+달려가다 |  | chạy đến
+# Cụm từ và quán dụng ngữ
+의식을 잃다 | ý thức | bất tỉnh
+부상을 입다 | phụ thương | bị thương
+시력을 잃다 | thị lực | mất thị lực
+목숨을 구하다 |  | cứu mạng
+숨을 참다 |  | nín thở
+숨이 차다 |  | hụt hơi, thở dốc
+눈을 감다 |  | nhắm mắt; qua đời
+건강 관리 | kiện khang quản lý | chăm sóc sức khỏe
+건강 검진 | kiện khang kiểm chẩn | khám sức khỏe
+진땀이 나다 | tân | toát mồ hôi hột
+= 52 | Nhà cửa và sinh hoạt
+# Trong nhà
+전기 | điện khí | điện
+이불 |  | chăn
+청소기 | thanh tảo cơ | máy hút bụi
+지붕 |  | mái nhà
+옥상 | ốc thượng | sân thượng
+기둥 |  | cột
+난방 | noãn phòng | hệ thống sưởi
+달걀 |  | trứng gà
+골목길 |  | ngõ nhỏ
+집안 |  | trong nhà; gia đình
+# Việc hằng ngày
+잠들다 |  | ngủ thiếp đi
+덮다 |  | đắp, đậy, gấp lại
+끓다 |  | sôi
+식다 |  | nguội
+묶다 |  | buộc
+입히다 |  | mặc cho; gây (thiệt hại)
+먹이다 |  | cho ăn
+바르다 |  | bôi, phết
+올려놓다 |  | đặt lên
+버려지다 |  | bị vứt bỏ
+# Đi lại
+찾아오다 |  | tìm đến
+오가다 |  | qua lại
+넘어가다 |  | đi qua, chuyển sang
+막히다 |  | tắc, bị chặn
+놓이다 |  | được đặt
+한쪽 |  | một bên, một phía
+앞쪽 |  | phía trước
+위쪽 |  | phía trên
+전날 | tiền nhật | hôm trước
+오래전 | tiền | từ lâu
+# Cụm từ và quán dụng ngữ
+불을 끄다 |  | tắt đèn; dập lửa
+불을 켜다 |  | bật đèn
+가득 차다 |  | đầy ắp
+고장이 나다 | cố chướng | bị hỏng
+물을 주다 |  | tưới nước
+잠이 깨다 |  | tỉnh giấc
+냄새가 배다 |  | ám mùi
+교통 체증 | giao thông thể tăng | kẹt xe, ùn tắc
+약속 시간 | ước thúc thời gian | giờ hẹn
+길을 잃다 |  | lạc đường
+= 53 | Nghệ thuật và văn hóa
+# Nghệ thuật
+건축 | kiến trúc | kiến trúc
+물감 |  | màu vẽ
+예술가 | nghệ thuật gia | nghệ sĩ
+콘서트 |  | buổi hòa nhạc
+전시장 | triển thị trường | nơi triển lãm
+조각 | điêu khắc | điêu khắc; mảnh, miếng
+문화유산 | văn hóa di sản | di sản văn hóa
+감동 | cảm động | sự cảm động
+패션 |  | thời trang
+박수 | phách thủ | tiếng vỗ tay
+# Sáng tạo
+새기다 |  | khắc
+수록되다 | thu lục | được đăng, được in trong
+펼쳐지다 |  | trải ra, mở ra
+드러나다 |  | lộ ra, hiện rõ
+지니다 |  | mang, giữ, có
+삼다 |  | lấy làm, coi là
+띄다 |  | đập vào (mắt), nổi lên
+번갈아 |  | thay phiên nhau
+우승하다 | ưu thắng | vô địch
+선보이다 |  | ra mắt, trình làng
+# Tinh thần
+믿음 |  | niềm tin
+정성 | tinh thành | sự tận tâm
+동기 | động cơ | động cơ, động lực
+세월 | tuế nguyệt | năm tháng
+오랜 |  | lâu (năm)
+강력하다 | cường lực | mạnh mẽ
+아름다움 |  | cái đẹp
+넉넉하다 |  | dư dả, thoải mái
+전통문화 | truyền thống văn hóa | văn hóa truyền thống
+무형 | vô hình | vô hình, phi vật thể
+# Cụm từ và quán dụng ngữ
+조화를 이루다 | điều hòa | hài hòa với nhau
+시선을 끌다 | thị tuyến | thu hút ánh nhìn
+관심을 끌다 | quan tâm | gây chú ý
+상을 받다 | thưởng | nhận giải
+감명을 받다 | cảm minh | xúc động, ấn tượng sâu
+눈물을 보이다 |  | rơi lệ
+국제 영화제 | quốc tế ánh họa tế | liên hoan phim quốc tế
+전통 시장 | truyền thống thị trường | chợ truyền thống
+화제를 모으다 | thoại đề | trở thành đề tài bàn tán
+이름을 짓다 |  | đặt tên
+= 54 | Quan hệ và cảm xúc
+# Cảm xúc
+슬픔 |  | nỗi buồn
+아픔 |  | nỗi đau
+짜증스럽다 |  | bực mình
+감격스럽다 | cảm kích | xúc động, cảm kích
+난처하다 | nan xứ | khó xử
+쑥스럽다 |  | ngượng, thẹn
+괴로워하다 |  | khổ sở, dằn vặt
+찌푸리다 |  | nhăn, cau (mặt)
+흥미진진하다 | hứng vị tân tân | vô cùng hấp dẫn
+발길 |  | bước chân, lượt ghé
+# Với người khác
+마주치다 |  | bắt gặp, chạm mặt
+마주하다 |  | đối diện
+맞서다 |  | đối đầu, chống lại
+맞대다 |  | kề, chụm vào nhau
+건네다 |  | trao, đưa
+속이다 |  | lừa, dối
+무시하다 | vô thị | coi thường, phớt lờ
+혼내다 | hồn | mắng, phạt
+손잡다 |  | nắm tay; hợp tác
+떠나보내다 |  | tiễn đi, chia tay
+# Mức độ và cách thức
+그저 |  | chỉ, cứ
+어쩌다 |  | thỉnh thoảng; sao mà
+겨우 |  | vừa đủ, khó khăn lắm mới
+절대로 | tuyệt đối | tuyệt đối (không)
+갈수록 |  | càng ngày càng
+어느새 |  | từ lúc nào không hay
+아예 |  | hẳn, luôn
+묵묵히 | mặc mặc | lặng lẽ, thầm lặng
+되도록 |  | càng … càng tốt, nếu được
+저마다 |  | mỗi người một
+# Cụm từ và quán dụng ngữ
+말을 걸다 |  | bắt chuyện
+관계를 맺다 | quan hệ | thiết lập quan hệ
+발길이 끊기다 |  | không ai lui tới nữa
+용기를 내다 | dũng khí | lấy hết can đảm
+눈치를 보다 |  | dè chừng thái độ người khác
+눈치가 보이다 |  | thấy ngại, khó xử vì người khác
+손을 잡다 |  | nắm tay; hợp tác
+연락이 끊기다 | liên lạc | mất liên lạc
+신뢰를 쌓다 | tín lại | xây dựng lòng tin
+마음을 전하다 |  | gửi gắm tấm lòng
+= 55 | Nguyên nhân, thay đổi, kết quả
+# Nguyên nhân và quan hệ
+인하다 | nhân | do, vì (인해)
+의하다 | y | theo, dựa vào (의하면)
+관하다 | quan | về, liên quan đến
+불구하다 | bất câu | bất chấp, mặc dù
+중단되다 | trung đoạn | bị gián đoạn, ngừng
+한정되다 | hạn định | bị giới hạn
+가하다 | gia | gây, tác động (lực)
+부여하다 | phụ dữ | trao, gán (ý nghĩa, quyền)
+취하다 | thủ | áp dụng, có (thái độ, biện pháp)
+대다 |  | chạm vào; đưa ra (lý do)
+# Thay đổi
+높아지다 |  | tăng cao
+작아지다 |  | nhỏ đi
+쉬워지다 |  | trở nên dễ hơn
+적어지다 |  | ít đi
+벌어지다 |  | xảy ra; giãn ra
+겹치다 |  | trùng, chồng lên
+갈라지다 |  | nứt, tách ra
+잠기다 |  | bị khóa; chìm
+살아남다 |  | sống sót
+덜다 |  | bớt, giảm
+# Vị trí, thời điểm
+내부 | nội bộ | bên trong
+높이 |  | chiều cao
+가로 |  | chiều ngang
+눈앞 |  | trước mắt
+도심 | đô tâm | trung tâm đô thị
+직후 | trực hậu | ngay sau khi
+직전 | trực tiền | ngay trước khi
+한때 |  | một thời
+첫날 |  | ngày đầu tiên
+상당수 | tương đương số | phần khá lớn
+# Cụm từ và quán dụng ngữ
+영향을 끼치다 | ảnh hưởng | gây ảnh hưởng
+어려움을 겪다 |  | gặp khó khăn
+불편을 겪다 | bất tiện | gặp bất tiện
+반을 넘다 | bán | vượt quá một nửa
+발걸음을 돌리다 |  | quay bước về
+비중을 차지하다 | tỷ trọng | chiếm tỷ trọng
+안정을 찾다 | an định | ổn định trở lại
+숨통이 트이다 |  | dễ thở hơn
+얼마 안 되다 |  | chẳng đáng bao nhiêu
+기대에 미치지 못하다 | kỳ đãi | không như kỳ vọng
+= 56 | Kỹ thuật và sản xuất
+# Công nghệ
+디지털 |  | kỹ thuật số
+시스템 |  | hệ thống
+데이터 |  | dữ liệu
+인공 | nhân công | nhân tạo
+설계 | thiết kế | bản thiết kế
+제조 | chế tạo | sản xuất, chế tạo
+가공 | gia công | gia công, chế biến
+부속품 | phụ thuộc phẩm | phụ tùng
+스마트폰 |  | điện thoại thông minh
+지상 | địa thượng | mặt đất
+# Thao tác
+재다 |  | đo; cân nhắc
+나르다 |  | chuyển, khuân
+묶이다 |  | bị buộc, bị trói
+확장하다 | khuếch trương | mở rộng
+되살리다 |  | khôi phục, làm sống lại
+억제하다 | ức chế | kìm hãm
+접히다 |  | bị gập, gấp lại
+갇히다 |  | bị nhốt, mắc kẹt
+고정하다 | cố định | cố định
+벗겨지다 |  | bong, tróc, tuột
+# Vật liệu và chất
+미생물 | vi sinh vật | vi sinh vật
+광물 | khoáng vật | khoáng vật
+색소 | sắc tố | phẩm màu, sắc tố
+탄소 | thán tố | các-bon
+물기 |  | nước đọng, hơi ẩm
+방울 |  | giọt; chuông nhỏ
+태양광 | thái dương quang | ánh sáng mặt trời
+천연 | thiên nhiên | tự nhiên, không nhân tạo
+목재 | mộc tài | gỗ
+사용법 | sử dụng pháp | cách sử dụng
+# Cụm từ và quán dụng ngữ
+전자 기기 | điện tử cơ khí | thiết bị điện tử
+첨단 기술 | tiêm đoan kỹ thuật | công nghệ tiên tiến
+생산 비용 | sinh sản phí dụng | chi phí sản xuất
+가전 제품 | gia điện chế phẩm | đồ điện gia dụng
+버튼을 누르다 |  | nhấn nút
+구멍을 뚫다 |  | khoan, đục lỗ
+금이 가다 |  | bị nứt, rạn
+시동을 걸다 |  | nổ máy, khởi động
+속도를 줄이다 |  | giảm tốc độ
+시범 운영 | thị phạm vận doanh | vận hành thử
+= 57 | Khó khăn và nỗ lực
+# Thử thách
+첫걸음 |  | bước đầu tiên
+신념 | tín niệm | niềm tin, lập trường
+임무 | nhiệm vụ | nhiệm vụ
+학업 | học nghiệp | việc học
+불씨 |  | tàn lửa; mồi lửa
+방해물 | phương hại vật | vật cản
+활기 | hoạt khí | sức sống, sôi nổi
+고난 | khổ nạn | gian khổ
+정체 | chính thể | danh tính, bản chất
+보람 |  | cảm giác có ý nghĩa
+# Cố gắng
+애쓰다 |  | cố gắng, gắng sức
+버티다 |  | cầm cự, chịu đựng
+힘쓰다 |  | nỗ lực, dốc sức
+지켜보다 |  | theo dõi, dõi theo
+살아오다 |  | sống cho đến nay
+일깨우다 |  | thức tỉnh, làm nhận ra
+달성하다 | đạt thành | đạt được
+도망치다 |  | chạy trốn
+쫓다 |  | đuổi theo; xua đuổi
+꺼리다 |  | e ngại, né tránh
+# Tính chất
+당당하다 |  | đường hoàng, tự tin
+만만하다 |  | dễ đối phó, dễ xơi
+불리하다 | bất lợi | bất lợi
+흔하다 |  | phổ biến, thường gặp
+유연하다 | nhu nhuyễn | mềm dẻo, linh hoạt
+과도하다 | quá độ | quá mức
+일관되다 | nhất quán | nhất quán
+별다르다 | biệt | khác thường, đặc biệt
+색다른 |  | khác lạ
+값비싸다 |  | đắt tiền
+# Cụm từ và quán dụng ngữ
+노력을 기울이다 | nỗ lực | dồn nỗ lực
+큰마음을 먹다 |  | quyết tâm lớn, bấm bụng
+이를 악물다 |  | cắn răng chịu đựng
+벽에 부딪히다 |  | gặp bế tắc
+애를 먹다 |  | khổ sở, vất vả
+좌절을 겪다 | tỏa chiết | trải qua thất bại, nản lòng
+한숨을 쉬다 |  | thở dài
+몸을 아끼지 않다 |  | không tiếc sức
+힘을 내다 |  | cố lên, gắng sức
+용기를 주다 | dũng khí | tiếp thêm can đảm
+= 58 | Kinh doanh và tiêu dùng
+# Mua bán
+상점 | thương điếm | cửa hàng
+전문점 | chuyên môn điếm | cửa hàng chuyên doanh
+이용료 | lợi dụng liệu | phí sử dụng
+임대료 | nhẫm thải liệu | tiền thuê (nhà, mặt bằng)
+집값 |  | giá nhà
+인건비 | nhân kiện phí | chi phí nhân công
+기부금 | ký phụ kim | tiền quyên góp
+특산물 | đặc sản vật | đặc sản
+모델 |  | mẫu (sản phẩm); người mẫu
+구매액 | cấu mãi ngạch | số tiền mua hàng
+# Doanh nghiệp
+서비스업 |  | ngành dịch vụ
+제조업 | chế tạo nghiệp | ngành sản xuất
+팀장 | trưởng | trưởng nhóm
+재택근무 | tại trạch cần vụ | làm việc tại nhà
+휴직 | hưu chức | nghỉ việc tạm thời
+신규 | tân quy | mới
+고가 | cao giá | giá cao
+수익금 | thu ích kim | tiền lãi thu được
+출처 | xuất xứ | nguồn, xuất xứ
+저작권 | trước tác quyền | bản quyền
+# Quy định và lựa chọn
+불법 | bất pháp | bất hợp pháp
+택하다 | trạch | chọn
+어기다 |  | vi phạm, làm trái
+강요하다 | cường yếu | ép buộc
+밀리다 |  | bị dồn, tồn đọng
+들여오다 |  | mang vào, nhập về
+두드러지다 |  | nổi bật, rõ rệt
+한하다 | hạn | chỉ giới hạn ở
+오래가다 |  | bền, giữ được lâu
+모자라다 |  | thiếu, không đủ
+# Cụm từ và quán dụng ngữ
+이용 후기 | lợi dụng hậu ký | đánh giá của người dùng
+주의 사항 | chú ý sự hạng | điều cần lưu ý
+유통 기한 | lưu thông kỳ hạn | hạn sử dụng (hạn bán)
+돈을 모으다 |  | dành dụm tiền
+돈이 들다 |  | tốn tiền
+바가지를 쓰다 |  | bị chặt chém, mua hớ
+빚을 내다 |  | vay nợ
+가격을 매기다 | giá cách | định giá
+매출이 늘다 | mại xuất | doanh thu tăng
+불티나게 팔리다 |  | bán chạy như tôm tươi
+= 59 | Động vật và đời sống
+# Muông thú, côn trùng
+개구리 |  | con ếch
+고래 |  | cá voi
+낙타 | lạc đà | lạc đà
+개미 |  | con kiến
+꿀벌 |  | ong mật
+모기 |  | muỗi
+벌레 |  | sâu bọ
+철새 |  | chim di cư
+암컷 |  | con cái
+수컷 |  | con đực
+# Sinh tồn
+서식하다 | thê tức | sinh sống (động thực vật)
+먹잇감 |  | con mồi
+생김새 |  | hình dáng
+어미 |  | con mẹ (động vật)
+땅속 |  | trong lòng đất
+공중 | không trung | trên không
+새다 |  | rò rỉ, lọt ra
+튀다 |  | bắn ra, nảy; nổi bật
+품다 |  | ấp ủ, ôm
+머금다 |  | ngậm, đọng (nước, nụ cười)
+# Thiên nhiên quanh ta
+가로수 | nhai lộ thụ | cây ven đường
+무지개 |  | cầu vồng
+물결 |  | sóng nước
+안개 |  | sương mù
+연못 |  | ao sen, ao
+소나무 |  | cây thông
+녹지 | lục địa | mảng xanh, đất xanh
+텃밭 |  | vườn rau nhỏ
+벌집 |  | tổ ong
+달빛 |  | ánh trăng
+# Cụm từ và quán dụng ngữ
+알을 낳다 |  | đẻ trứng
+싹이 트다 |  | nảy mầm
+개체 수 | cá thể số | số lượng cá thể
+야생 동물 | dã sinh động vật | động vật hoang dã
+악취가 나다 | ác xú | có mùi hôi thối
+알에서 깨어나다 |  | nở ra từ trứng
+시치미를 떼다 |  | giả vờ không biết
+쥐 죽은 듯이 |  | im phăng phắc
+꿩 먹고 알 먹기 |  | một công đôi việc
+식은 죽 먹기 |  | dễ như ăn cháo
+= 60 | Ăn uống và tiện nghi
+# Món ăn, vị giác
+미각 | vị giác | vị giác
+짠맛 |  | vị mặn
+양념 |  | gia vị, nước sốt
+식빵 | thực | bánh mì gối
+끼니 |  | bữa ăn
+편식 | thiên thực | kén ăn
+식중독 | thực trúng độc | ngộ độc thực phẩm
+칼슘 |  | can-xi
+영양가 | dinh dưỡng giá | giá trị dinh dưỡng
+초콜릿 |  | sô-cô-la
+# Hành động ăn uống
+맛보다 |  | nếm, thưởng thức
+들이마시다 |  | hít vào, uống ừng ực
+내쉬다 |  | thở ra
+거르다 |  | bỏ (bữa); lọc
+과식하다 | quá thực | ăn quá no
+삼키다 |  | nuốt
+벌리다 |  | há, dang rộng
+뒤집다 |  | lật
+녹이다 |  | làm tan
+배고프다 |  | đói bụng
+# Nơi chốn và vật dụng
+정수기 | tịnh thủy khí | máy lọc nước
+정육점 | tinh nhục điếm | hàng thịt
+야시장 | dạ thị trường | chợ đêm
+캠핑장 |  | khu cắm trại
+빨래방 |  | tiệm giặt tự động
+분실물 | phân thất vật | đồ thất lạc
+비닐봉지 |  | túi ni-lông
+표지 | biểu chỉ | bìa (sách)
+쪽지 |  | mẩu giấy nhắn
+겉모습 |  | vẻ bề ngoài
+# Cụm từ và quán dụng ngữ
+간을 맞추다 |  | nêm nếm vừa miệng
+배가 부르다 |  | no bụng
+입맛이 없다 |  | không muốn ăn
+한입에 먹다 |  | ăn một miếng hết
+입이 짧다 |  | ăn ít, kén ăn
+군침이 돌다 |  | chảy nước miếng, thèm
+숟가락을 놓다 |  | buông thìa, thôi ăn
+밥상을 차리다 |  | dọn cơm
+배달 음식 | phối đạt | đồ ăn giao tận nơi
+영양 성분 | dinh dưỡng thành phần | thành phần dinh dưỡng
+= 61 | Giao tiếp và suy nghĩ
+# Nói và nghe
+언급하다 | ngôn cập | nhắc đến
+외치다 |  | hô, hét to
+소리치다 |  | la, hét
+호소하다 | hô tố | kêu than, kêu gọi
+여쭈다 |  | hỏi (kính ngữ)
+반론 | phản luận | ý kiến phản bác
+표준어 | biểu chuẩn ngữ | ngôn ngữ chuẩn
+문법 | văn pháp | ngữ pháp
+말없이 |  | không nói lời nào
+중얼거리다 |  | lẩm bẩm
+# Suy nghĩ
+간섭 | can thiệp | xen vào, can thiệp
+아무렇다 |  | thế nào đó (아무렇지 않다: không sao)
+공포 | khủng bố | nỗi kinh hãi
+본질 | bản chất | bản chất
+결심하다 | quyết tâm | quyết tâm
+고집하다 | cố chấp | khăng khăng
+거부하다 | cự phủ | từ chối, cự tuyệt
+외면하다 | ngoại diện | ngoảnh mặt, làm ngơ
+막연하다 | mạc nhiên | mơ hồ
+냉정하다 | lãnh tĩnh | lạnh lùng, tỉnh táo
+# Trạng từ
+심지어 | thậm chí | thậm chí
+어차피 |  | đằng nào cũng
+그다지 |  | không … lắm
+제법 |  | khá là
+다소 | đa thiểu | ít nhiều, hơi
+도대체 | đô đại thể | rốt cuộc, rốt cục
+미처 |  | chưa kịp
+슬쩍 |  | lén, khẽ
+이른바 |  | cái gọi là
+금세 |  | ngay, trong chốc lát
+# Cụm từ và quán dụng ngữ
+말을 꺼내다 |  | mở lời
+말이 통하다 |  | nói chuyện hợp, hiểu nhau
+입을 모으다 |  | đồng thanh, cùng nói
+말끝을 흐리다 |  | nói lửng, bỏ lửng câu
+말을 놓다 |  | nói trống không, xưng hô thân mật
+말수가 적다 |  | ít nói
+맞장구를 치다 |  | hùa theo, tán đồng
+말을 더듬다 |  | nói lắp
+말문이 막히다 |  | cứng họng
+손사래를 치다 |  | xua tay từ chối
+= 62 | Xã hội và pháp luật
+# Cơ quan, con người
+농민 | nông dân | nông dân
+여행객 | lữ hành khách | khách du lịch
+후보자 | hậu bổ giả | ứng cử viên
+보행자 | bộ hành giả | người đi bộ
+연구팀 | nghiên cứu | nhóm nghiên cứu
+왕실 | vương thất | hoàng gia
+공동체 | cộng đồng thể | cộng đồng
+위원회 | ủy viên hội | ủy ban
+식구 | thực khẩu | người nhà
+손자 | tôn tử | cháu trai
+# Luật và hành động
+법안 | pháp án | dự luật
+고발하다 | cáo phát | tố cáo
+통제하다 | thống chế | kiểm soát
+가두다 |  | nhốt
+붙잡다 |  | bắt giữ, níu
+밝혀내다 |  | làm sáng tỏ
+바로잡다 |  | chỉnh lại cho đúng
+망치다 |  | làm hỏng
+달아나다 |  | chạy trốn
+뜯다 |  | xé, bóc ra
+# Tình hình xã hội
+대립 | đối lập | sự đối lập, đối đầu
+실업 | thất nghiệp | thất nghiệp
+고령 | cao linh | tuổi cao
+소수 | thiểu số | thiểu số, số ít
+혼잡 | hỗn tạp | đông đúc, hỗn loạn
+인종 | nhân chủng | chủng tộc
+인연 | nhân duyên | duyên nợ, mối quan hệ
+분포 | phân bố | sự phân bố
+국내외 | quốc nội ngoại | trong và ngoài nước
+상호 | tương hỗ | lẫn nhau; tên cửa hiệu
+# Cụm từ và quán dụng ngữ
+범죄를 저지르다 | phạm tội | phạm tội
+책임을 묻다 | trách nhiệm | truy cứu trách nhiệm
+소송을 제기하다 | tố tụng đề khởi | khởi kiện
+불만을 제기하다 | bất mãn đề khởi | nêu bất mãn
+반감을 사다 | phản cảm | gây ác cảm
+의심을 사다 | nghi tâm | bị nghi ngờ
+선을 넘다 | tuyến | vượt quá giới hạn
+사회를 보다 | xã hội | làm người dẫn chương trình
+설문에 답하다 | thiết vấn | trả lời khảo sát
+뜻을 모으다 |  | đồng lòng
+= 63 | Khoa học và không gian
+# Khoa học
+우주선 | vũ trụ thuyền | tàu vũ trụ
+탐사 | thám tra | thăm dò, khám phá
+기상 | khí tượng | khí tượng; thức dậy
+화성 | hỏa tinh | sao Hỏa
+위성 | vệ tinh | vệ tinh
+지문 | chỉ văn | dấu vân tay; đoạn văn
+발전소 | phát điện sở | nhà máy điện
+수온 | thủy ôn | nhiệt độ nước
+항공기 | hàng không cơ | máy bay (cách nói trang trọng)
+치료법 | trị liệu pháp | cách chữa trị
+# Biến đổi
+증발하다 | chưng phát | bốc hơi
+전환 | chuyển hoán | chuyển đổi, thay đổi
+흩어지다 |  | tản ra
+가벼워지다 |  | nhẹ đi
+뚫리다 |  | được thông, bị thủng
+찢어지다 |  | bị rách
+굳다 |  | cứng lại, đông cứng
+터지다 |  | nổ, vỡ
+깨어나다 |  | tỉnh dậy
+휘다 |  | cong
+# Đặc điểm sự vật
+굵다 |  | to, dày (vật tròn dài)
+가늘다 |  | mảnh, nhỏ
+얕다 |  | nông, cạn
+거칠다 |  | thô ráp, cộc cằn
+울퉁불퉁하다 |  | gồ ghề
+정교하다 | tinh xảo | tinh xảo
+미세하다 | vi tế | nhỏ li ti
+견고하다 | kiên cố | vững chắc
+색다르다 |  | khác lạ
+생소하다 | sinh sơ | lạ lẫm
+# Cụm từ và quán dụng ngữ
+우주 비행사 | vũ trụ phi hành sĩ | phi hành gia
+우주 탐사 | vũ trụ thám tra | thám hiểm vũ trụ
+태양 전지 | thái dương điện trì | pin mặt trời
+가상 현실 | giả tưởng hiện thực | thực tế ảo
+화석 연료 | hóa thạch nhiên liệu | nhiên liệu hóa thạch
+감각 기관 | cảm giác khí quan | cơ quan cảm giác
+면역 체계 | miễn dịch thể hệ | hệ miễn dịch
+산산조각이 나다 |  | vỡ tan tành
+한눈에 들어오다 |  | nhìn là thấy ngay
+하늘의 별 따기 |  | khó như hái sao trên trời
+= 64 | Thời gian và hoạt động
+# Thời gian
+이달 |  | tháng này
+연도 | niên độ | năm (niên đại)
+단기간 | đoản kỳ gian | thời gian ngắn
+시간대 | thời gian đới | khung giờ
+밤중 |  | nửa đêm
+하루하루 |  | từng ngày
+그다음 |  | kế đó, tiếp theo
+오래도록 |  | thật lâu
+이윽고 |  | rồi, một lát sau
+줄곧 |  | suốt, liên tục
+# Di chuyển
+들어서다 |  | bước vào
+돌아다니다 |  | đi loanh quanh
+되돌아오다 |  | quay trở lại
+빠져나오다 |  | thoát ra
+모여들다 |  | đổ về, tụ lại
+몰려들다 |  | ùn ùn kéo đến
+머물다 |  | lưu lại
+비키다 |  | tránh ra
+올라서다 |  | leo lên, đứng lên
+뛰어가다 |  | chạy đi
+# Hoạt động
+연수 | nghiên tu | tập huấn, tu nghiệp
+모금 | mộ kim | quyên tiền
+작업실 | tác nghiệp thất | xưởng làm việc
+득점 | đắc điểm | ghi điểm
+메달 |  | huy chương
+졸업식 | tốt nghiệp thức | lễ tốt nghiệp
+환영회 | hoan nghênh hội | tiệc chào mừng
+개막 | khai mạc | khai mạc
+행진 | hành tiến | diễu hành
+녹음하다 | lục âm | ghi âm
+# Cụm từ và quán dụng ngữ
+손꼽아 기다리다 |  | mong từng ngày
+목이 빠지게 기다리다 |  | chờ dài cổ
+발걸음을 멈추다 |  | dừng bước
+시간에 쫓기다 |  | bị thời gian thúc ép
+때를 놓치다 |  | lỡ thời điểm
+눈 깜짝할 사이 |  | trong nháy mắt
+쉴 새 없이 |  | không ngơi nghỉ
+준비 운동 | chuẩn bị vận động | bài khởi động
+밤늦게까지 |  | đến tận khuya
+앞자리에 앉다 |  | ngồi hàng ghế đầu
+= 65 | Cảm nhận và tính cách
+# Cảm nhận
+감성 | cảm tính | cảm xúc, chất cảm xúc
+호감 | hảo cảm | thiện cảm
+자부심 | tự phụ tâm | niềm tự hào
+아쉬움 |  | sự tiếc nuối
+고마움 |  | lòng biết ơn
+궁금증 |  | sự tò mò, thắc mắc
+여운 | dư vận | dư âm
+영감 | linh cảm | cảm hứng
+열기 | nhiệt khí | hơi nóng, không khí sôi nổi
+식욕 | thực dục | cảm giác thèm ăn
+# Tính cách, dáng vẻ
+씩씩하다 |  | mạnh mẽ, hiên ngang
+엉뚱하다 |  | kỳ quặc, chẳng liên quan
+멀쩡하다 |  | lành lặn, bình thường
+이기적 | lợi kỷ đích | ích kỷ
+능동적 | năng động đích | chủ động
+대견하다 |  | đáng khen, đáng tự hào
+뻔뻔하다 |  | trơ trẽn
+빠짐없이 |  | không sót
+악하다 | ác | độc ác
+겸손 | khiêm tốn | sự khiêm tốn
+# Biểu hiện
+숨소리 |  | tiếng thở
+울음소리 |  | tiếng khóc
+웃음소리 |  | tiếng cười
+혼잣말 |  | nói một mình
+빨개지다 |  | đỏ lên
+두근거리다 |  | (tim) đập thình thịch
+머뭇거리다 |  | ngập ngừng
+노려보다 |  | lườm, trừng mắt nhìn
+비웃다 |  | cười nhạo
+갸웃하다 |  | nghiêng đầu (vẻ thắc mắc)
+# Cụm từ và quán dụng ngữ
+가슴이 뭉클하다 |  | nghẹn ngào xúc động
+가슴을 펴다 |  | ưỡn ngực; tự tin
+마음을 졸이다 |  | thấp thỏm
+속이 타다 |  | sốt ruột như lửa đốt
+애를 태우다 |  | lo lắng, làm (ai) lo sốt vó
+눈물이 핑 돌다 |  | rưng rưng nước mắt
+풀이 죽다 |  | ỉu xìu
+샘이 나다 |  | ghen tị
+화를 참다 | hỏa | nhịn giận
+기가 죽다 |  | mất tự tin, nhụt chí
+= 66 | Giao thông và nơi chốn
+# Địa điểm
+안내소 | án nội sở | quầy hướng dẫn
+보건소 | bảo kiện sở | trạm y tế công
+이발소 | lý phát sở | tiệm cắt tóc nam
+빈집 |  | nhà trống
+복도 | phức đạo | hành lang
+교문 | giáo môn | cổng trường
+강가 | giang | bờ sông
+언덕 |  | đồi, dốc
+구석 |  | góc
+반대편 | phản đối biên | phía đối diện
+# Đường sá
+차선 | xa tuyến | làn đường
+차도 | xa đạo | lòng đường (cho xe)
+고속 | cao tốc | tốc độ cao
+전동 | điện động | chạy điện
+선박 | thuyền bạc | tàu thuyền
+정거장 | đình xa trường | bến, trạm dừng
+터미널 |  | bến xe
+교통량 | giao thông lượng | lưu lượng giao thông
+통행 | thông hành | sự qua lại
+도난 | đạo nạn | mất trộm
+# Tình huống trên đường
+붐비다 |  | đông nghịt
+달려오다 |  | chạy lại
+뒤따르다 |  | theo sau
+앞장서다 |  | đi đầu
+접어들다 |  | rẽ vào, bước vào (giai đoạn)
+가로지르다 |  | băng ngang qua
+부서지다 |  | vỡ nát
+미끄럽다 |  | trơn
+헤매다 |  | lang thang, đi lạc
+깜깜하다 |  | tối om
+# Cụm từ và quán dụng ngữ
+차가 막히다 |  | kẹt xe
+사고를 내다 | sự cố | gây tai nạn
+신호를 지키다 | tín hiệu | chấp hành đèn tín hiệu
+발이 묶이다 |  | bị kẹt lại, không đi được
+길눈이 어둡다 |  | mù đường
+길을 막다 |  | chặn đường
+안내 방송 | án nội phóng tống | loa thông báo
+불법 주차 | bất pháp trú xa | đỗ xe trái phép
+제한 속도 | chế hạn tốc độ | tốc độ giới hạn
+왕복 항공권 | vãng phục hàng không khoán | vé máy bay khứ hồi
+= 67 | Cuộc sống gia đình
+# Người và tuổi tác
+손주 |  | cháu (nội, ngoại)
+소년 | thiếu niên | cậu bé
+소녀 | thiếu nữ | cô bé
+동창 | đồng song | bạn học cũ
+중년 | trung niên | trung niên
+노년기 | lão niên kỳ | tuổi già
+신인 | tân nhân | người mới (nghệ sĩ)
+초보자 | sơ bộ giả | người mới bắt đầu
+보호자 | bảo hộ giả | người giám hộ
+스승 |  | người thầy
+# Việc nhà, con cái
+양육 | dưỡng dục | nuôi dạy con
+일손 |  | nhân công, tay làm
+집세 | thế | tiền thuê nhà
+빨다 |  | giặt
+꾸리다 |  | thu xếp, gói ghém
+돌려보내다 |  | trả về, cho về
+데려가다 |  | dẫn đi
+업다 |  | cõng
+안기다 |  | được ôm, sà vào lòng
+어질러지다 |  | bừa bộn
+# Đồ đạc
+액자 | ngạch tử | khung ảnh
+벽시계 | bích thời kế | đồng hồ treo tường
+우체통 | bưu đệ đồng | hòm thư (công cộng)
+우편함 | bưu tiện hàm | hộp thư (nhà)
+유리창 | lưu ly song | cửa kính
+휠체어 |  | xe lăn
+바늘 |  | kim
+밥솥 |  | nồi cơm
+포장지 | bao trang chỉ | giấy gói
+껍데기 |  | vỏ (cứng)
+# Cụm từ và quán dụng ngữ
+발 디딜 틈이 없다 |  | đông không có chỗ chen chân
+집을 나서다 |  | ra khỏi nhà
+형편이 어렵다 | hình tiện | hoàn cảnh khó khăn
+내 집 마련 |  | mua được nhà riêng
+허리띠를 풀다 |  | nới thắt lưng, ăn thoải mái
+눈에 넣어도 아프지 않다 |  | cưng như trứng mỏng
+세상을 떠나다 |  | qua đời
+철이 들다 |  | khôn lớn, biết suy nghĩ
+잠투정을 하다 |  | (trẻ) gắt ngủ
+눈을 붙이다 |  | chợp mắt
+= 68 | Ý kiến và phán đoán
+# Danh từ
+시위 | thị uy | biểu tình
+증거 | chứng cứ | bằng chứng
+재판 | tài phán | xét xử
+처지 | xứ địa | hoàn cảnh, cảnh ngộ
+도표 | đồ biểu | biểu đồ, bảng biểu
+차이점 | sai dị điểm | điểm khác nhau
+해설 | giải thuyết | thuyết minh, bình luận
+철학 | triết học | triết học, triết lý
+변수 | biến số | biến số, yếu tố khó lường
+해법 | giải pháp | giải pháp, lời giải
+# Đánh giá
+정당하다 | chính đáng | chính đáng
+부적절하다 | bất thích thiết | không phù hợp
+형편없다 | hình tiện | tệ hại
+유익하다 | hữu ích | bổ ích
+무관하다 | vô quan | không liên quan
+불확실하다 | bất xác thực | không chắc chắn
+간편하다 | giản tiện | tiện, gọn
+흐릿하다 |  | mờ, nhòe
+날카롭다 |  | sắc, sắc bén
+은은하다 | ẩn ẩn | dịu nhẹ, thoang thoảng
+# Hành động suy xét
+추측하다 | suy trắc | suy đoán
+분리하다 | phân ly | tách riêng
+분별하다 | phân biệt | phân định, suy xét
+맞히다 |  | đoán trúng, trả lời đúng
+판별하다 | phán biệt | nhận định, phân định
+납득하다 | nạp đắc | chấp nhận, thấy hợp lý
+간과하다 | khán quá | bỏ qua, xem nhẹ
+어긋나다 |  | lệch, trái với
+꼽히다 |  | được xem là, được kể đến
+알아차리다 |  | nhận ra, biết được
+# Cụm từ và quán dụng ngữ
+의문을 던지다 | nghi vấn | đặt nghi vấn
+염두에 두다 | niệm đầu | để tâm, lưu ý đến
+눈을 돌리다 |  | chuyển hướng quan tâm
+기준으로 삼다 | cơ chuẩn | lấy làm tiêu chuẩn
+편견을 깨다 | thiên kiến | phá bỏ định kiến
+말이 되다 |  | hợp lý
+원인을 밝히다 | nguyên nhân | làm rõ nguyên nhân
+단정을 짓다 | đoán định | kết luận chắc chắn
+제 눈에 안경 |  | đẹp hay không là do mắt người nhìn
+싼 게 비지떡 |  | của rẻ là của ôi
+= 69 | Môi trường và tài nguyên
+# Đất trời
+대륙 | đại lục | lục địa
+북극 | bắc cực | Bắc Cực
+습지 | thấp địa | đất ngập nước
+폭포 |  | thác nước
+파도 | ba đào | sóng biển
+골짜기 |  | thung lũng, khe núi
+돌풍 | đột phong | gió giật
+한파 | hàn ba | đợt rét
+빗방울 |  | hạt mưa
+보름달 |  | trăng rằm
+# Tài nguyên
+자산 | tư sản | tài sản
+금속 | kim thuộc | kim loại
+벽돌 | bích | gạch
+자갈 |  | sỏi
+옥수수 |  | ngô
+농작물 | nông tác vật | cây trồng
+배출량 | bài xuất lượng | lượng thải ra
+비료 | phì liệu | phân bón
+염분 | diêm phân | lượng muối
+천연가스 | thiên nhiên | khí đốt tự nhiên
+# Hiện tượng
+뒤덮이다 |  | bị phủ kín
+시들다 |  | héo
+잦다 |  | thường xuyên
+흐려지다 |  | mờ đi, đục đi, âm u
+굳어지다 |  | cứng lại, trở thành cố định
+얼어붙다 |  | đóng băng cứng
+메마르다 |  | khô cằn
+고갈되다 | khô khát | cạn kiệt
+솟다 |  | nhô lên, phun lên
+배출하다 | bài xuất | thải ra; đào tạo ra
+# Cụm từ và quán dụng ngữ
+자연 보호 | tự nhiên bảo hộ | bảo vệ thiên nhiên
+천연 자원 | thiên nhiên tư nguyên | tài nguyên thiên nhiên
+대체 에너지 | đại thế | năng lượng thay thế
+일회용 컵 | nhất hồi dụng | cốc dùng một lần
+생활 폐기물 | sinh hoạt phế khí vật | rác sinh hoạt
+환경 보전 | hoàn cảnh bảo toàn | gìn giữ môi trường
+열섬 현상 |  | hiệu ứng đảo nhiệt đô thị
+물에 잠기다 |  | ngập nước
+물 쓰듯이 |  | (tiêu) như nước
+눈 녹듯이 |  | (tan biến) như tuyết tan
+= 70 | Việc làm và tổ chức
+# Tổ chức
+사업장 | sự nghiệp trường | nơi kinh doanh, cơ sở
+경영진 | kinh doanh trận | ban lãnh đạo
+대표팀 | đại biểu | đội tuyển
+동료애 | đồng liêu ái | tình đồng nghiệp
+협업 | hiệp nghiệp | làm việc phối hợp
+학계 | học giới | giới học thuật
+학생회 | học sinh hội | hội học sinh
+참석자 | tham tịch giả | người tham dự
+리더 |  | người lãnh đạo
+비서 | bí thư | thư ký
+# Kế hoạch, thủ tục
+계획서 | kế hoạch thư | bản kế hoạch
+누리집 |  | trang web (từ thuần Hàn)
+프로젝트 |  | dự án
+시일 | thời nhật | ngày giờ, thời gian
+사용료 | sử dụng liệu | phí sử dụng, phí thuê bao
+액수 | ngạch số | số tiền
+수량 | số lượng | số lượng
+성적표 | thành tích biểu | bảng điểm
+확인서 | xác nhận thư | giấy xác nhận
+책임자 | trách nhiệm giả | người phụ trách
+# Hành động
+앞세우다 |  | đặt lên trước, lấy làm đầu
+짚다 |  | chỉ ra; chống (gậy)
+행하다 | hành | thực hiện, làm
+신설되다 | tân thiết | được lập mới
+사들이다 |  | mua vào
+돌려받다 |  | nhận lại
+필기하다 | bút ký | ghi chép
+물러나다 |  | lùi lại; từ chức
+맞바꾸다 |  | đổi cho nhau
+도모하다 | đồ mưu | mưu cầu, thúc đẩy
+# Cụm từ và quán dụng ngữ
+회사를 그만두다 |  | nghỉ việc
+일자리를 잃다 |  | mất việc
+일이 손에 잡히지 않다 |  | không tập trung làm việc được
+발 빠르게 |  | nhanh chóng, kịp thời
+호흡을 맞추다 | hô hấp | phối hợp ăn ý
+신입 직원 | tân nhập chức viên | nhân viên mới
+사회 경험 | xã hội kinh nghiệm | kinh nghiệm xã hội
+최저 임금 | tối đê nhẫm kim | lương tối thiểu
+근로 계약서 | cần lao khế ước thư | hợp đồng lao động
+손발이 맞다 |  | ăn ý
+= 71 | Sức khỏe và tâm lý
+# Cơ thể
+혈압 | huyết áp | huyết áp
+혈액 | huyết dịch | máu
+관절 | quan tiết | khớp
+근력 | cân lực | sức cơ bắp
+손목 |  | cổ tay
+팔꿈치 |  | khuỷu tay
+허벅지 |  | đùi
+손끝 |  | đầu ngón tay
+숙면 | thục miên | giấc ngủ sâu
+하품 |  | ngáp
+# Bệnh tật
+알레르기 |  | dị ứng
+전염병 | truyền nhiễm bệnh | bệnh truyền nhiễm
+성인병 | thành nhân bệnh | bệnh người lớn (tiểu đường, huyết áp…)
+염증 | viêm chứng | viêm
+화상 | hỏa thương | bỏng
+재활 | tái hoạt | phục hồi chức năng
+당분 | đường phần | lượng đường
+탄수화물 | thán thủy hóa vật | tinh bột
+구급차 | cứu cấp xa | xe cứu thương
+주사기 | chú xạ khí | ống tiêm
+# Động từ, tính từ
+병들다 | bệnh | mắc bệnh
+쑤시다 |  | nhức mỏi
+간지럽다 |  | ngứa
+긁히다 |  | bị cào, xước
+물리다 |  | bị cắn
+저리다 |  | tê
+예민하다 | duệ mẫn | nhạy cảm
+화끈거리다 |  | nóng rát, nóng bừng
+매섭다 |  | gay gắt, dữ dội
+무뎌지다 |  | cùn đi, chai lì
+# Cụm từ và quán dụng ngữ
+정신이 없다 | tinh thần | bận tối mắt, rối trí
+정신을 차리다 | tinh thần | tỉnh táo lại
+몸이 가볍다 |  | người nhẹ nhõm
+기운이 없다 | khí vận | không có sức
+열이 내리다 | nhiệt | hạ sốt
+힘이 빠지다 |  | kiệt sức, nản
+만성 질환 | mạn tính tật hoạn | bệnh mãn tính
+정신 건강 | tinh thần kiện khang | sức khỏe tinh thần
+수면 장애 | thụy miên chướng ngại | rối loạn giấc ngủ
+체온 조절 | thể ôn điều tiết | điều hòa thân nhiệt
+= 72 | Lịch sử và truyền thống
+# Lịch sử
+고분 | cổ phần | mộ cổ
+석탑 | thạch tháp | tháp đá
+국보 | quốc bảo | quốc bảo
+보물 | bảo vật | báu vật
+민족 | dân tộc | dân tộc
+풍속 | phong tục | phong tục
+세력 | thế lực | thế lực
+신앙 | tín ngưỡng | tín ngưỡng
+불교 | Phật giáo | đạo Phật
+보석 | bảo thạch | đá quý
+# Nghệ thuật truyền thống
+판소리 |  | hát kể pansori
+가면 | giả diện | mặt nạ
+문양 | văn dạng | hoa văn
+벽화 | bích họa | tranh tường
+악보 | nhạc phổ | bản nhạc
+무용 | vũ dũng | múa
+희곡 | hý khúc | kịch bản văn học
+걸작 | kiệt tác | kiệt tác
+특색 | đặc sắc | nét riêng
+온돌 | ôn đột | sưởi nền ondol
+# Động từ
+등재되다 | đăng tải | được ghi danh
+엮다 |  | đan, kết; biên soạn
+읽히다 |  | được đọc
+복구하다 | phục cựu | khôi phục, khắc phục
+전파하다 | truyền bá | truyền bá
+다스리다 |  | cai trị; chế ngự
+지배하다 | chi phối | thống trị, chi phối
+베풀다 |  | ban ơn, mở (tiệc)
+빌다 |  | cầu xin, cầu nguyện
+물들다 |  | nhuộm màu, nhiễm
+# Cụm từ và quán dụng ngữ
+말할 것도 없다 |  | khỏi phải nói
+세월을 견디다 | tuế nguyệt | chịu được thử thách thời gian
+대를 잇다 | đại | nối dõi, nối nghiệp
+전통 공예 | truyền thống công nghệ | thủ công truyền thống
+무형 문화재 | vô hình văn hóa tài | di sản văn hóa phi vật thể
+명맥을 잇다 | mệnh mạch | giữ cho khỏi mai một
+빛을 보다 |  | được biết đến, thành công
+가치가 있다 | giá trị | có giá trị
+눈길을 사로잡다 |  | hút hồn, cuốn hút ánh nhìn
+고개가 절로 숙여지다 |  | bất giác cúi đầu kính phục
+= 73 | Truyền thông và công nghệ
+# Truyền thông
+캐릭터 |  | nhân vật (hoạt hình, trò chơi)
+네트워크 |  | mạng lưới
+베스트셀러 |  | sách bán chạy
+채널 |  | kênh
+방송사 | phóng tống xã | đài truyền hình
+예보 | dự báo | dự báo
+음성 | âm thanh | giọng nói
+신문고 | thân văn cổ | kênh tiếp nhận khiếu nại
+오디션 |  | buổi thử vai
+배터리 |  | pin
+# Thuộc tính
+가상 | giả tưởng | ảo, giả định
+최신 | tối tân | mới nhất
+국산 | quốc sản | hàng nội địa
+대면 | đối diện | gặp trực tiếp
+신뢰도 | tín lại độ | độ tin cậy
+집중도 | tập trung độ | mức độ tập trung
+의존도 | y tồn độ | mức phụ thuộc
+고화질 | cao họa chất | độ nét cao
+무선 | vô tuyến | không dây
+화질 | họa chất | chất lượng hình
+# Hành động
+흘러나오다 |  | phát ra, tuôn ra
+전송하다 | truyền tống | truyền, gửi (tệp)
+띄우다 |  | thả nổi; hiển thị
+끌어들이다 |  | lôi kéo, thu hút
+엿보다 |  | nhìn trộm, thấy được phần nào
+퍼뜨리다 |  | lan truyền, phát tán
+삭제하다 | tước trừ | xóa
+탑재되다 | đáp tải | được trang bị, tích hợp
+포착하다 | bổ tróc | nắm bắt, ghi được
+조작하다 | thao tác | vận hành, thao tác
+# Cụm từ và quán dụng ngữ
+악성 댓글 | ác tính | bình luận ác ý
+기사를 싣다 | ký sự | đăng bài báo
+화면을 넘기다 | họa diện | lướt màn hình
+사생활 침해 | tư sinh hoạt xâm hại | xâm phạm đời tư
+메시지를 담다 |  | chứa đựng thông điệp
+정보 검색 | tình báo kiểm sách | tra cứu thông tin
+화상 회의 | họa tượng hội nghị | họp trực tuyến
+입소문이 나다 |  | nổi tiếng nhờ truyền miệng
+발 없는 말이 천 리 간다 |  | lời nói bay xa ngàn dặm
+긴장을 늦추다 | khẩn trương | lơi lỏng cảnh giác
+= 74 | Trạng từ và cách nối ý
+# Mức độ
+몹시 |  | hết sức, vô cùng
+마냥 |  | mãi, cứ thế
+한결 |  | hẳn, hơn hẳn
+그토록 |  | đến thế
+무려 | vô lự | những, đến tận
+적어도 |  | ít nhất
+대강 | đại cương | đại khái
+극히 | cực | cực kỳ
+꼼짝 |  | nhúc nhích (hay đi với phủ định)
+온갖 |  | đủ mọi
+# Thời điểm
+그제야 |  | đến lúc đó mới
+이따 |  | lát nữa
+간혹 | gian hoặc | thỉnh thoảng
+제때 |  | đúng lúc, đúng giờ
+서서히 | từ từ | từ từ, dần dần
+급히 | cấp | vội, gấp
+지금껏 |  | cho đến giờ
+그간 | gian | thời gian qua
+훗날 |  | sau này
+모처럼 |  | lâu lắm mới
+# Thái độ của người nói
+어쩐지 |  | hèn gì; không hiểu sao
+도저히 | đáo để | không tài nào
+좀처럼 |  | hiếm khi, khó mà
+도리어 |  | trái lại, ngược lại
+뜻밖에 |  | bất ngờ
+더구나 |  | hơn thế nữa
+하긴 |  | kể cũng phải
+실은 | thực | thật ra
+그야말로 |  | quả đúng là
+틀림없다 |  | chắc chắn, không sai
+# Cụm từ và quán dụng ngữ
+말이 필요 없다 | tất yếu | khỏi phải bàn
+그럴 수밖에 없다 |  | đành phải thế
+말할 수 없이 |  | khôn tả
+두말할 필요가 없다 | tất yếu | khỏi cần nói thêm
+시간 가는 줄 모르다 |  | quên cả thời gian
+눈코 뜰 새 없다 |  | bận tối mặt
+꿈에도 생각지 못하다 |  | không ngờ tới
+하늘을 찌르다 |  | ngất trời
+둘도 없는 |  | có một không hai
+갈 길이 멀다 |  | còn cả chặng đường dài
+= 75 | Hành động hằng ngày
+# Tay và vật
+씌우다 |  | đội, phủ lên
+긋다 |  | gạch, kẻ
+뚫다 |  | khoan, thông qua
+박다 |  | đóng (đinh), cắm
+푸다 |  | múc
+집다 |  | gắp, nhặt
+찌르다 |  | chọc, đâm
+건드리다 |  | động vào
+집어넣다 |  | nhét vào
+터뜨리다 |  | làm nổ, bật ra
+# Di chuyển
+주저앉다 |  | ngồi sụp xuống
+올라타다 |  | leo lên (xe, ngựa)
+뛰어내리다 |  | nhảy xuống
+뛰어오르다 |  | nhảy lên; tăng vọt
+따라오다 |  | đi theo (đến)
+쫓아다니다 |  | đi theo khắp nơi
+도망가다 | đào vong | bỏ chạy
+돌아서다 |  | quay người lại
+튀어나오다 |  | bật ra, lao ra
+구르다 |  | lăn
+# Âm thanh, ánh sáng, trạng thái
+지르다 |  | hét
+짖다 |  | sủa
+들려오다 |  | vọng lại
+빛나다 |  | tỏa sáng
+눈부시다 |  | chói mắt, rực rỡ
+캄캄하다 |  | tối đen
+포근하다 |  | ấm áp dễ chịu
+서늘하다 |  | mát lạnh
+습하다 | thấp | ẩm
+쓸쓸하다 |  | cô quạnh, hiu quạnh
+# Cụm từ và quán dụng ngữ
+눈을 비비다 |  | dụi mắt
+손을 흔들다 |  | vẫy tay
+손을 젓다 |  | xua tay
+고개를 들다 |  | ngẩng đầu
+발을 구르다 |  | giậm chân
+발을 동동 구르다 |  | cuống lên, sốt ruột
+엉덩이가 무겁다 |  | ngồi lì, ngại nhúc nhích
+손이 닿다 |  | với tới
+힘이 세다 |  | khỏe, có sức
+땀이 나다 |  | ra mồ hôi
+= 76 | Xã hội và con người
+# Người
+출신 | xuất thân | xuất thân, gốc
+천재 | thiên tài | thiên tài
+어린애 |  | trẻ con
+음악가 | âm nhạc gia | nhạc sĩ
+사회자 | xã hội giả | người dẫn chương trình
+정치인 | chính trị nhân | chính trị gia
+가입자 | gia nhập giả | người đăng ký, thuê bao
+장사꾼 |  | con buôn
+손녀 | tôn nữ | cháu gái
+상대편 | tương đối biên | phía đối phương
+# Ý niệm xã hội
+진실 | chân thực | sự thật
+군대 | quân đội | quân đội
+벌금 | phạt kim | tiền phạt
+감옥 | giam ngục | nhà tù
+민심 | dân tâm | lòng dân
+민주 | dân chủ | dân chủ
+근로 | cần lao | lao động
+허가 | hứa khả | sự cho phép
+소유 | sở hữu | sở hữu
+다툼 |  | cãi vã, tranh chấp
+# Ứng xử
+침착하다 | trầm trước | bình tĩnh, điềm đạm
+정직하다 | chính trực | trung thực
+선하다 | thiện | hiền lành, tốt bụng
+귀중하다 | quý trọng | quý giá
+합하다 | hợp | gộp lại
+훔치다 |  | ăn trộm
+비기다 |  | hòa
+들어주다 |  | nghe giúp, chiều theo
+간호하다 | khán hộ | chăm người bệnh
+면하다 | miễn | tránh được, thoát
+# Cụm từ và quán dụng ngữ
+죄를 짓다 | tội | phạm tội, có lỗi
+대가를 치르다 | đại giá | trả giá
+신세를 지다 | thân thế | mang ơn, làm phiền
+손을 내밀다 |  | chìa tay giúp đỡ
+등을 지다 |  | quay lưng, bất hòa
+본보기가 되다 | bản | làm gương
+뜻을 같이하다 |  | cùng chung chí hướng
+위로를 건네다 | úy lạo | an ủi
+법을 지키다 | pháp | tuân thủ pháp luật
+가는 말이 고와야 오는 말이 곱다 |  | nói lời hay nhận lời đẹp
+= 77 | Mua sắm, giải trí, đi chơi
+# Đồ vật
+배낭 | bối nang | ba lô
+쿠폰 |  | phiếu giảm giá
+풍선 | phong thuyền | bóng bay
+허리띠 |  | thắt lưng
+보자기 |  | khăn gói đồ
+호주머니 |  | túi quần áo
+나침반 | la châm bàn | la bàn
+스피커 |  | loa
+마이크 |  | micrô
+단말기 | đoan mạt cơ | thiết bị đầu cuối
+# Mua bán
+거스름돈 |  | tiền thối lại
+공짜 |  | miễn phí
+유료 | hữu liệu | có thu phí
+단골 |  | khách quen, quán quen
+한정판 | hạn định bản | bản giới hạn
+시식 | thí thực | nếm thử
+진열하다 | trần liệt | bày hàng
+사용처 | sử dụng xứ | nơi sử dụng
+구경거리 |  | thứ đáng xem
+조미료 | điều vị liệu | gia vị, bột nêm
+# Đi chơi
+나들이 |  | đi chơi, dã ngoại
+해돋이 |  | bình minh
+하룻밤 |  | một đêm
+승강장 | thừa giáng trường | sân ga, chỗ đón xe
+탑승 | đáp thừa | lên (máy bay, tàu)
+면세점 | miễn thuế điếm | cửa hàng miễn thuế
+퀴즈 |  | câu đố
+바둑 |  | cờ vây
+결승전 | quyết thắng chiến | trận chung kết
+발레 |  | múa ba lê
+# Cụm từ và quán dụng ngữ
+안내 책자 | án nội sách tử | sách hướng dẫn
+표가 매진되다 | phiếu mại tận | vé bán hết
+무료 입장 | vô liệu nhập trường | vào cửa miễn phí
+중고 거래 | trung cổ khứ lai | mua bán đồ cũ
+할인 행사 | cát dẫn hành sự | chương trình giảm giá
+씀씀이가 크다 |  | tiêu xài hoang
+손이 크다 |  | hào phóng, rộng tay
+발품을 팔다 |  | chịu khó đi lại
+금강산도 식후경 |  | có thực mới vực được đạo
+더위를 식히다 |  | giải nhiệt
+= 78 | Thay đổi và quá trình
+# Biến chuyển
+뒤엉키다 |  | rối vào nhau
+틀어지다 |  | lệch, hỏng (kế hoạch)
+흐트러지다 |  | rối, lộn xộn
+뭉치다 |  | gộp lại, đoàn kết
+부풀다 |  | phồng, nở; dâng trào
+고이다 |  | đọng lại
+깊어지다 |  | sâu thêm
+늘어지다 |  | chùng, rũ xuống
+녹슬다 |  | gỉ sét
+뒤바뀌다 |  | bị đảo lộn
+# Tốc độ, trình tự
+더디다 |  | chậm chạp
+주춤하다 |  | chững lại
+늦춰지다 |  | bị lùi lại
+뒤늦다 |  | muộn màng
+이어받다 |  | tiếp nhận, kế thừa
+번갈다 |  | luân phiên
+끊이다 |  | dứt, ngớt
+단축 | đoản súc | rút ngắn
+중반 | trung bàn | giữa (giai đoạn, độ tuổi)
+말기 | mạt kỳ | giai đoạn cuối
+# Kết quả
+뒤섞이다 |  | lẫn lộn vào nhau
+빚어지다 |  | xảy ra (việc xấu)
+뒤지다 |  | thua kém, tụt lại
+빗나가다 |  | chệch, trượt
+가려지다 |  | bị che; được phân định
+묻히다 |  | bị chôn vùi, bị lấp
+무너뜨리다 |  | làm sụp đổ
+완주하다 | hoàn tẩu | chạy hết chặng
+승패 | thắng bại | thắng thua
+결과물 | kết quả vật | sản phẩm làm ra
+# Cụm từ và quán dụng ngữ
+자리를 내주다 |  | nhường vị trí
+제자리를 찾다 |  | trở về đúng vị trí
+활기를 되찾다 | hoạt khí | sôi động trở lại
+한 걸음 나아가다 |  | tiến thêm một bước
+줄을 잇다 |  | nối đuôi nhau, liên tiếp
+균형이 깨지다 | quân hành | mất cân bằng
+고비를 넘기다 |  | qua cơn nguy kịch
+마침표를 찍다 | tiêu | đặt dấu chấm, kết thúc
+첫발을 떼다 |  | bước những bước đầu
+고생 끝에 낙이 온다 |  | khổ tận cam lai
+= 79 | Quan niệm và lời nói
+# Lời nói, chữ nghĩa
+침묵 | trầm mặc | sự im lặng
+핑계 |  | cớ, lý do bao biện
+꾸중 |  | lời mắng
+연설 | diễn thuyết | bài phát biểu
+억양 | ức dương | ngữ điệu
+큰소리 |  | tiếng lớn; lời khoe khoang
+가르침 |  | lời dạy
+깨달음 |  | sự giác ngộ, điều nhận ra
+속담 | tục đàm | tục ngữ
+일기장 | nhật ký trương | sổ nhật ký
+# Tâm lý
+소망 | sở vọng | ước nguyện
+각오 | giác ngộ | sự sẵn sàng, quyết tâm
+예감 | dự cảm | linh cảm
+근심 |  | mối lo
+괴로움 |  | nỗi khổ
+미련 | vị luyện | sự luyến tiếc
+싫증 |  | sự chán
+양심 | lương tâm | lương tâm
+자존감 | tự tôn cảm | lòng tự trọng
+설움 |  | nỗi tủi thân
+# Cử chỉ, thái độ
+머리말 |  | lời nói đầu
+눈빛 |  | ánh mắt
+손길 |  | bàn tay (chăm sóc, giúp đỡ)
+흉내 |  | sự bắt chước
+못생기다 |  | xấu
+수동적 | thụ động đích | thụ động
+간절하다 | khẩn thiết | tha thiết
+엄숙하다 | nghiêm túc | trang nghiêm
+딱하다 |  | tội nghiệp
+태연하다 | thái nhiên | thản nhiên
+# Cụm từ và quán dụng ngữ
+마음에 두다 |  | để bụng, để ý
+머리를 식히다 |  | thư giãn đầu óc
+생각에 잠기다 |  | trầm tư
+눈에 선하다 |  | hiện rõ trước mắt
+한 귀로 듣고 한 귀로 흘리다 |  | nghe tai này lọt tai kia
+뜸을 들이다 |  | ngập ngừng, úp mở
+말을 돌리다 |  | lảng chuyện, nói vòng
+속이 풀리다 |  | hả dạ; dễ chịu trong bụng
+낮말은 새가 듣고 밤말은 쥐가 듣는다 |  | tai vách mạch rừng
+말 한마디로 천 냥 빚을 갚는다 |  | lời nói khéo đáng giá ngàn vàng
+= 80 | Hình dạng và mô tả
+# Hình dạng
+뾰족하다 |  | nhọn
+납작하다 |  | dẹt, bẹt
+네모나다 |  | hình vuông
+조그맣다 |  | nhỏ xíu
+가느다랗다 |  | mảnh khảnh
+누렇다 |  | vàng úa
+검다 |  | đen
+빽빽하다 |  | dày đặc
+반듯하다 |  | ngay ngắn
+빼곡하다 |  | chi chít, kín đặc
+# Vị trí, bộ phận
+꼭대기 |  | đỉnh
+가장자리 |  | mép, rìa
+모서리 |  | góc cạnh
+둘레 |  | chu vi, vòng quanh
+너머 |  | phía bên kia
+부근 | phụ cận | vùng lân cận
+정면 | chính diện | chính diện, mặt trước
+뒤편 |  | phía sau
+안팎 |  | trong ngoài; khoảng
+사방 | tứ phương | bốn phía
+# Màu, mùi, chất
+빛깔 |  | màu sắc
+그림자 |  | bóng
+풍기다 |  | tỏa (mùi, vẻ)
+탁하다 | trọc | đục, ngột ngạt
+반짝이다 |  | lấp lánh
+쓴맛 |  | vị đắng
+고체 | cố thể | chất rắn
+농도 | nồng độ | nồng độ
+찌꺼기 |  | cặn, bã
+가스 |  | khí ga
+# Cụm từ và quán dụng ngữ
+폭이 넓다 |  | rộng, phạm vi rộng
+눈이 부시다 |  | chói mắt
+키가 훤칠하다 |  | cao ráo
+빛이 나다 |  | tỏa sáng, nổi bật
+구석구석을 살피다 |  | xem xét từng ngóc ngách
+속이 비다 |  | rỗng ruột, đói bụng
+모양을 내다 | mô dạng | trang trí, diện
+짝이 맞다 |  | đủ đôi, khớp
+흠을 잡다 |  | bới lông tìm vết
+보기 좋은 떡이 먹기도 좋다 |  | đẹp mắt thì ngon miệng
+= 81 | Đời sống thành thị
+# Nhà ở, phố xá
+아래층 |  | tầng dưới
+현관문 | huyền quan môn | cửa ra vào
+방바닥 |  | sàn phòng
+담장 | trường | tường rào
+잔디 |  | cỏ
+우물 |  | cái giếng
+대합실 | đãi hợp thất | phòng chờ (ga, bến)
+대기실 | đãi cơ thất | phòng chờ (phòng khám, sân khấu)
+시외 | thị ngoại | ngoại thành
+공공시설 | công cộng thi thiết | công trình công cộng
+# Phương tiện
+헬기 | cơ | trực thăng
+철도 | thiết đạo | đường sắt
+주행 | tẩu hành | chạy (xe)
+엔진 |  | động cơ
+보행로 | bộ hành lộ | lối đi bộ
+빙판길 | băng bản | đường đóng băng
+출입증 | xuất nhập chứng | thẻ ra vào
+운항 | vận hàng | vận hành (tàu, máy bay)
+구조대 | cứu trợ đội | đội cứu hộ
+시설물 | thi thiết vật | cơ sở vật chất
+# Lịch sinh hoạt
+정오 | chính ngọ | giữa trưa
+밤낮 |  | ngày đêm
+귀가 | quy gia | về nhà
+볼일 |  | việc cần làm
+심부름 |  | việc sai vặt
+배웅 |  | tiễn
+만점 | mãn điểm | điểm tuyệt đối
+반장 | ban trưởng | lớp trưởng
+낙엽 | lạc diệp | lá rụng
+농사일 | nông sự | việc đồng áng
+# Cụm từ và quán dụng ngữ
+일상으로 돌아가다 | nhật thường | trở lại đời thường
+불이 나가다 |  | mất điện, tắt đèn
+시간을 때우다 | thời gian | giết thời gian
+알람을 맞추다 |  | đặt báo thức
+짐을 맡기다 |  | gửi hành lý
+1인 가구 | nhất nhân gia khẩu | hộ một người
+고층 건물 | cao tầng kiến vật | nhà cao tầng
+휴게 시설 | hưu khế thi thiết | khu nghỉ ngơi
+층간 소음 | tầng gian tao âm | tiếng ồn giữa các tầng
+가까운 이웃이 먼 친척보다 낫다 |  | bán anh em xa mua láng giềng gần
+= 82 | Học hành và nghề nghiệp
+# Trường học
+교장 | hiệu trưởng | hiệu trưởng
+학비 | học phí | học phí
+재학 | tại học | đang theo học
+진도 | tiến độ | tiến độ (bài học)
+문항 | vấn hạng | câu hỏi (đề thi)
+정답 | chính đáp | đáp án đúng
+입문서 | nhập môn thư | sách nhập môn
+공식 | công thức | công thức; chính thức
+국어 | quốc ngữ | môn quốc ngữ
+시험공부 | thí nghiệm công phu | ôn thi
+# Nghề, việc
+교직 | giáo chức | nghề giáo
+직업인 | chức nghiệp nhân | người làm nghề
+일터 |  | nơi làm việc
+파견 | phái khiển | cử đi
+교대 | giao đại | đổi ca
+팀원 | viên | thành viên nhóm
+담임 | đảm nhiệm | giáo viên chủ nhiệm
+선원 | thuyền viên | thủy thủ
+생물학자 | sinh vật học giả | nhà sinh vật học
+역사학자 | lịch sử học giả | nhà sử học
+# Học và làm
+탐구하다 | thám cứu | tìm tòi nghiên cứu
+몰두하다 | một đầu | vùi đầu vào
+열중하다 | nhiệt trung | say sưa
+응시하다 | ứng thí | dự thi; nhìn chăm chú
+참조하다 | tham chiếu | tham khảo, xem thêm
+나열하다 | la liệt | liệt kê
+기재하다 | ký tải | ghi vào (mẫu)
+섭외하다 | thiệp ngoại | mời, liên hệ mời
+필사하다 | bút tả | chép tay
+숙련되다 | thục luyện | lành nghề
+# Cụm từ và quán dụng ngữ
+밑줄을 긋다 |  | gạch chân
+진로 상담 | tiến lộ tương đàm | tư vấn hướng nghiệp
+적성 검사 | thích tính kiểm tra | trắc nghiệm năng khiếu
+답을 고르다 | đáp | chọn đáp án
+성적을 거두다 | thành tích | đạt thành tích
+머리를 쥐어짜다 |  | vắt óc
+한 우물을 파다 |  | kiên trì một việc
+문턱이 높다 | môn | khó vào
+시작이 반이다 | bán | khởi đầu là đã xong một nửa
+원숭이도 나무에서 떨어진다 |  | khỉ cũng có lúc ngã cây
+= 83 | Kinh tế nâng cao
+# Khái niệm
+양극화 | lưỡng cực hóa | phân hóa hai cực
+희소성 | hy thiểu tính | tính khan hiếm
+악순환 | ác tuần hoàn | vòng luẩn quẩn
+경영난 | kinh doanh nạn | khó khăn kinh doanh
+경제력 | kinh tế lực | năng lực kinh tế
+생산력 | sinh sản lực | sức sản xuất
+판매율 | phán mại suất | tỷ lệ bán ra
+연체료 | diên trệ liệu | phí trả chậm
+고액 | cao ngạch | số tiền lớn
+상권 | thương quyển | khu thương mại
+# Hoạt động
+개척하다 | khai thác | khai phá, mở ra
+보유하다 | bảo hữu | nắm giữ, sở hữu
+책정하다 | sách định | ấn định (giá, ngân sách)
+증식하다 | tăng thực | làm sinh sôi, nhân lên
+환수하다 | hoàn thu | thu hồi
+협의하다 | hiệp nghị | bàn bạc, hiệp thương
+탈바꿈하다 |  | lột xác
+고안하다 | khảo án | nghĩ ra, sáng chế
+착안하다 | trước nhãn | nảy ý tưởng từ
+저조하다 | đê điều | thấp, kém
+# Quy mô, mức độ
+막심하다 | mạc thậm | vô cùng lớn (thiệt hại)
+방대하다 | bàng đại | đồ sộ
+비약적 | phi dược đích | vượt bậc
+가시적 | khả thị đích | thấy rõ được
+누적되다 | lũy tích | tích tụ
+빠듯하다 |  | eo hẹp, sát sao
+양질 | lương chất | chất lượng tốt
+총량 | tổng lượng | tổng lượng
+전액 | toàn ngạch | toàn bộ số tiền
+수위 | thủy vị | mực nước; mức độ
+# Cụm từ và quán dụng ngữ
+박차를 가하다 | phách xa | đẩy nhanh, dốc sức
+적자를 보다 | xích tự | bị lỗ
+덕을 보다 | đức | được nhờ, hưởng lợi
+값을 치르다 |  | trả tiền; trả giá
+이익을 챙기다 | lợi ích | vơ lợi về mình
+주머니 사정이 어렵다 | sự tình | túi tiền eo hẹp
+허리가 휘다 |  | còng lưng vì gánh nặng
+가격 경쟁 | giá cách cạnh tranh | cạnh tranh về giá
+배보다 배꼽이 더 크다 |  | cái phụ lớn hơn cái chính
+울며 겨자 먹기 |  | cắn răng mà làm
+= 84 | Pháp luật và chính sách
+# Luật
+법규 | pháp quy | pháp quy, luật lệ
+법령 | pháp lệnh | pháp lệnh
+특별법 | đặc biệt pháp | luật đặc biệt
+유권자 | hữu quyền giả | cử tri
+정치권 | chính trị quyền | giới chính trị
+변방 | biên phương | vùng biên
+비리 | phi lý | sai phạm, tiêu cực
+안건 | án kiện | vấn đề đưa ra bàn
+국경 | quốc cảnh | biên giới
+권익 | quyền ích | quyền lợi
+# Hành động của chính quyền
+제정 | chế định | ban hành (luật)
+폐지하다 | phế chỉ | bãi bỏ
+의무화하다 | nghĩa vụ hóa | quy định bắt buộc
+개편 | cải biên | cải tổ
+보강하다 | bổ cường | gia cố, bổ sung
+확충하다 | khuếch sung | mở rộng, bổ sung
+견제하다 | khiên chế | kiềm chế, giám sát lẫn nhau
+구축하다 | cấu trúc | xây dựng (hệ thống)
+철거 | triệt khứ | tháo dỡ
+유보하다 | lưu bảo | hoãn lại, bảo lưu
+# Tính chất
+공평하다 | công bình | công bằng
+전면 | toàn diện | toàn bộ, toàn diện
+일률적 | nhất luật đích | đồng loạt, như nhau
+청렴하다 | thanh liêm | liêm khiết
+불가피하다 | bất khả tị | không thể tránh
+실효성 | thực hiệu tính | tính hiệu quả thực tế
+시의 | thời nghi | tính kịp thời
+긴밀하다 | khẩn mật | chặt chẽ
+거창하다 | cự sáng | to tát, hoành tráng
+한시적 | hạn thời đích | có thời hạn, tạm thời
+# Cụm từ và quán dụng ngữ
+법에 어긋나다 | pháp | trái pháp luật
+실시간 감시 | thực thời gian giám thị | giám sát thời gian thực
+찬반 투표 | tán phản đầu phiếu | bỏ phiếu thuận chống
+법망을 피하다 | pháp võng tị | lách luật
+제도를 도입하다 | chế độ đạo nhập | áp dụng chế độ mới
+도마 위에 오르다 |  | bị đem ra mổ xẻ
+칼을 빼 들다 |  | ra tay mạnh
+솜방망이 처벌 | xử phạt | phạt nhẹ cho có
+소 잃고 외양간 고치기 |  | mất bò mới lo làm chuồng
+눈 가리고 아웅 |  | che mắt thế gian
+= 85 | Khoa học nâng cao
+# Vật lý, hóa học
+물체 | vật thể | vật thể
+알갱이 |  | hạt nhỏ
+렌즈 |  | thấu kính, kính áp tròng
+자석 | từ thạch | nam châm
+주파수 | chu ba số | tần số
+오차 | ngộ sai | sai số
+불순물 | bất thuần vật | tạp chất
+수증기 | thủy chưng khí | hơi nước
+풍력 | phong lực | sức gió
+평면 | bình diện | mặt phẳng
+# Sinh học, vũ trụ
+효소 | diếu tố | men, enzym
+혈관 | huyết quản | mạch máu
+행성 | hành tinh | hành tinh
+광합성 | quang hợp thành | quang hợp
+천문대 | thiên văn đài | đài thiên văn
+인공위성 | nhân công vệ tinh | vệ tinh nhân tạo
+후각 | khứu giác | khứu giác
+촉각 | xúc giác | xúc giác
+표본 | tiêu bản | mẫu vật; mẫu khảo sát
+실험실 | thực nghiệm thất | phòng thí nghiệm
+# Động từ khoa học
+관측하다 | quan trắc | quan trắc
+식별하다 | thức biệt | nhận dạng
+유추하다 | loại suy | suy ra
+도출되다 | đạo xuất | được rút ra
+방출되다 | phóng xuất | được giải phóng ra
+빨아들이다 |  | hút vào
+채취하다 | thái thủ | lấy (mẫu), hái
+가속화되다 | gia tốc hóa | bị đẩy nhanh
+구현되다 | cụ hiện | được hiện thực hóa
+비례하다 | tỷ lệ | tỷ lệ thuận
+# Cụm từ và quán dụng ngữ
+만유인력 | vạn hữu dẫn lực | vạn vật hấp dẫn
+유전자 조작 | di truyền tử thao tác | biến đổi gen
+생명 공학 | sinh mệnh công học | công nghệ sinh học
+인공 심장 | nhân công tâm tạng | tim nhân tạo
+자율 주행 | tự luật tẩu hành | tự lái
+가설을 세우다 | giả thuyết | lập giả thuyết
+베일에 싸이다 |  | còn trong bí ẩn
+수수께끼를 풀다 |  | giải bí ẩn, câu đố
+새 장을 열다 | chương | mở ra trang mới
+오차 범위 | ngộ sai phạm vi | phạm vi sai số
+= 86 | Sinh vật và thiên nhiên nâng cao
+# Sinh vật
+돌고래 |  | cá heo
+원숭이 |  | con khỉ
+코끼리 |  | con voi
+기린 | kỳ lân | hươu cao cổ
+펭귄 |  | chim cánh cụt
+해파리 |  | con sứa
+텃새 |  | chim định cư
+곰팡이 |  | nấm mốc
+해초 | hải thảo | rong biển, tảo
+오동나무 | ngô đồng | cây ngô đồng
+# Hiện tượng
+겨울잠 |  | giấc ngủ đông
+남극 | nam cực | Nam Cực
+생장 | sinh trưởng | sinh trưởng
+독성 | độc tính | độc tính
+갈래 |  | nhánh, ngả
+몸통 |  | thân mình
+날갯짓 |  | vỗ cánh
+연안 | duyên ngạn | ven bờ
+염전 | diêm điền | ruộng muối
+강수량 | giáng thủy lượng | lượng mưa
+# Động từ, tính từ
+잡아먹다 |  | ăn thịt, bắt ăn
+사냥하다 |  | săn
+웅크리다 |  | co mình
+자라나다 |  | lớn lên
+떠다니다 |  | trôi nổi
+교란하다 | giảo loạn | làm rối loạn
+무해하다 | vô hại | vô hại
+척박하다 | tích bạc | cằn cỗi
+극심하다 | cực thậm | cực kỳ nghiêm trọng
+혹독하다 | khốc độc | khắc nghiệt
+# Cụm từ và quán dụng ngữ
+씨가 마르다 |  | tuyệt giống
+먹이 사슬 |  | chuỗi thức ăn
+천연 기념물 | thiên nhiên kỷ niệm vật | vật kỷ niệm thiên nhiên (được bảo hộ)
+보호색을 띠다 | bảo hộ sắc | có màu ngụy trang
+뿌리를 내리다 |  | bén rễ, ăn sâu
+꽃을 피우다 |  | nở hoa; phát triển rực rỡ
+가뭄에 콩 나듯 |  | hiếm hoi
+하룻강아지 범 무서운 줄 모른다 |  | điếc không sợ súng
+고래 싸움에 새우 등 터진다 |  | trâu bò húc nhau ruồi muỗi chết
+호랑이도 제 말 하면 온다 |  | nhắc tào tháo là tào tháo đến
+= 87 | Tâm lý và nội tâm
+# Nội tâm
+내면 | nội diện | nội tâm
+본성 | bản tính | bản tính
+정체성 | chính thể tính | bản sắc, cái tôi
+자긍심 | tự căng tâm | lòng tự hào
+공감대 | cộng cảm đới | điểm đồng cảm
+포만감 | bão mãn cảm | cảm giác no
+허기 | hư cơ | cơn đói
+갈증 | khát chứng | cơn khát
+방황 | bàng hoàng | lang thang, mất phương hướng
+경각심 | cảnh giác tâm | ý thức cảnh giác
+# Tính từ tâm trạng
+서글프다 |  | buồn tủi
+서먹하다 |  | gượng gạo, chưa thân
+무안하다 | vô nhan | ngượng, mất mặt
+죄송스럽다 | tội | áy náy, có lỗi
+절실하다 | thiết thực | bức thiết
+진솔하다 | chân suất | chân thành, thật lòng
+울적하다 | uất tịch | u uất, buồn
+잔인하다 | tàn nhẫn | tàn nhẫn
+상쾌하다 | sảng khoái | sảng khoái
+간사하다 | gian tà | gian xảo
+# Động từ
+자아내다 |  | gợi lên, khơi ra
+사로잡히다 |  | bị cuốn vào, bị xâm chiếm
+이끌리다 |  | bị thu hút
+빠져들다 |  | chìm đắm
+감수하다 | cam thụ | chấp nhận chịu
+표출하다 | biểu xuất | bộc lộ
+포용하다 | bao dung | bao dung
+동정하다 | đồng tình | thương cảm
+내뱉다 |  | nhổ ra; buột miệng
+등지다 |  | quay lưng lại với
+# Cụm từ và quán dụng ngữ
+마음을 다잡다 |  | lấy lại quyết tâm
+마음을 비우다 |  | buông bỏ, không kỳ vọng
+마음이 무겁다 |  | nặng lòng
+마음이 약하다 | nhược | mềm lòng
+속이 깊다 |  | sâu sắc, chín chắn
+속을 썩이다 |  | làm khổ tâm
+가슴에 와닿다 |  | chạm đến trái tim
+가슴에 못을 박다 |  | làm tổn thương sâu sắc
+이성을 잃다 | lý tính | mất lý trí
+마음에 걸리다 |  | áy náy trong lòng
+= 88 | Nghệ thuật và phê bình
+# Nghệ thuật
+미술가 | mỹ thuật gia | họa sĩ, nghệ sĩ mỹ thuật
+음악인 | âm nhạc nhân | người làm nhạc
+소리꾼 |  | nghệ nhân hát pansori
+오케스트라 |  | dàn nhạc giao hưởng
+판화 | bản họa | tranh khắc in
+원곡 | nguyên khúc | bản nhạc gốc
+배역 | phối dịch | vai diễn
+주역 | chủ dịch | vai chính, nhân vật chủ chốt
+단편 | đoản thiên | truyện ngắn
+작가상 | tác gia thưởng | giải nhà văn
+# Đánh giá tác phẩm
+생동감 | sinh động cảm | sự sống động
+색감 | sắc cảm | cảm giác màu sắc
+절정 | tuyệt đỉnh | cao trào, đỉnh điểm
+흠집 | khiếm | vết xước, tì vết
+쾌거 | khoái cử | thành tích vang dội
+감각적 | cảm giác đích | tinh tế, giàu cảm quan
+절묘하다 | tuyệt diệu | tuyệt diệu
+강렬하다 | cường liệt | mạnh mẽ, rực rỡ
+난해하다 | nan giải | khó hiểu
+경이롭다 | kinh dị | kỳ diệu, đáng kinh ngạc
+# Hành động
+편곡하다 | biên khúc | phối khí, cải biên nhạc
+담아내다 |  | thể hiện, chứa đựng
+풀어내다 |  | diễn giải, tháo gỡ
+암시하다 | ám thị | ám chỉ
+전개되다 | triển khai | được triển khai, diễn tiến
+비평하다 | phê bình | phê bình
+옹호하다 | ủng hộ | bênh vực
+대변하다 | đại biện | nói thay, đại diện
+지칭하다 | chỉ xưng | gọi, chỉ
+극찬하다 | cực tán | khen hết lời
+# Cụm từ và quán dụng ngữ
+막을 내리다 | mạc | hạ màn, kết thúc
+막이 오르다 | mạc | mở màn
+눈을 떼지 못하다 |  | không rời mắt
+찬사를 받다 | tán từ | được ca ngợi
+혼을 담다 | hồn | đặt cả tâm hồn vào
+막바지에 이르다 |  | đến giai đoạn cuối
+재능을 살리다 | tài năng | phát huy tài năng
+한 획을 긋다 | hoạch | tạo dấu mốc
+진가를 발휘하다 | chân giá phát huy | thể hiện giá trị thật
+박수갈채를 받다 | phách thủ hát thái | được vỗ tay tán thưởng
+= 89 | Văn hóa, tín ngưỡng, lịch sử nâng cao
+# Lịch sử
+왕비 | vương phi | hoàng hậu
+여왕 | nữ vương | nữ hoàng
+부대 | bộ đội | đơn vị quân đội
+군중 | quần chúng | đám đông
+활자 | hoạt tự | chữ in
+은화 | ngân hóa | đồng bạc
+흉년 | hung niên | năm mất mùa
+생활상 | sinh hoạt tướng | diện mạo đời sống
+자손 | tử tôn | con cháu
+도읍 | đô ấp | kinh đô
+# Văn hóa, tín ngưỡng
+의례 | nghi lễ | nghi lễ
+예법 | lễ pháp | phép tắc lễ nghi
+성경 | thánh kinh | Kinh Thánh
+속설 | tục thuyết | lời đồn dân gian
+미신 | mê tín | mê tín
+동상 | đồng tượng | tượng đồng
+보금자리 |  | tổ ấm
+무명 | vô danh | vô danh; vải bông
+세계관 | thế giới quan | thế giới quan
+이념 | lý niệm | ý thức hệ, lý tưởng
+# Động từ, tính từ
+허물다 |  | phá dỡ
+허름하다 |  | cũ nát, xập xệ
+볼품없다 |  | tầm thường, xấu xí
+한산하다 | nhàn tản | vắng vẻ
+화사하다 | hoa xa | tươi tắn, rực rỡ
+번화하다 | phồn hoa | sầm uất
+휩쓸리다 |  | bị cuốn theo
+패배하다 | bại bắc | thất bại, thua
+내걸다 |  | treo ra; đưa ra
+기리다 |  | tưởng nhớ, tôn vinh
+# Cụm từ và quán dụng ngữ
+제사를 지내다 | tế tự | cúng giỗ
+복을 빌다 | phúc | cầu phúc
+세배를 드리다 | tuế bái | lạy mừng năm mới
+전통을 이어가다 | truyền thống | tiếp nối truyền thống
+나라를 세우다 |  | dựng nước
+목숨을 바치다 |  | hiến dâng mạng sống
+미신을 믿다 | mê tín | tin dị đoan
+세월이 흐르다 | tuế nguyệt | năm tháng trôi
+대대로 내려오다 | đại đại | truyền đời
+로마에 가면 로마법을 따르라 | pháp | nhập gia tùy tục
+= 90 | Y học và sức khỏe nâng cao
+# Bệnh và chữa bệnh
+피부병 | bì phu bệnh | bệnh ngoài da
+당뇨병 | đường niệu bệnh | bệnh tiểu đường
+증후군 | chứng hậu quần | hội chứng
+포도당 | bồ đào đường | đường glu-cô
+세척 | tẩy địch | rửa, làm sạch
+소변 | tiểu tiện | nước tiểu
+붕대 | băng đới | băng gạc
+약초 | dược thảo | cây thuốc
+항균 | kháng khuẩn | kháng khuẩn
+체형 | thể hình | vóc dáng
+# Tình trạng
+치명적 | trí mệnh đích | chí mạng
+선천적 | tiên thiên đích | bẩm sinh
+취약하다 | thúy nhược | dễ bị tổn thương, yếu
+열악하다 | liệt ác | tồi tàn, tệ
+멍하니 |  | thẫn thờ
+과하다 | quá | quá mức
+위독하다 | nguy đốc | nguy kịch
+호전되다 | hảo chuyển | chuyển biến tốt
+창백하다 | thương bạch | tái nhợt
+소생하다 | tô sinh | hồi sinh
+# Cơ thể và sinh hoạt
+미용 | mỹ dung | làm đẹp
+손등 |  | mu bàn tay
+정강이 |  | ống chân
+눈가 |  | quanh mắt
+수축시키다 | thu súc | làm co lại
+구부리다 |  | gập, uốn cong
+경련 | kinh luyên | chuột rút, co giật
+곪다 |  | mưng mủ
+베이다 |  | bị cứa, đứt
+토하다 | thổ | nôn
+# Cụm từ và quán dụng ngữ
+심폐 소생술 | tâm phế tô sinh thuật | hồi sức tim phổi
+응급 상황 | ứng cấp trạng huống | tình huống khẩn cấp
+맥이 풀리다 | mạch | bủn rủn, rã rời
+코를 골다 |  | ngáy
+수술을 받다 | thủ thuật | được phẫu thuật
+몸살이 나다 |  | ốm vì kiệt sức
+병을 고치다 | bệnh | chữa khỏi bệnh
+증상이 나타나다 | chứng trạng | triệu chứng xuất hiện
+건강을 해치다 | kiện khang hại | hại sức khỏe
+병 주고 약 주기 | bệnh dược | vừa đấm vừa xoa
+= 91 | Xã hội hiện đại
+# Hiện tượng
+속도전 | tốc độ chiến | cuộc chạy đua tốc độ
+귀농 | quy nông | về quê làm nông
+정보화 | tình báo hóa | tin học hóa
+지구촌 | địa cầu thôn | ngôi làng toàn cầu
+범죄율 | phạm tội suất | tỷ lệ tội phạm
+획일성 | hoạch nhất tính | tính rập khuôn
+실태 | thực thái | thực trạng
+실상 | thực trạng | tình hình thực
+이면 | lý diện | mặt trái, mặt sau
+위상 | vị tướng | vị thế
+# Con người, tổ chức
+애호가 | ái hảo gia | người hâm mộ, người chơi
+사업체 | sự nghiệp thể | cơ sở kinh doanh
+제조사 | chế tạo xã | hãng sản xuất
+업종 | nghiệp chủng | ngành nghề
+개개인 | cá cá nhân | từng cá nhân
+사외 | xã ngoại | ngoài công ty
+현역 | hiện dịch | đang tại ngũ, đang hành nghề
+연대 | liên đới | sự đoàn kết; niên đại
+선택권 | tuyển trạch quyền | quyền lựa chọn
+업자 | nghiệp giả | người kinh doanh, nhà thầu
+# Diễn biến
+잦아지다 |  | thường xuyên hơn
+가중되다 | gia trọng | nặng thêm
+직면하다 | trực diện | đối mặt
+기인하다 | khởi nhân | bắt nguồn từ
+치우치다 |  | nghiêng về, thiên lệch
+지양하다 | chỉ dương | tránh, hạn chế
+배제하다 | bài trừ | loại trừ
+도태되다 | đào thải | bị đào thải
+만연하다 | mạn diên | lan tràn
+밀집하다 | mật tập | tập trung dày đặc
+# Cụm từ và quán dụng ngữ
+핵가족화 | hạch gia tộc hóa | xu hướng gia đình hạt nhân
+사회적 약자 | xã hội nhược giả | người yếu thế
+고독사 | cô độc tử | chết trong cô độc
+빈부 격차 | bần phú cách sai | khoảng cách giàu nghèo
+삶의 만족도 | mãn túc độ | mức hài lòng về cuộc sống
+문제를 떠안다 | vấn đề | gánh lấy vấn đề
+사각지대에 놓이다 | tử giác địa đới | rơi vào vùng bị bỏ sót
+설 자리를 잃다 |  | mất chỗ đứng
+열띤 토론 | nhiệt thảo luận | tranh luận sôi nổi
+강 건너 불구경 |  | bàng quan đứng nhìn
+= 92 | Hành động nâng cao
+# Tác động
+끌어당기다 |  | kéo lại gần
+끌어내다 |  | kéo ra, khơi ra
+떠밀다 |  | đẩy, xô
+뿌리치다 |  | gạt ra, từ chối
+가로막다 |  | chắn ngang
+넘어뜨리다 |  | làm ngã
+붙들다 |  | níu, giữ
+달려들다 |  | lao vào
+메우다 |  | lấp
+휘두르다 |  | vung
+# Sắp đặt
+늘어놓다 |  | bày la liệt; kể lể
+늘어서다 |  | xếp thành hàng dài
+놓아두다 |  | để yên, đặt đó
+내려놓다 |  | đặt xuống
+잡아당기다 |  | kéo, giật
+처박다 |  | nhét bừa, vùi
+손질하다 |  | sửa sang, sơ chế
+부착하다 | phụ trước | gắn, dán
+맞잡다 |  | nắm tay nhau, chung tay
+흘려보내다 |  | để trôi qua
+# Nhìn, lộ, biến
+올려다보다 |  | ngước nhìn
+훑어보다 |  | lướt nhìn qua
+주시하다 | chú thị | theo dõi chăm chú
+스치다 |  | lướt qua
+타오르다 |  | bùng cháy
+흘러내리다 |  | chảy xuống, tuột xuống
+몰려오다 |  | kéo đến
+잘리다 |  | bị cắt; bị đuổi việc
+탈출하다 | thoát xuất | thoát ra, tẩu thoát
+침입하다 | xâm nhập | xâm nhập
+# Cụm từ và quán dụng ngữ
+소매를 걷어붙이다 |  | xắn tay áo làm
+팔을 걷고 나서다 |  | xắn tay vào làm
+발뺌을 하다 |  | chối bay, thoái thác
+몸을 사리다 |  | giữ mình, né tránh
+어깨를 나란히 하다 |  | sánh vai
+한 발 물러서다 |  | lùi một bước, nhượng bộ
+손이 발이 되도록 빌다 |  | van xin hết lời
+팔짱을 끼다 |  | khoanh tay; khoác tay
+무릎을 꿇다 |  | quỳ gối
+엎친 데 덮친 격 | cách | họa vô đơn chí
+= 93 | Từ mô tả nâng cao
+# Tính từ
+세밀하다 | tế mật | tỉ mỉ, chi tiết
+정밀하다 | tinh mật | chính xác, tinh vi
+광범위하다 | quảng phạm vi | trên phạm vi rộng
+탄탄하다 |  | chắc chắn, vững
+순조롭다 | thuận điều | suôn sẻ
+잔잔하다 |  | êm ả, phẳng lặng
+따스하다 |  | ấm áp
+분주하다 | bôn tẩu | tất bật
+소원하다 | sơ viễn | xa cách
+아득하다 |  | xa xăm, mờ mịt
+# Tính chất
+인위적 | nhân vi đích | nhân tạo, gượng ép
+맹목적 | manh mục đích | mù quáng
+이례적 | dị lệ đích | hiếm thấy, khác thường
+윤리적 | luân lý đích | thuộc đạo đức
+점진적 | tiệm tiến đích | từ từ, từng bước
+유동적 | lưu động đích | linh động, chưa cố định
+지배적 | chi phối đích | chiếm ưu thế
+잠재적 | tiềm tại đích | tiềm ẩn
+악의적 | ác ý đích | ác ý
+궁극적 | cùng cực đích | cuối cùng, tối hậu
+# Trạng từ
+얼떨결에 |  | trong lúc luống cuống
+샅샅이 |  | lùng khắp, kỹ từng chỗ
+말끔히 |  | sạch sẽ, tinh tươm
+감쪽같이 |  | không để lại dấu vết
+구석구석 |  | mọi ngóc ngách
+삽시간에 | thời gian | trong chớp mắt
+단번에 | đơn phiên | một lần là xong, ngay lập tức
+즉각 | tức khắc | ngay lập tức
+자칫 |  | suýt, lỡ ra
+애초 | sơ | ban đầu, ngay từ đầu
+# Cụm từ và quán dụng ngữ
+예외 없이 | lệ ngoại | không ngoại lệ
+끝이 없다 |  | không có điểm dừng
+흔적도 없이 | ngân tích | không dấu vết
+손색이 없다 | tốn sắc | không hề thua kém
+이루 말할 수 없다 |  | không sao tả xiết
+더할 나위 없다 |  | không gì bằng
+둘째가라면 서럽다 |  | thuộc hàng nhất nhì
+불 보듯 뻔하다 |  | rõ như ban ngày
+코앞에 닥치다 |  | sát ngay trước mắt
+빙산의 일각 | băng sơn nhất giác | phần nổi của tảng băng
+= 94 | Tranh luận và lập luận
+# Danh từ
+관행 | quán hành | lệ thường, thông lệ
+맹신 | manh tín | tin mù quáng
+반목 | phản mục | bất hòa
+동조 | đồng điệu | đồng tình, hùa theo
+근원 | căn nguyên | căn nguyên
+실체 | thực thể | bản chất thật
+성패 | thành bại | thành bại
+사태 | sự thái | tình hình, sự việc
+일례 | nhất lệ | một ví dụ
+일각 | nhất giác | một bộ phận (dư luận)
+# Động từ lập luận
+거론되다 | cử luận | được nhắc đến, bàn đến
+대두되다 | đài đầu | nổi lên (vấn đề)
+항변하다 | kháng biện | cãi lại, biện bạch
+질타하다 | sất sá | quở trách nặng
+논하다 | luận | bàn luận
+단언하다 | đoán ngôn | khẳng định chắc nịch
+피력하다 | phi lịch | bày tỏ (ý kiến)
+시사하다 | thị sa | gợi ý, ám chỉ
+치부하다 | trí bạ | xem như, cho là
+논박하다 | luận bác | bác bỏ bằng lý lẽ
+# Trạng thái lập luận
+타당하다 | thỏa đáng | hợp lý, thỏa đáng
+모호하다 | mô hồ | mơ hồ, không rõ
+명백하다 | minh bạch | rõ ràng, hiển nhiên
+무색하다 | vô sắc | lu mờ, mất ý nghĩa
+합당하다 | hợp đáng | xứng đáng, thích đáng
+터무니없다 |  | vô lý, vô căn cứ
+석연치 않다 | thích nhiên | chưa thỏa đáng, khó hiểu
+엄연히 | nghiêm nhiên | rành rành, rõ ràng
+필히 | tất | nhất thiết phải
+딱히 |  | nhất thiết, hẳn là
+# Cụm từ và quán dụng ngữ
+말뚝을 박다 |  | đóng cọc; chốt chắc chỗ
+이의를 제기하다 | dị nghị đề khởi | đưa ra ý kiến phản đối
+쐐기를 박다 |  | chốt hạ, đóng đinh
+꼬리를 물다 |  | nối tiếp không dứt
+꼬투리를 잡다 |  | bắt bẻ
+말꼬리를 잡다 |  | bắt bẻ lời nói
+정곡을 찌르다 | chính cốc | nói trúng tim đen
+입에 담다 |  | nói ra miệng
+동전의 양면 | đồng tiền lưỡng diện | hai mặt của đồng xu
+아니 땐 굴뚝에 연기 나랴 |  | không có lửa sao có khói
+= 95 | Đời sống và lao động nâng cao
+# Danh từ
+고충 | khổ trung | nỗi khổ, khó khăn
+근무지 | cần vụ địa | nơi công tác
+복귀 | phục quy | trở lại
+성과급 | thành quả cấp | thưởng theo thành tích
+작정 | tác định | dự định
+지장 | chi chướng | trở ngại
+처우 | xử ngộ | đãi ngộ
+적임자 | thích nhiệm giả | người thích hợp
+성취도 | thành tựu độ | mức độ đạt được
+근무제 | cần vụ chế | chế độ làm việc
+# Động từ
+자청하다 | tự thỉnh | tự nguyện xin làm
+이행하다 | lý hành | thực hiện (cam kết)
+감축하다 | giảm súc | cắt giảm
+충당하다 | sung đương | bù đắp, trang trải
+떠맡다 |  | đảm nhận, gánh
+꾀하다 |  | mưu tính, tìm cách
+선별하다 | tuyển biệt | chọn lọc
+발탁하다 | bạt trạc | cất nhắc
+재촉하다 | tài xúc | giục
+완료되다 | hoàn liễu | được hoàn tất
+# Tính từ, trạng từ
+고되다 |  | nặng nhọc
+버겁다 |  | quá sức
+능숙하다 | năng thục | thành thạo
+고단하다 |  | mệt nhọc
+미숙하다 | vị thục | chưa thạo, non nớt
+깍듯하다 |  | lễ phép, chu đáo
+여의치 않다 | như ý | không được như ý
+도통 | đô thông | hoàn toàn (không)
+틈틈이 |  | tranh thủ lúc rảnh
+하루빨리 |  | sớm ngày nào hay ngày ấy
+# Cụm từ và quán dụng ngữ
+차질이 생기다 | sa điệt | bị trục trặc
+손에 익다 |  | quen tay
+진땀을 빼다 | tân | toát mồ hôi, vất vả
+발등에 불이 떨어지다 |  | nước đến chân
+일에 치이다 |  | ngập đầu trong việc
+밥 먹듯이 하다 |  | làm như cơm bữa
+한숨을 돌리다 |  | thở phào, nghỉ một chút
+급한 불을 끄다 | cấp | giải quyết việc khẩn trước
+사표를 내다 | từ biểu | nộp đơn thôi việc
+열 번 찍어 안 넘어가는 나무 없다 |  | có công mài sắt có ngày nên kim
+= 96 | Quan hệ và ứng xử nâng cao
+# Danh từ
+친분 | thân phận | quan hệ thân quen
+면모 | diện mạo | dáng vẻ, khía cạnh
+기색 | khí sắc | vẻ mặt, dấu hiệu
+덩치 |  | vóc người
+처신 | xử thân | cách cư xử
+험담 | hiểm đàm | nói xấu
+선입견 | tiên nhập kiến | thành kiến
+다름 |  | sự khác biệt
+인품 | nhân phẩm | nhân phẩm
+뒷이야기 |  | chuyện hậu trường
+# Động từ
+우러러보다 |  | ngước nhìn, kính trọng
+두둔하다 | đẩu đốn | bênh vực
+따돌리다 |  | tẩy chay, cho ra rìa
+헐뜯다 |  | gièm pha
+얕보다 |  | coi thường
+떠받들다 |  | tôn sùng, nâng niu
+헤아리다 |  | thấu hiểu; đếm
+타이르다 |  | khuyên bảo nhẹ nhàng
+나무라다 |  | trách mắng
+북돋우다 |  | cổ vũ, khích lệ
+# Tính từ
+너그럽다 |  | rộng lượng
+까칠하다 |  | khó gần, xù xì
+다정하다 | đa tình | trìu mến, thân thiết
+무뚝뚝하다 |  | cộc lốc, lạnh nhạt
+정중하다 | trịnh trọng | lịch sự, trịnh trọng
+무례하다 | vô lễ | vô lễ
+살갑다 |  | niềm nở, tình cảm
+각별하다 | các biệt | đặc biệt thân thiết
+옹졸하다 | ủng chuyết | hẹp hòi
+듬직하다 |  | đáng tin cậy
+# Cụm từ và quán dụng ngữ
+비위를 맞추다 | tỳ vị | lựa ý, chiều lòng
+체면을 차리다 | thể diện | giữ thể diện
+코가 납작해지다 |  | bẽ mặt, xẹp lép
+정을 떼다 | tình | dứt tình
+눈 밖에 나다 |  | bị mất lòng, thất sủng
+거리를 두다 | cự ly | giữ khoảng cách
+금이 가는 사이 |  | quan hệ rạn nứt
+허물이 없다 |  | thân thiết không khách sáo
+팔이 안으로 굽다 |  | bênh người nhà
+열 길 물속은 알아도 한 길 사람 속은 모른다 |  | dò sông dò biển dễ dò lòng người
+= 97 | Truyền tin và thông tin nâng cao
+# Danh từ
+수화기 | thụ thoại khí | ống nghe
+문구 | văn cú | câu chữ
+조회 | chiếu hội | tra cứu
+저작물 | trước tác vật | tác phẩm (có bản quyền)
+개요 | khái yếu | dàn ý, tóm lược
+부록 | phụ lục | phụ lục, quà kèm
+발췌 | bạt tụy | trích đoạn
+원본 | nguyên bản | bản gốc
+특종 | đặc chủng | tin độc quyền
+사설 | xã thuyết | bài xã luận
+# Động từ
+송출하다 | tống xuất | phát sóng
+열람하다 | duyệt lãm | xem, đọc (tài liệu)
+게재하다 | yết tải | đăng (báo)
+제보하다 | đề báo | cung cấp tin
+왜곡하다 | oai khúc | bóp méo
+유포하다 | lưu bố | tung, phát tán
+은폐하다 | ẩn tế | che giấu
+폭로하다 | bộc lộ | vạch trần
+정정하다 | đính chính | đính chính
+수신하다 | thụ tín | nhận (tin, sóng)
+# Tính chất thông tin
+허위 | hư ngụy | giả, sai sự thật
+자극적 | thích kích đích | kích thích, giật gân
+무분별하다 | vô phân biệt | bừa bãi, thiếu suy xét
+편향되다 | thiên hướng | thiên lệch
+진부하다 | trần hủ | sáo mòn
+단편적 | đoạn phiến đích | rời rạc, phiến diện
+간결하다 | giản khiết | ngắn gọn
+장황하다 | trương hoàng | dài dòng
+익명 | nặc danh | ẩn danh
+은밀하다 | ẩn mật | kín đáo, bí mật
+# Cụm từ và quán dụng ngữ
+가짜 뉴스 |  | tin giả
+언론의 자유 | ngôn luận tự do | tự do báo chí
+도배를 하다 | đồ bội | dán giấy tường; tràn ngập
+파문이 일다 | ba văn | gây xôn xao
+이목을 끌다 | nhĩ mục | thu hút sự chú ý
+베일을 벗다 |  | hé lộ
+소문이 돌다 | sở văn | có tin đồn
+세상을 떠들썩하게 하다 |  | gây chấn động
+고개를 갸우뚱하다 |  | nghiêng đầu nghi hoặc
+백문이 불여일견 | bách văn bất như nhất kiến | trăm nghe không bằng một thấy
+= 98 | Triết lý và cuộc đời
+# Danh từ
+여정 | lữ trình | hành trình
+이치 | lý trí | lẽ, đạo lý
+섭리 | nhiếp lý | quy luật (của tự nhiên)
+허상 | hư tượng | ảo ảnh
+집착 | chấp trước | sự cố chấp, bám víu
+연륜 | niên luân | bề dày kinh nghiệm
+역경 | nghịch cảnh | nghịch cảnh
+시련 | thí luyện | thử thách
+번뇌 | phiền não | phiền não
+회한 | hối hận | nỗi ân hận
+# Động từ
+깨우치다 |  | thức tỉnh, vỡ lẽ
+성찰하다 | tỉnh sát | tự xem xét bản thân
+거스르다 |  | đi ngược lại
+좇다 |  | theo đuổi
+초월하다 | siêu việt | vượt qua, siêu việt
+연연하다 | luyến luyến | vương vấn, quá để tâm
+안주하다 | an trú | an phận
+되새기다 |  | nghiền ngẫm lại
+도약하다 | khiêu dược | nhảy vọt, vươn lên
+짊어지다 |  | gánh vác
+# Tính từ
+덧없다 |  | phù du, chóng tàn
+고귀하다 | cao quý | cao quý
+숭고하다 | sùng cao | cao cả
+부질없다 |  | vô ích, vô nghĩa
+무상하다 | vô thường | vô thường; miễn phí
+초라하다 |  | tồi tàn, đáng thương
+절박하다 | thiết bách | cấp bách
+거룩하다 |  | thiêng liêng
+영원하다 | vĩnh viễn | vĩnh cửu
+허무하다 | hư vô | hư vô, hụt hẫng
+# Cụm từ và quán dụng ngữ
+삶의 지혜 | trí tuệ | trí tuệ cuộc sống
+눈앞이 캄캄하다 |  | tối sầm trước mắt
+산전수전을 겪다 | sơn chiến thủy chiến | trải đủ sóng gió
+전화위복이 되다 | chuyển họa vi phúc | trong cái rủi có cái may
+첫 단추를 끼우다 |  | bước khởi đầu
+미운 정 고운 정이 들다 | tình | gắn bó cả yêu lẫn ghét
+빈손으로 왔다가 빈손으로 가다 |  | đến tay không, đi tay không
+쥐구멍에도 볕 들 날 있다 |  | hết cơn bĩ cực đến hồi thái lai
+비 온 뒤에 땅이 굳어진다 |  | sau mưa đất cứng hơn, qua khó khăn càng vững
+뿌린 대로 거둔다 |  | gieo gì gặt nấy
+= 99 | Từ Hán Hàn khó trong đề
+# Danh từ
+주체 | chủ thể | chủ thể
+기밀 | cơ mật | bí mật (quan trọng)
+개선책 | cải thiện sách | biện pháp cải thiện
+본선 | bản tuyển | vòng chung kết
+심층 | thâm tầng | chuyên sâu
+세부 | tế bộ | chi tiết
+중요도 | trọng yếu độ | mức quan trọng
+축산 | súc sản | chăn nuôi
+어업 | ngư nghiệp | ngư nghiệp
+산물 | sản vật | sản phẩm, kết quả
+# Động từ
+관여하다 | quan dự | can dự
+저항하다 | để kháng | chống lại
+제고하다 | đề cao | nâng cao (hiệu quả)
+자초하다 | tự chiêu | tự chuốc lấy
+수반하다 | tùy bạn | kéo theo
+함양하다 | hàm dưỡng | bồi dưỡng
+상충하다 | tương xung | mâu thuẫn, xung khắc
+지향하다 | chí hướng | hướng tới
+종용하다 | túng dũng | thúc ép, khuyên bảo
+타개하다 | đả khai | tháo gỡ (khó khăn)
+# Tính từ
+긴박하다 | khẩn bách | gấp rút, căng thẳng
+부실하다 | bất thực | kém chất lượng, sơ sài
+미비하다 | vị bị | chưa hoàn bị
+방만하다 | phóng mạn | buông thả, lỏng lẻo
+괄목할 만하다 | quát mục | đáng kinh ngạc (tiến bộ)
+희박하다 | hy bạc | loãng, rất thấp (khả năng)
+파격적 | phá cách đích | phá cách
+고질적 | cố tật đích | kinh niên, thâm căn
+면밀하다 | miên mật | kỹ lưỡng
+천문학적 | thiên văn học đích | khổng lồ, con số thiên văn
+# Cụm từ và quán dụng ngữ
+갑론을박을 벌이다 | giáp luận ất bác | tranh cãi qua lại
+일석이조의 효과 | nhất thạch nhị điểu hiệu quả | hiệu quả một công đôi việc
+작심삼일로 끝나다 | tác tâm tam nhật | quyết tâm được ba bữa
+자업자득이다 | tự nghiệp tự đắc | tự làm tự chịu
+유비무환의 자세 | hữu bị vô hoạn | tinh thần phòng bị trước
+우여곡절을 겪다 | vu dư khúc chiết | trải qua nhiều trắc trở
+동분서주하다 | đông bôn tây tẩu | chạy ngược chạy xuôi
+설상가상으로 | tuyết thượng gia sương | đã khó lại càng khó
+대기만성형 | đại khí vãn thành hình | người thành công muộn
+시행착오를 거치다 | thí hành thác ngộ | trải qua thử và sai
+= 100 | Tổng kết và khích lệ
+# Kết thúc và thành quả
+금자탑 | kim tự tháp | thành tựu để đời
+자질 | tư chất | tư chất
+공로 | công lao | công lao
+초석 | sở thạch | nền móng
+영예 | vinh dự | vinh dự
+성숙 | thành thục | sự trưởng thành
+포부 | bão phụ | hoài bão
+사명감 | sứ mệnh cảm | tinh thần sứ mệnh
+끈기 |  | sự kiên trì
+밑거름 |  | nền tảng, phân bón lót
+# Động từ
+매듭짓다 |  | kết thúc, giải quyết xong
+일구다 |  | khai khẩn, gây dựng
+쟁취하다 | tranh thủ | giành lấy
+거듭나다 |  | tái sinh, đổi mới
+도맡다 |  | đảm nhận hết
+아우르다 |  | bao quát, gộp lại
+헌신하다 | hiến thân | cống hiến, tận tụy
+고취하다 | cổ xúy | khơi dậy, cổ vũ
+갈고닦다 |  | mài giũa
+정진하다 | tinh tiến | chuyên tâm tiến tới
+# Tính từ, trạng từ
+벅차다 |  | quá sức; dâng trào
+눈물겹다 |  | cảm động rơi nước mắt
+값지다 |  | quý giá
+굳건하다 |  | vững vàng
+끈질기다 |  | bền bỉ, dai dẳng
+기특하다 | kỳ đặc | ngoan, đáng khen
+남다르다 |  | khác người, đặc biệt
+한결같이 |  | trước sau như một
+기어이 | kỳ | bằng được
+꿋꿋이 |  | kiên cường
+# Cụm từ và quán dụng ngữ
+유종의 미를 거두다 | hữu chung mỹ | kết thúc tốt đẹp
+결실을 맺다 | kết thực | đơm hoa kết trái
+날개를 펴다 |  | tung cánh
+한계를 뛰어넘다 | hạn giới | vượt qua giới hạn
+첫 삽을 뜨다 |  | khởi công, bắt đầu
+어깨가 무겁다 |  | gánh nặng trách nhiệm
+희망의 끈을 놓지 않다 | hy vọng | không buông hy vọng
+우물을 파도 한 우물을 파라 |  | làm gì cũng phải chuyên tâm một việc
+낙숫물이 댓돌을 뚫는다 | lạc thủy | nước chảy đá mòn
+공든 탑이 무너지랴 | công tháp | công sức bỏ ra không uổng
 `;
 // tên cũ của từ → tên trong sách, để giữ tiến độ của học sinh
 window.TDOI="확인=확인하다 부탁=부탁하다 검토=검토하다 신청=신청하다 지원=지원하다 집중=집중하다 정리=정리하다 편안=편안하다 환기=환기하다 참여=참여하다 진행=진행하다 구매=구매하다 방문=방문하다 고생=고생하다 점검=점검하다 작성=작성하다 특이=특이하다 수리=수리하다 보고=보고하다 출력=출력하다 활용=활용하다 반복=반복하다 저렴=저렴하다 의식=의식하다 잘못하다=잘못 조심=조심하다 가입=가입하다 거절=거절하다 반납=반납하다 표현=표현하다 발견=발견하다 무리=무리하다 화려=화려하다 출연=출연하다 보충=보충하다 문의=문의하다 선택=선택하다 운영=운영하다 유지=유지하다 실시=실시하다 관람=관람하다 소중=소중하다 참가=참가하다 개최=개최하다 처리=처리하다 파악=파악하다 설치=설치하다 심각=심각하다 적응=적응하다 게시=게시하다 신선=신선하다 생생=생생하다 민감=민감하다 도달=도달하다 수선=수선하다 풍부=풍부하다 단련=단련하다 용감=용감하다 선명=선명하다 시급=시급히 평범=평범하다 적절=적절하다 상당=상당하다 독특=독특하다 활발=활발하다 숙성=숙성되다 분해=분해되다 유용=유용하다 단절=단절되다 어색=어색하다 직결=직결되다 억울=억울하다 담담=담담하다 허탈=허탈하다 자세=자세하다 민망=민망하다 창피=창피하다 오락가락=오락가락하다 가동=가동하다 원활=원활하다 소모=소모하다 되풀이하다=되풀이 과시=과시하다 건조=건조하다 조리=조리하다 적합=적합하다 유도=유도하다 기여=기여하다 방지=방지하다 담당=담당하다 제시=제시하다 분석=분석하다 반박=반박하다 비판=비판하다 촉구=촉구하다 염려=염려하다 제기=제기하다 설득=설득하다 강조=강조하다 청결=청결하다 접촉=접촉하다 동일=동일하다 섭취=섭취하다 분류=분류하다 수정=수정하다 계승=계승하다 전수=전수하다 편찬=편찬하다 당부=당부하다 공정=공정하다 극복=극복하다 의지=의지하다 연출=연출하다 상징=상징하다 부합=부합하다 대체=대체하다 입증=입증되다 초래=초래하다 부각=부각되다 건립=건립하다 부당=부당하다 유리=유리하다 탁월=탁월하다 친숙=친숙하다 유의=유의하다 유래=유래되다 미흡=미흡하다 밀접=밀접하다 분비=분비되다 주저=주저하다 진정=진정하다 접근=접근하다 명심=명심하다 단정=단정하다 막대=막대하다 운반=운반하다 데뷔하다=데뷔 명확=명확하다 동원=동원하다 우울=우울하다 지대=지대하다 엄격=엄격하다 무한=무한하다 미미=미미하다 충실=충실하다 추정=추정하다 건전하다=건전 보전=보전하다 토로=토로하다 임박=임박하다 소소=소소하다 소홀=소홀하다 잠잠=잠잠하다 애매=애매하다 치밀=치밀하다";
