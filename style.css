@@ -289,3 +289,11 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 .bkf{align-items:flex-start}.bkf>div{max-height:34vh;overflow:auto}.bkf p{margin:6px 0 0}
 .bkg summary strong [lang=ko]{color:inherit;display:inline}.bls a.bl{text-decoration:none}.bls .bl i .ci{width:26px;height:26px}
 .bk1 h1+p{margin:0 0 16px}@media(max-width:700px){.l-hc .bkd{max-height:32vh}}.bk1 .hoc1{margin:4px 0 6px}.bkk{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:22px}
+/* thao tác nút: thanh mục bám trên đầu, lên đầu trang, câu tiếp, chọn là chấm */
+.tt{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:env(safe-area-inset-top,0)}.gp,.unit,.mm,[id^="np-"],[id^="mb-"],[id^="m-"]{scroll-margin-top:62px}
+#len{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:6;width:52px;height:52px;border-radius:50%;border:2px solid var(--line);border-bottom-width:4px;background:var(--bg);color:var(--link);display:grid;place-items:center;cursor:pointer}#len[hidden]{display:none}@media(max-width:700px){#len{bottom:calc(92px + env(safe-area-inset-bottom,0px));right:12px}}
+.lch{flex:1;text-align:center;color:var(--mute);font-size:15px;line-height:1.35;font-weight:600}@media(max-width:700px){.fb:not(.ok):not(.no) .fi{align-items:center}.fi>.b.sk:has(+.lch){flex:none;min-width:118px}}
+.pr.kho{border-bottom-width:2px;padding-block:12px}.pr.kho .ci{filter:grayscale(1);opacity:.55}.pr.kho b{color:var(--mute);font-size:16.5px}
+.bkr{flex-direction:column;gap:0;min-width:74px;padding:5px 10px}.bkr small{font-size:13px;font-weight:700;color:var(--mute)}
+.bkk{display:grid;grid-template-columns:1fr 1fr}.bkk .b{padding-inline:10px;font-size:15px}
+@media(max-width:820px){.xbar .xw>.b{display:inline-flex;min-height:44px;padding:6px 12px;margin-left:auto;white-space:nowrap}.xbar .xw>.b.p{background:var(--bg);color:var(--link);border:2px solid var(--line);border-bottom-width:4px;box-shadow:none;text-shadow:none;font-size:15px}.du .xbar .xw>.b{display:none}.xbar .pills{margin-left:0}}@media(max-width:560px){.xbar .pills{display:none}.xbar h1{flex:1}}
