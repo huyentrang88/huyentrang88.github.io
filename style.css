@@ -300,3 +300,7 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 /* hình nút nảy nhẹ khi bấm */
 @media(prefers-reduced-motion:no-preference){#nav a:active .ci,.onut:active .ci,.hh:active .ci,.pr:active .ci{transform:scale(.86)}.ci{transition:transform .16s cubic-bezier(.3,1.8,.6,1)}}
 .nd>button svg{width:38px;height:38px}.hh .ci{width:56px;height:56px}.pr .ci{width:46px;height:46px}.onut .ci{width:38px;height:38px}
+/* phương án vừa chọn nghĩa là gì */
+.vs{margin-top:10px;padding-top:9px;border-top:2px dashed color-mix(in srgb,var(--bad) 35%,transparent);display:grid;gap:2px;line-height:1.4}.fm .vs b{font-size:16px}.vs span{color:var(--ink);font-size:15.5px;font-weight:600}.vs .vsd{font-size:14.5px;font-weight:500}.vs i{font-style:normal;color:var(--mute)}
+.vs u{text-decoration:none;font-weight:800;color:var(--bad);margin-right:2px}.vs u::after{content:"."}
+.banc{margin:6px 0 0}.banc b{color:var(--bad)}
