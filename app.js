@@ -127,7 +127,11 @@ const setCard=(l,w,c)=>{(srs[l]??={})[ten(l,w)]=c;save('srs-'+l)};
 /* chữ và từ của bài bảng chữ cái có sẵn file đọc trong am/, tên file là mã chữ; máy không có giọng tiếng Hàn vẫn nghe được */
 const CH=window.CHU,amS=new Set(CH.am.split('|')),nguyen=c=>jV.includes(c),amC=c=>nguyen(c)?amT(11,jV.indexOf(c)):amT(jC.indexOf(c),0);let amO;
 const amK=t=>{t=t.replace(/\(.*?\)/g,'').trim();return t.length===1&&(nguyen(t)||jC.includes(t))?amC(t):t.replace(/[^가-힣]/g,'')},coAm=t=>amS.has(amK(t));
-function say(t){bkS();const k=amK(t);if(!amS.has(k))return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src='am/'+[...k].map(c=>c.charCodeAt(0).toString(16)).join('-')+'.mp3';amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError')doc(t)})}
+/* từ vựng: file đọc trong tu/, tên file là mã chữ, từ chưa có file thì ghi trong tu-am.js. Chữ cái và từ một chữ của bài bảng chữ cái vẫn dùng am/ */
+const TA=window.TUAM||{co:'',thieu:''},tuK=t=>t.replace(/\(.*?\)/g,'').replace(/[^가-힣A-Za-z0-9]/g,'');let tuS;
+const tuCo=k=>{if(!tuS){tuS=new Set();for(const id in LES)if((' '+TA.co+' ').includes(' '+LES[id].b.id+' '))for(const w of LES[id].base)tuS.add(tuK(w[0]));for(const x of TA.thieu.split('|'))tuS.delete(x)}return tuS.has(k)};
+const maF=k=>[...k].map(c=>c.charCodeAt(0).toString(16)).join('-')+'.mp3',amF=t=>{const a=amK(t),k=tuK(t);return amS.has(a)&&(!k||a===k)&&(a.length===1||!tuCo(k))?'am/'+maF(a):tuCo(k)?'tu/'+maF(k):''};
+function say(t){bkS();const f=amF(t);if(!f)return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src=f;amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError'&&amO.src.endsWith(f))doc(t)})}
 let voice;function doc(t){amO?.pause();const s=window.speechSynthesis;if(!s)return toast('Trình duyệt này không hỗ trợ đọc.');s.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,'').replace(/\b[AB]: /g,'').replace(/[·\/~]/g,', '));u.lang='ko-KR';u.rate=.9;voice=s.getVoices().find(v=>/^ko/i.test(v.lang));if(voice)u.voice=voice;else if(s.getVoices().length)toast('Máy chưa có giọng đọc tiếng Hàn. Hãy cài trong phần cài đặt giọng nói.');s.speak(u)}
 function toast(t){$('#msg').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#msg').textContent='',3500)}
 const spk=t=>`<button class="ic" data-a="say" data-v="${esc(t)}" aria-label="Nghe ${esc(t)}">${SPK}</button>`;
