@@ -343,12 +343,14 @@ function others(x,pool,n=3){const m=mean(x.v),o=[],lay=(L,d)=>{for(const y of L)
 /* từ gõ được: chỉ có chữ Hàn và không quá 10 chữ (tục ngữ dài thì chỉ chọn, không bắt gõ) */
 const nsyl=k=>k.replace(/ /g,'').length,plain=k=>/^[가-힣]+( [가-힣]+)*$/.test(k)&&nsyl(k)<11;
 /* các từ viết khác mà đọc giống nhau: không để chung trong một câu nghe */
-const AMG='가치 같이|개 게|결재 결제|곧 곳|교재 교제|기재 기제|널다 넓다|닮다 담다|드리다 들이다|막다 맑다|매다 메다|목 몫|무늬 문의|박 밖|배다 베다|분리 불리|붓다 붙다|삶 삼|새 세|새로 세로|시키다 식히다|실재 실제|유가 육아|익다 읽다|입 잎|잇다 있다 잊다|장내 장래|장녀 장려|재고 제고|재정 제정|저녁 전역|젓다 젖다|팬 펜|화재 화제'.split('|').map(g=>g.split(' ')),amG=(a,b)=>AMG.some(g=>g.includes(a)&&g.includes(b));
+const AMG='가치 같이|개 게|결재 결제|곧 곳|교재 교제|기재 기제|널다 넓다|닮다 담다|드리다 들이다|막다 맑다|매다 메다|목 몫|무늬 문의|박 밖|배다 베다|분리 불리|붓다 붙다|삶 삼|새 세|새로 세로|시키다 식히다|실재 실제|유가 육아|익다 읽다|입 잎|잇다 있다 잊다|장내 장래|장녀 장려|재고 제고|재정 제정|저녁 전역|젓다 젖다|팬 펜|화재 화제'.split('|').map(g=>g.split(' '));
+/* bỏ từ đọc giống đáp án, và mỗi nhóm đọc giống nhau chỉ giữ một từ */
+const lechG=(k,L)=>{const co=new Set;AMG.forEach((g,i)=>g.includes(k)&&co.add(i));return L.filter(y=>{const n=AMG.flatMap((g,i)=>g.includes(y.k)?i:[]);if(y.k!==k&&n.some(i=>co.has(i)))return 0;n.forEach(i=>co.add(i));return 1})};
 function mk(t,x,pool){
   if(t==='ghep'&&!(plain(x.k)&&nsyl(x.k)>1&&nsyl(x.k)<9))t='ko';if(t==='nghe'&&!hasKo()&&!coAm(x.k))t='ko';if(t==='viet'&&!plain(x.k))t='ko';
   if(t==='ghep'){const s=[...x.k.replace(/ /g,'')],ex=[];for(const y of shuf(pool)){if(ex.length>=(s.length<4?3:2))break;const c=plain(y.k)&&[...y.k.replace(/ /g,'')].find(c=>!s.includes(c)&&!ex.includes(c));if(c)ex.push(c)}return{t,x,b:shuf([...s,...ex])}}
   if(t==='viet')return{t,x};
-  const o=shuf([x,...others(x,t==='nghe'?pool.filter(y=>!amG(x.k,y.k)):pool)]);return{t,x,o:o.map(y=>t==='chon'?y.v:y.k)}}
+  const o=shuf([x,...others(x,t==='nghe'?lechG(x.k,shuf(pool)):pool)]);return{t,x,o:o.map(y=>t==='chon'?y.v:y.k)}}
 const tok=k=>k.replace(/[.,?!“”"‘’]/g,'').split(/\s+/).filter(Boolean);
 const SENT=GRAMMAR.flatMap(g=>g.e.map(([k,v])=>({k,v,b:g.b,g:g.t}))).filter(s=>{const n=tok(s.k).length;return n>2&&n<9&&!/[:()\/~]/.test(s.k)&&!/[.?!] ./.test(s.k)});
 function mkCau(s){const w=tok(s.k),ex=[];for(const y of shuf(SENT)){if(ex.length>=(w.length<6?3:2))break;const c=tok(y.k).find(c=>!w.includes(c)&&!ex.includes(c));if(c)ex.push(c)}return{t:'cau',k:s.k,v:s.v,g:s.g,b:shuf([...w,...ex])}}
