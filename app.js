@@ -90,9 +90,10 @@ const gopB=(a,b)=>{if(a.t0!==b.t0)return{...(a.t0>b.t0?a:b)};const[n,o]=!a.done=
 /* so hai bài làm, bỏ qua thứ chỉ có nghĩa trên từng máy: đồng hồ, bài nghe đang phát, chỉ xem câu sai */
 const chuB=o=>JSON.stringify({...o,el:0,tr:0,w:0,u:0},(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort(([p],[q])=>p<q?-1:1)):v);
 const val=k=>k==='log'?log:k==='ex'||k==='exv'?exP(k):k==='kq'?kq:k==='game'?{d:G.d,n:G.n}:k.startsWith('srs-')?srs[k.slice(4)]:own[k.slice(4)];
-function save(k){k==='log'?store('log',log):k==='kq'?store('kq',kq):k==='game'?store('game',G):k.startsWith('srs-')?store('srs',srs):store('own',own);dirty.add(k);hen()}
-function hen(){clearTimeout(save.t);save.t=setTimeout(push,5000)}
-async function push(){if(!ready||busy)return;busy=true;let bad=false;
+function save(k){k==='log'?store('log',log):k==='kq'?store('kq',kq):k==='game'?store('game',G):k.startsWith('srs-')?store('srs',srs):store('own',own);dirty.add(k);hen(k==='kq')}
+/* đang làm dở bài thì gom 3 phút mới gửi một lần, đỡ tốn lượt ghi của gói miễn phí; nộp bài, xong bước học hay rời trang thì gửi ngay */
+function hen(cham){if(cham&&save.t)return;clearTimeout(save.t);save.t=setTimeout(push,cham?18e4:5000)}
+async function push(){clearTimeout(save.t);save.t=0;if(!ready||busy)return;busy=true;let bad=false;
   for(const k of[...dirty]){dirty.delete(k);try{await col.doc(k).set({j:JSON.stringify(val(k))})}catch{dirty.add(k);bad=true;break}}
   busy=false;$('#sync').textContent=bad?'Chưa đồng bộ được, tiến độ vẫn lưu trên máy này.':'Tiến độ được đồng bộ theo tài khoản của bạn.';TK.tom();if(dirty.size){clearTimeout(save.t);save.t=setTimeout(push,bad?15000:900)}}
 function merge(k,r){ // trả về true nếu máy này có dữ liệu mới hơn
@@ -469,7 +470,7 @@ function hoanVi(T,o){const n=T.length-1,C=[];let c=[];if(n<2||!o.don||o.la)retur
 const mauRe=new Map();
 /* một câu mẫu → danh sách biểu thức nhận được. o: ds phần đang luyện, duoi đổi đuôi được, vt cho đổi thứ tự, v bản dịch */
 function reCau(k,o){const key=[k,o.ds.join('/'),o.duoi,o.vt,o.g].join('|');if(mauRe.has(key))return mauRe.get(key);
-  const S=k.replace(/\b[AB]:/g,'').replace(/\(.*?\)/g,' ').trim().split(/(?<=[.?!])\s+/),ds=o.ds.flatMap(tok);let R=[''];
+  const S=k.replace(/\b[AB]:/g,'').replace(/\(.*?\)/g,' ').trim().replace(/([.?!])\s+/g,'$1\n').split('\n'),ds=o.ds.flatMap(tok);let R=[''];
   S.forEach((c,ci)=>{const T=tok(c);if(!T.length)return;const cu=T.at(-1),p=timV(cu),x={ds,duoi:o.duoi,hoi:/\?/.test(c),g:(o.g||'').split(/[,;]/).map(x=>x.trim().split(' ').at(-1)),sai:/hãy|xin |mời|chúc|đừng|nhé/i.test(o.v||'')||!T.slice(0,-1).some(w=>LON.test(w.replace(PT,'$1'))||w.startsWith('씨')),la:/(이에요|예요|입니다|입니까|였어요|이었어요|이세요|이십니다|아니에요|아닙니다)$/.test(cu)&&!/거예요$/.test(cu)||p.some(x=>x.s==='되')||T.includes('아니에요'),
       di:p.some(x=>/^(가|오)$/.test(x.s)),coHoi:T.some(w=>HOI.test(w)),co:p.some(x=>/^[있없]$/.test(x.s))};
     x.don=!T.slice(0,-1).some(w=>!laTu(w)&&!NGUOI.test(w)&&/(고|서|면|니까|지만|는데|은데|려고|러|때|후에|전에|도록|거나|자마자|다가|기|게)$/.test(w)&&!/에서$/.test(w)&&!/하고$/.test(w));
@@ -621,7 +622,7 @@ function vsai(q){if(P.sk||P.a==null)return'';const c=q.o?q.o[P.a]:P.a,h=(k,v,vd)
   if(q.t==='cm'){const m=NPB[q.y[0]]?.find(m=>m.t===c);return m?h(c,esc(m.m),ngan(m.N.map(s=>[s.k,s.v]))):''}
   if(q.t==='cd'||q.t==='dien'){const s=mauO(q.y)?.s.find(s=>s.c===q.c),w=q.o?c:s?.x.find(x=>norm(x)===norm(c));if(!w||!window.giaiSai)return'';const[v,co]=giaiSai(q.y[0],q.y[1],q.g,w,q.ds);return h(w,co?esc(hoa(v)):`<u>Viết sai</u> ${esc(hoa(v))}`)}
   if(q.t==='hc')return q.oz?.[c]?h(c,esc(q.oz[c])):'';
-  if(q.t==='hk'){const W=k=>k.split(/\s+/).some(w=>w.replace(/^[^가-힣]+|[^가-힣]+$/g,'')===c),l=P.bx.L.find(l=>W(l[1]));if(!l)return'';const C=x=>x.split(/(?<=[.?!…]) /),K=C(l[1]),V=C(l[2]),i=K.findIndex(W);return h(c,`Từ này nằm ở câu: ${ko(K[i])} <i>${esc(K.length===V.length?V[i]:l[2])}</i>`)}
+  if(q.t==='hk'){const W=k=>k.split(/\s+/).some(w=>w.replace(/^[^가-힣]+|[^가-힣]+$/g,'')===c),l=P.bx.L.find(l=>W(l[1]));if(!l)return'';const C=x=>x.replace(/([.?!…]) /g,'$1\n').split('\n'),K=C(l[1]),V=C(l[2]),i=K.findIndex(W);return h(c,`Từ này nằm ở câu: ${ko(K[i])} <i>${esc(K.length===V.length?V[i]:l[2])}</i>`)}
   if(q.t==='viet'){const y=all(LES[q.x.o||q.x.l].b).find(y=>norm(y.k)===norm(c));return y&&y.k!==q.x.k?h(y.k,esc(y.v)):''}
   if(q.t==='bd'){const y=!q.kl?Object.keys(CH.doc).find(x=>CH.doc[x]===c):0;return y?h(y,`Chữ này mới đọc là ${esc(c)}`):q.h?.startsWith('Hai')&&/ \+ /.test(CH.meo[c])?h(c,esc(CH.meo[c])):''}
   return''}
@@ -663,7 +664,7 @@ const gram=()=>tpage('topik-ngu-phap','Ngữ pháp TOPIK II',`${GRAMMAR.length} 
  Mỗi mẫu có một thẻ ôn như từ vựng: srs['g-s1']['3-2'] là cuốn s1, bài 3, mẫu thứ 2 */
 const NPF={s1:['np-s1.js',62],s2:['np-s2.js',49],t1:['np-t1.js',54],t2:['np-t2.js',48]},NPB={},taiM={};let moM='',moM2=''; // mục cần cuộn tới khi mở trang
 /* câu mẫu có thể là lời thoại: chỉ hỏi câu chứa đáp án, phần còn lại [trước, sau] để làm ngữ cảnh */
-const doan=s=>{const X=s.c.split(/ (?=B: )|(?<=[.?!]) /),i=X.findIndex(x=>x.includes('_')),h=X[i].match(/^(?:[AB]: |\([^)]*\) )*/)[0],c=X[i].slice(h.length);return{t:[...X.slice(0,i),h.trim()].join(' ').trim(),c,s:X.slice(i+1).join(' '),k:s.ds.map(d=>c.replace('_',d))}};
+const doan=s=>{const X=s.c.replace(/ (?=B: )/g,'\n').replace(/([.?!]) /g,'$1\n').split('\n'),i=X.findIndex(x=>x.includes('_')),h=X[i].match(/^(?:[AB]: |\([^)]*\) )*/)[0],c=X[i].slice(h.length);return{t:[...X.slice(0,i),h.trim()].join(' ').trim(),c,s:X.slice(i+1).join(' '),k:s.ds.map(d=>c.replace('_',d))}};
 const docM=b=>{const A=[],D={};let m;for(const d of window.NPT[b].trim().split('\n')){const c=d.slice(2).split(' | ');
   if(d.startsWith('= ')){const n=+c[0];D[n]=(D[n]||0)+1;m={b,n,id:n+'-'+D[n],t:c[1],m:c[2],h:[],bg:[],c:[],s:[]};A.push(m)}
   else if(d.startsWith(': '))m.h.push(d.slice(2));else if(d.startsWith('+ '))m.bg.push(c);else if(d.startsWith('! '))m.c.push(d.slice(2));
@@ -772,14 +773,14 @@ const tuB=x=>(w=>w.length?`<p class="goi tuM"><span>Từ chưa học:</span>${w.
 const loiB=x=>`<div class="bkh"><p class="mute">Bấm loa để nghe từng câu, bấm vào câu để xem dịch.</p><button class="b" data-a="bkd" aria-pressed="false">Hiện hết bản dịch</button></div><div class="bkL">${x.L.map(([a,k,v,d],i)=>`<div class="bkl${d?' doan':''}" data-i="${i}">${bkb(x,i)}<button class="bkc" data-a="bkv" aria-expanded="false">${a?`<b lang="ko">${esc(a)}</b>`:''}<span lang="ko">${esc(k)}</span><small>${esc(v)}</small></button></div>`).join('')}</div>`;
 /* ---- câu hỏi ----
  hb nghe hoặc đọc cả bài; hc hỏi nội dung; hl xem lời và dịch; hk điền từ (ng: nghe để điền); cau ghép câu đáp; ca tự viết. bl = câu thứ mấy của bài */
-const cauB=x=>x.L.flatMap(([a,k,v],i)=>{const t=s=>s.split(/(?<=[.?!])\s+(?!$)/),K=t(k),V=t(v);if(K.length!==V.length)return[];return K.map((s,j)=>({i,k:s,v:V[j],n:tok(s).length,a,tr:j?[a,K.slice(0,j).join(' ')]:i&&!laDoc(x)?x.L[i-1]:0}))}).filter(s=>s.n>1&&s.n<13&&!/[\d"'…:]/.test(s.k));
+const cauB=x=>x.L.flatMap(([a,k,v],i)=>{const t=s=>s.replace(/([.?!])\s+(?!$)/g,'$1\n').split('\n'),K=t(k),V=t(v);if(K.length!==V.length)return[];return K.map((s,j)=>({i,k:s,v:V[j],n:tok(s).length,a,tr:j?[a,K.slice(0,j).join(' ')]:i&&!laDoc(x)?x.L[i-1]:0}))}).filter(s=>s.n>1&&s.n<13&&!/[\d"'…:]/.test(s.k));
 function qsBai(x){const doc=laDoc(x),Q=[{t:'hb',h:doc?'Đọc bài':'Nghe hội thoại'}],W=words(LES[x.b+'-'+x.n]).map(w=>w[0].replace(/다$/,'')).filter(w=>w.length>1);
   for(const[k,v,o,l,z]of x.q)Q.push({t:'hc',k,v,o:o.length>2?shuf(o):['Đúng','Sai'],ds:o[0],ox:o.length<3?1:0,bs:l,oz:z?{[o[1]]:z[0],[o[2]]:z[1]}:0});
   Q.push({t:'hl',h:doc?'Đọc lại, xem dịch':'Nghe từng câu rồi đọc theo'});
   const TN=[...new Set(x.L.map(l=>l[0]).filter(Boolean))],T=x.L.map(l=>l[1].split(/\s+/).map(w=>w.replace(/^[^가-힣]+|[^가-힣]+$/g,''))),het=[...new Set(T.flat())].filter(w=>w.length>1&&!/\d|^씨/.test(w)&&!TN.some(n=>w.startsWith(n))),
     hay=shuf(x.L.map((l,i)=>{const w=T[i].filter((w,j)=>w.length>1&&!TN.some(n=>w.startsWith(n))&&!/^씨/.test(T[i][j+1]||'')&&!/[^가-힣]/.test(w)&&T[i].filter(y=>y===w).length===1),b=w.filter(w=>W.some(k=>w.startsWith(k)));return[i,shuf(b.length?b:w.filter(y=>y.length>2))[0],b.length]}).filter(y=>y[1]&&T[y[0]].length>2)).sort((a,b)=>!!b[2]-!!a[2]).slice(0,3).sort((a,b)=>a[0]-b[0]);
   for(const[i,w]of hay){const l=x.L[i],D=shuf(het.filter(y=>y!==w&&!T[i].includes(y))).sort((a,b)=>(b.slice(-1)===w.slice(-1))-(a.slice(-1)===w.slice(-1))||Math.abs(a.length-w.length)-Math.abs(b.length-w.length)).slice(0,3);
-    if(D.length>1)Q.push({t:'hk',bl:i,ng:doc?0:1,a:l[0],c:l[1].replace(new RegExp(`(?<![가-힣])${w}(?![가-힣])`),'_'),k:l[1],v:l[2],o:shuf([w,...D]),ds:w})}
+    if(D.length>1)Q.push({t:'hk',bl:i,ng:doc?0:1,a:l[0],c:l[1].replace(new RegExp(`(^|[^가-힣])${w}(?![가-힣])`),'$1_'),k:l[1],v:l[2],o:shuf([w,...D]),ds:w})}
   const C0=cauB(x),C=C0.filter(s=>s.n<8),dung=new Set,chon=(L,n)=>shuf(L).filter(s=>!dung.has(s.i)&&dung.add(s.i)).slice(0,n),dap=C.filter(s=>s.n>2),G1=chon(!doc?[...dap.filter(s=>s.tr)]:dap,3);if(G1.length<3)G1.push(...chon(C,3-G1.length));for(const s of C0.sort((a,b)=>a.n-b.n))if(G1.length<3&&!dung.has(s.i)&&dung.add(s.i))G1.push(s);
   const mk1=(t,s)=>({t,bl:s.i,k:s.k,K:s.k,v:s.v,a:s.a,tr:s.tr,b:shuf(tok(s.k)),ds:[],...(t==='ca'?{p:{k:[s.k]}}:{})});
   Q.push(...G1.sort((a,b)=>a.i-b.i).map(s=>mk1('cau',s)),...[...G1].sort((a,b)=>a.n-b.n).slice(0,2).reverse().map(s=>mk1('ca',s)));return Q}
@@ -817,12 +818,13 @@ const CLK=svg('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>'),DO
 // thứ tự: đề thi mới nhất trước (109 → 35), rồi Đề luyện 1, 2, 3…
 const thuE=e=>e.ky>200?e.ky:-e.ky,EXAMS=[...window.EXAMS].sort((a,b)=>thuE(a)-thuE(b)),EX={};EXAMS.forEach(e=>{e.name??='Đề số '+e.ky;EX[e.id]=e});
 /* topik.js chỉ có mục lục; nội dung đề nằm trong file e.f, tải khi mở đề */
-const taiF={},gop=()=>{for(const d of window.EXAMS){const e=EX[d.id];if(!e||e.qs||!d.groups)continue;Object.assign(e,d);e.qs=e.groups.flatMap((g,i)=>g.qs.map(q=>Object.assign(q,{g:Object.assign(g,{e:d.id}),gi:i})));e.Q=Object.fromEntries(e.qs.map(q=>[q.n,q]));buKQ(e)}window.EXAMS=EXAMS};
+const taiF={},gop=()=>{for(const d of window.EXAMS){const e=EX[d.id];if(!e||e.qs||!d.groups)continue;Object.assign(e,d);for(const g of e.groups)if(/저작권.*공개하지 않습니다/s.test(g.p||'')&&!g.kb){g.kb=1;g.p+='\n(Đề không in bài đọc vì bản quyền. Câu này không tính điểm, bấm một đáp án để xem nghĩa.)';for(const q of g.qs)q.defect=q.kb=1}
+  e.qs=e.groups.flatMap((g,i)=>g.qs.map(q=>Object.assign(q,{g:Object.assign(g,{e:d.id}),gi:i})));e.Q=Object.fromEntries(e.qs.map(q=>[q.n,q]));buKQ(e)}window.EXAMS=EXAMS};
 const tai=e=>e.dang?Promise.all([...new Set((stOf(e.id,'luyen')?.L||[]).map(x=>nguon(x)[0]))].map(i=>EX[i]&&tai(EX[i]))):e.qs?Promise.resolve():taiF[e.f]??=nap(e.f).then(()=>{TK.suaDe(window.EXAMS);gop();if(!e.qs)throw Error('thieu');return window.DSAI||nap('de-sai.js').catch(()=>{})}).catch(x=>{delete taiF[e.f];throw x});
 /* câu của lượt làm: cả đề, hoặc chỉ các câu sai được làm lại */
 const QS=(e,st)=>st?.only?e.qs.filter(q=>st.only.includes(q.n)):e.qs,tong=(e,st)=>(st?.only||st?.L)?.length||e.N,ten1=st=>st.only||st.sai?'Làm lại câu sai':st.L?'Luyện theo dạng':MODE[st.m],lui=e=>e.dang?e.id:'de-'+e.id;
 const mark=s=>esc(s).replace(/\( ([㉠-㉣]) \)/g,'<span class="bk">( $1 )</span>').replace(/__(.+?)__/g,'<u>$1</u>').replace(/\(\s{2,}\)/g,'<span class="bl">(<i></i>)</span>');
-const C4='①②③④',saveEx=st=>{store('exam',ex);if(!st)return;st.u=Date.now();dirty.add(laV(Object.keys(ex).find(k=>ex[k]===st)||'')?'exv':'ex');hen()};
+const C4='①②③④',saveEx=st=>{store('exam',ex);if(!st)return;st.u=Date.now();dirty.add(laV(Object.keys(ex).find(k=>ex[k]===st)||'')?'exv':'ex');hen(!st.done)};
 /* bài viết cô đã chấm: {mã bài làm:{t0,log,t,q:{câu:[điểm,nhận xét]},nx}}, nằm trong hồ sơ học sinh, chỉ cô ghi được */
 const chamC=()=>window.TK?.cham?.()||{},tongC=c=>Object.values(c.q).reduce((s,[d])=>s+(+d||0),0);
 const chamO=st=>chamC()[Object.keys(ex).find(k=>ex[k]===st)];
@@ -947,7 +949,7 @@ const scr=s=>`<div class="scr">${s.map(([w,k,v,h])=>`<p ${h?'class="pickd"':''}>
 const tbl=(h,t,k)=>t?.length?`<table class="${k?'dgc':''}"><tr><th colspan="2">${h}</th></tr>${t.map(([a,b])=>`<tr><td lang="ko">${esc(a)}</td><td ${k?'lang="ko"':''}>${esc(b)}</td></tr>`).join('')}</table>`:'';
 const gc=s=>esc(s).replace(/__([\s\S]+?)__/g,'<u>$1</u>');
 function resHTML(e,st,q){if(e.vd)return vdRes(e,st,q);const v=st.a[q.n],Q=st.only?q.g.qs.filter(x=>st.only.includes(x.n)):q.g.qs,all=Q.every(x=>shown(e,st,x)),S=q.script||q.g.script,T=q.g.tr;
-  return`<div class="res"><p class="vd">${q.defect?'Câu này đề bị lỗi nên không tính điểm.':`<b class="${v===q.a?'okk':'bad'}">${v===q.a?'Đúng rồi.':v?'Chưa đúng.':'Bỏ trống.'}</b> Đáp án ${C4[q.a-1]}`}</p>${banC(q,v)}
+  return`<div class="res"><p class="vd">${q.kb?'Đề không in bài đọc nên câu này không tính điểm.':q.defect?'Câu này đề bị lỗi nên không tính điểm.':`<b class="${v===q.a?'okk':'bad'}">${v===q.a?'Đúng rồi.':v?'Chưa đúng.':'Bỏ trống.'}</b> Đáp án ${C4[q.a-1]}`}</p>${banC(q,v)}
   ${S?q.script?`<h4>Lời thoại và dịch</h4>${scr(S)}`:`<details ${all?'open':''}><summary>Lời thoại và dịch</summary>${scr(S)}</details>`:''}
   ${T&&!S?`<details ${all&&q===Q[0]?'open':''}><summary>Dịch bài đọc</summary><p>${gc(T)}</p></details>`:''}
   ${q.dq?`<h4>${q.dd?'Dịch câu hỏi và đáp án':'Dịch câu hỏi'}</h4><p>${esc(q.dq)}</p>${q.dd?`<div class="dda">${q.dd.map((x,j)=>`<p class="${j+1===q.a?'ok':''}"><span>${C4[j]}</span><span>${esc(x)}</span></p>`).join('')}</div>`:''}${tbl('Chữ trong biểu đồ',q.bd)}`:''}${q.tr?`<h4>${S?'Dịch các đáp án':'Dịch'}</h4><p>${gc(q.tr)}</p>`:''}${q.why?`<h4>Cách chọn đáp án</h4><p>${esc(q.why)}</p>`:''}${q.vocab?.length||q.gram?.length?`<div class="two">${tbl('Từ vựng',q.vocab)}${tbl('Ngữ pháp',q.gram)}</div>`:''}</div>`}

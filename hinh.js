@@ -156,7 +156,7 @@ function truc(f,ln){const S=f.series||[['',f.data]],W=132,all=S.flatMap(s=>s[1])
  const ten=S.length<2?'':ln?`<ul class="cg">${S.map((s,k)=>`<li><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M0 6H26" stroke="#222" stroke-width="2.4" ${k?'stroke-dasharray="5 3"':''}/>${moc(13,6,k)}</svg><span>${E(s[0])}</span></li>`).join('')}</ul>`:`<ul class="cg">${S.map((s,k)=>`<li><i style="background:${k===2?HAT:G[k*3]}"></i><span>${E(s[0])}</span></li>`).join('')}</ul>`;
  return vua(T0+ph+4+hang*15,g,(f.title||'')+(so?': '+f.cats.map((c,i)=>c+' '+S.map(s=>s[1][i]+u).join('/')).join(', '):''))+ten}
 /* bản gọn cho câu 53 trên điện thoại: hai biểu đồ đứng cạnh nhau như đề giấy, vẽ theo khổ W nên chữ vẫn 13px */
-const xuong=(c,w)=>{const L=[];for(const t of c.replace(/\(/g,' (').split(/\s+|(?<=[·~])/).filter(Boolean)){const a=L[L.length-1],noi=a&&(/[·~]$/.test(a)?a+t:a+' '+t);if(noi&&rong(noi)<=w)L[L.length-1]=noi;else L.push(t)}return L};
+const xuong=(c,w)=>{const L=[];for(const t of c.replace(/\(/g,' (').replace(/[·~]/g,'$& ').split(/\s+/).filter(Boolean)){const a=L[L.length-1],noi=a&&(/[·~]$/.test(a)?a+t:a+' '+t);if(noi&&rong(noi)<=w)L[L.length-1]=noi;else L.push(t)}return L};
 const D53={
  ch(f,W){const n=f.cats.length,S=f.s,bar=f.k==='bar';if(bar&&n>3&&W<200)return`<div class="tn">${f.cats.map((c,i)=>`<p>${E(c)}</p><div><i style="width:${n1(S[0][1][i]/Math.max(...S[0][1])*66)}%"></i><b>${E(S[0][2][i])}</b></div>`).join('')}</div>`;
   const all=S.flatMap(s=>s[1]),mn=Math.min(...all),mx=Math.max(...all);return bieu({t:f.title,bar,cats:f.cats,S,ax:f.ax,lo:f.ax?f.ax[0]:f.lo??(bar?0:mn-(mx-mn||1)*.45),hi:f.ax?f.ax[1]:f.hi??mx,mul:f.mul,seg:f.seg,dash:f.dash},W)},
