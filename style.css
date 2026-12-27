@@ -307,3 +307,7 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 .vs{margin-top:10px;padding-top:9px;border-top:2px dashed var(--bad35);display:grid;gap:2px;line-height:1.4}.fm .vs b{font-size:16px}.vs span{color:var(--ink);font-size:15.5px;font-weight:600}.vs .vsd{font-size:14.5px;font-weight:500}.vs i{font-style:normal;color:var(--mute)}
 .vs u{text-decoration:none;font-weight:800;color:var(--bad);margin-right:2px}.vs u::after{content:"."}
 .banc{margin:6px 0 0}.banc b{color:var(--bad)}
+/* lộ trình của từng buổi TOPIK II, thi thử theo chặng */
+.ltr{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}.ltr button{width:100%;min-height:62px;display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 14px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:var(--bg);color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+.ltr i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;background:var(--line);color:var(--ink)}.ltr i svg{width:20px;height:20px}.ltr b{display:block;font-size:17px;line-height:1.3}.ltr small{display:block;font-size:14px;color:var(--mute)}.ltr .xo i{background:#58cc02;color:#fff}.ltr .nay{border-color:#58cc02}.ltr .nx1{width:20px;height:20px}
+.ltn{margin:14px 0 0}.mocd{margin:16px 0}.mocd p{margin:0 0 6px}.mocs b{font-size:34px;line-height:1.1}.mocp{margin:16px 0 14px}.pc .col .b{white-space:normal}
