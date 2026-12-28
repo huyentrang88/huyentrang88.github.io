@@ -134,7 +134,10 @@ const amK=t=>{t=t.replace(/\(.*?\)/g,'').trim();return t.length===1&&(nguyen(t)|
 const TA=window.TUAM||{co:'',thieu:''},tuK=t=>t.replace(/\(.*?\)/g,'').replace(/[^가-힣A-Za-z0-9]/g,'');let tuS;
 const tuCo=k=>{if(!tuS){tuS=new Set();for(const id in LES)if((' '+TA.co+' ').includes(' '+LES[id].b.id+' '))for(const w of LES[id].base)tuS.add(tuK(w[0]));for(const x of TA.thieu.split('|'))tuS.delete(x)}return tuS.has(k)};
 const maF=k=>[...k].map(c=>c.charCodeAt(0).toString(16)).join('-')+'.mp3',amF=t=>{const a=amK(t),k=tuK(t);return amS.has(a)&&(!k||a===k)&&(a.length===1||!tuCo(k))?'am/'+maF(a):tuCo(k)?'tu/'+maF(k):''};
-function say(t){bkS();const f=VA.get(t)||amF(t);if(!f)return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src=f;amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError'&&amO.src.endsWith(f))doc(t)})}
+/* câu ngữ pháp: file đọc trong np/, tên file là mã tính từ câu; np-am.js ghi những mã đã có file. Câu cô sửa trên web thì mã khác, web tự đọc bằng giọng máy */
+const maN=t=>{let a=0xdeadbeef,b=0x41c6ce57;for(const c of t.replace(/\(.*?\)/g,'').replace(/\s+/g,' ').trim()){const x=c.charCodeAt(0);a=Math.imul(a^x,2654435761);b=Math.imul(b^x,1597334677)}a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909);b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36)},NPA=new Set((window.NPAM||'').split(' ')),npF=t=>{if(!NPA.size)return'';const h=maN(t);return NPA.has(h)?`np/${h}.mp3`:''};
+const fileA=t=>VA.get(t)||amF(t)||npF(t);
+function say(t){bkS();const f=fileA(t);if(!f)return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src=f;amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError'&&amO.src.endsWith(f))doc(t)})}
 let voice;
 /* hội thoại "가: … 나: …" hoặc "A: … B: …": tách từng lượt nói, không đọc tên người nói; người thứ hai giọng trầm hơn */
 const luotN=t=>{const o=[];for(const x of t.replace(/\(.*?\)/g,'').replace(/[·\/~]/g,', ').split(/(?:^|\s)(?=[가나다라A-D] ?: )/)){const m=/^([가나다라A-D]) ?: /.exec(x),c=x.slice(m?m[0].length:0).trim();if(c)o.push([c,m&&/[나라BD]/.test(m[1])?1:0])}return o};
@@ -379,7 +382,7 @@ function grade(g){if(!S?.open||!S.q.length)return;const x=S.q.shift(),old=card(x
 /* P = {id,kind:'hoc'|'on'|'kt',t,back,qs,i,n,done,st:''|'ok'|'no',a,bad:[],sai,t0,nh} ; mỗi câu q.t: moi chon ko nghe ghep cau viet noi */
 let P=null;
 const hasKo=()=>!!window.speechSynthesis?.getVoices().some(v=>/^ko/i.test(v.lang));
-const auto=t=>{if(cfg.au!==0&&(hasKo()||coAm(t)))say(t)};
+const auto=t=>{if(cfg.au!==0&&(hasKo()||fileA(t)))say(t)};
 let actx;const ding=ok=>{if(cfg.fx===0)return;try{actx??=new(window.AudioContext||window.webkitAudioContext)();const t=actx.currentTime;(ok?[660,880]:[300,220]).forEach((f,i)=>{const o=actx.createOscillator(),g=actx.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*.1);g.gain.exponentialRampToValueAtTime(.16,t+i*.1+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*.1+.22);o.connect(g).connect(actx.destination);o.start(t+i*.1);o.stop(t+i*.1+.25)})}catch{}};
 const mean=v=>v.toLowerCase().replace(/\(.*?\)/g,'').split(/[,;\/]/).map(s=>s.trim()).filter(Boolean);
 /* phương án nhiễu: hai từ cùng bài rồi mới tới từ khác trong cuốn, ưu tiên cùng loại từ (đuôi 다) để không đoán được bằng loại trừ.
