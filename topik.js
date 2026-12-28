@@ -30,6 +30,8 @@ window.EXAMS=[
 {"id":"viet-47","ky":47,"skill":"viet","min":50,"N":4,"f":"de-47.js"},
 {"id":"doc-48","ky":48,"skill":"doc","min":70,"note":"Đáp án của đề này lấy từ bản tham khảo in cuối tài liệu, không phải bản công bố chính thức.","N":50,"f":"de-48.js"},
 {"id":"doc-54","ky":54,"skill":"doc","min":70,"N":26,"an":1,"f":"de-54.js"},
+{"id":"doc-300","ky":300,"name":"Đọc số liệu câu 53","skill":"doc","min":20,"N":22,"an":1,"f":"de-cau53.js"},
+{"id":"viet-300","ky":300,"name":"Tập viết câu 53, 54","skill":"viet","min":50,"N":46,"an":1,"f":"de-cau53.js"},
 {"id":"doc-63","ky":63,"skill":"doc","min":70,"N":25,"an":1,"f":"de-63.js"},
 {"id":"doc-52","ky":52,"skill":"doc","min":70,"N":50,"f":"de-52.js"},
 {"id":"nghe-52","ky":52,"skill":"nghe","min":60,"N":50,"f":"de-52.js"},
