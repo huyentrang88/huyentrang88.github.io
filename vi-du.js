@@ -4452,7 +4452,7 @@ window.VIDU=`
 흥미|흥미를 느끼다 (thấy hứng thú)|아이는 그림에 큰 흥미를 보였다.|Đứa bé tỏ ra rất hứng thú với tranh vẽ.
 움직임|별의 움직임 (chuyển động của ngôi sao)|고양이는 작은 움직임도 놓치지 않는다.|Mèo không bỏ sót cả chuyển động nhỏ.
 인정받다|실력을 인정받다 (được công nhận thực lực)|그는 회사에서 능력을 인정받았다.|Anh ấy được công nhận năng lực ở công ty.
-작용하다|중요하게 작용하다 (có vai trò quan trọng)|날씨가 판매에 큰 영향으로 작용했다.|Thời tiết đã tác động lớn đến doanh số.
+작용하다|중요하게 작용하다 (có vai trò quan trọng)|이 경험은 취업에 유리하게 작용했다.|Kinh nghiệm này đã có tác dụng tốt khi xin việc.
 데이터|데이터를 분석하다 (phân tích dữ liệu)|실험 데이터를 컴퓨터에 저장했다.|Tôi đã lưu dữ liệu thí nghiệm vào máy tính.
 세기|21세기 (thế kỷ 21)|이 건물은 19세기에 지어졌다.|Tòa nhà này được xây vào thế kỷ 19.
 전기|전기를 아끼다 (tiết kiệm điện)|외출할 때는 전기를 꺼 주세요.|Khi ra ngoài hãy tắt điện nhé.
@@ -4548,7 +4548,7 @@ window.VIDU=`
 펼쳐지다|눈앞에 펼쳐지다 (trải ra trước mắt)|산 위에 오르니 멋진 풍경이 펼쳐졌다.|Lên đến đỉnh núi, phong cảnh tuyệt đẹp trải ra.
 바위|큰 바위 (tảng đá lớn)|우리는 바위에 앉아서 쉬었다.|Chúng tôi ngồi nghỉ trên tảng đá.
 신기하다|신기한 이야기 (chuyện kỳ lạ)|아이는 눈을 처음 보고 신기해했다.|Lần đầu thấy tuyết, đứa bé thấy lạ lắm.
-지상|지상 10층 (10 tầng nổi)|버스 정류장은 지상에 있다.|Bến xe buýt ở trên mặt đất.
+지상|지상 10층 (10 tầng nổi)|버스 정류장은 지상에 있다.|Trạm xe buýt ở trên mặt đất.
 던지다|공을 던지다 (ném bóng)|그는 나에게 어려운 질문을 던졌다.|Anh ấy đặt cho tôi một câu hỏi khó.
 과장되다|과장된 광고 (quảng cáo phóng đại)|이 광고는 효과가 너무 과장되었다.|Quảng cáo này phóng đại công dụng quá mức.
 철저하다|철저한 준비 (chuẩn bị kỹ lưỡng)|시험 전에 철저하게 준비했다.|Tôi chuẩn bị kỹ lưỡng trước kỳ thi.
@@ -4582,7 +4582,7 @@ window.VIDU=`
 결론|결론을 내리다 (đưa ra kết luận)|긴 회의 끝에 결론이 나왔다.|Sau cuộc họp dài đã có kết luận.
 이용료|주차장 이용료 (phí gửi xe)|수영장 이용료는 하루에 오천 원이다.|Phí bể bơi là 5.000 won một ngày.
 임무|임무를 맡다 (nhận nhiệm vụ)|그는 맡은 임무를 끝까지 해냈다.|Anh ấy làm đến cùng nhiệm vụ được giao.
-가사|가사를 돕다 (giúp việc nhà)|부부가 가사를 함께 나누어 한다.|Hai vợ chồng cùng chia nhau việc nhà.
+가사|노래 가사 (lời bài hát)|이 노래는 가사가 아름답다.|Bài hát này có lời rất đẹp.
 애쓰다|이기려고 애쓰다 (cố thắng)|직원들이 문제를 풀기 위해 애쓰고 있다.|Nhân viên đang cố gắng giải quyết vấn đề.
 가까이|가까이 다가가다 (lại gần)|그 화가의 그림을 가까이에서 보았다.|Tôi đã được xem gần bức tranh của họa sĩ đó.
 괴롭다|마음이 괴롭다 (đau khổ trong lòng)|거짓말을 한 것이 계속 괴로웠다.|Tôi cứ khổ sở vì đã nói dối.
@@ -4591,7 +4591,7 @@ window.VIDU=`
 별다르다|별다른 문제 (vấn đề gì đặc biệt)|그 약은 별다른 효과가 없었다.|Thuốc đó chẳng có tác dụng gì đặc biệt.
 정전|정전이 되다 (bị mất điện)|어젯밤 정전으로 냉장고가 꺼졌다.|Tối qua mất điện nên tủ lạnh bị tắt.
 박람회|취업 박람회 (hội chợ việc làm)|다음 주에 여행 박람회가 열린다.|Tuần sau có hội chợ du lịch.
-캐릭터|인기 캐릭터 (nhân vật được yêu thích)|아이들은 이 캐릭터 인형을 좋아한다.|Trẻ con thích búp bê nhân vật này.
+캐릭터|인기 캐릭터 (nhân vật được yêu thích)|아이들은 이 캐릭터 인형을 좋아한다.|Trẻ con thích búp bê hình nhân vật này.
 신념|강한 신념 (niềm tin mạnh mẽ)|그는 자신의 신념을 끝까지 지켰다.|Anh ấy giữ vững niềm tin đến cùng.
 기둥|나무 기둥 (cột gỗ)|이 건물은 큰 기둥 네 개가 받치고 있다.|Tòa nhà này được bốn cây cột lớn chống đỡ.
 끊임없이|끊임없이 노력하다 (nỗ lực không ngừng)|기술은 끊임없이 발전하고 있다.|Công nghệ phát triển không ngừng.

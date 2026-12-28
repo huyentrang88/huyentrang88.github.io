@@ -4739,7 +4739,7 @@ IT 회사 |  | công ty công nghệ thông tin
 노후 | lão hậu | tuổi già
 연봉제 |  | chế độ lương năm
 도입되다 | đạo nhập | được đưa vào
-치열하다 | xí liệt | gay gắt
+치열하다 | sí liệt | gay gắt
 끊임없이 |  | không ngừng
 유대 관계 | nữu đới quan hệ | quan hệ gắn bó
 조직 | tổ chức | tổ chức
@@ -5051,7 +5051,7 @@ IT 회사 |  | công ty công nghệ thông tin
 강물 |  | nước sông
 휴양지 | hưu dưỡng địa | nơi nghỉ dưỡng
 소리를 치다 |  | hét lên
-등산객 |  | người leo núi
+등산객 | đăng sơn khách | người leo núi
 절벽 | tuyệt bích | vách đá
 화제가 되다 | thoại đề | trở thành đề tài bàn tán
 건 | kiện | vụ (đơn vị đếm)
@@ -5219,7 +5219,7 @@ IT 회사 |  | công ty công nghệ thông tin
 벗어나다 |  | thoát khỏi
 오로지 |  | chỉ duy nhất
 달하다 | đạt | đạt tới
-최소한 | tối thiểu hạn | tối thiểu
+최소한 | tối tiểu hạn | tối thiểu
 아울러 |  | đồng thời, ngoài ra
 복습 | phục tập | ôn bài
 노트 |  | vở ghi
@@ -5373,7 +5373,7 @@ IT 회사 |  | công ty công nghệ thông tin
 엄청나다 |  | khổng lồ, ghê gớm
 갑작스럽다 |  | đột ngột
 베다 |  | chặt (cây)
-사용량 |  | lượng sử dụng
+사용량 | sử dụng lượng | lượng sử dụng
 한반도 | hàn bán đảo | bán đảo Hàn
 남한 | nam hàn | Nam Hàn (Hàn Quốc)
 가능성 | khả năng tính | khả năng

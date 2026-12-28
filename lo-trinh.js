@@ -71,12 +71,12 @@ window.TTHEM=`
 = 14
 # Từ hay gặp trong đề
 세기 | thế kỷ | thế kỷ
-전기 | điện khí | điện
+전기 | điện khí | điện | Khác 전기 (tiểu sử)
 인물 | nhân vật | nhân vật | 중심인물: nhân vật chính
 공유하다 | cộng hữu | chia sẻ, dùng chung | 공유 자전거: xe đạp dùng chung
 기후 | khí hậu | khí hậu
 내부 | nội bộ | bên trong | ↔ 외부 (bên ngoài)
-자체 | tự thể | tự thân, chính nó
+자체 | tự thể | tự thân, chính nó | 자체적으로: tự mình (làm)
 이끌다 |  | dẫn dắt | 성공으로 이끌다: đưa đến thành công
 향하다 | hướng | hướng về, đi về phía | N을/를 향해: hướng về N
 화가 | họa gia | họa sĩ
@@ -84,7 +84,7 @@ window.TTHEM=`
 # Từ hay gặp trong đề
 인력 | nhân lực | nhân lực
 측정하다 | trắc định | đo, đo lường
-유통 | lưu thông | phân phối, lưu thông | 유통 기한: hạn sử dụng
+유통 | lưu thông | phân phối, lưu thông | 유통 기한: hạn bán hàng. Khác 소비 기한 (hạn sử dụng)
 버려지다 |  | bị vứt bỏ, bị bỏ rơi | Bị động của 버리다
 찾아오다 |  | tìm đến, đến thăm
 생물 | sinh vật | sinh vật
@@ -103,10 +103,10 @@ window.TTHEM=`
 정확히 | chính xác | một cách chính xác | Tính từ: 정확하다
 수많다 |  | rất nhiều, vô số | Hầu như chỉ dùng 수많은 + danh từ
 기반 | cơ bàn | nền tảng, nền móng
-입히다 |  | mặc cho; gây ra (thiệt hại) | 피해를 입히다: gây thiệt hại
+입히다 |  | mặc cho; gây ra (thiệt hại) | 피해를 입히다: gây thiệt hại. 막을 입히다: phủ một lớp màng
 = 17
 # Từ hay gặp trong đề
-내놓다 |  | đưa ra, bày ra
+내놓다 |  | đưa ra, bày ra | 장학금으로 내놓다: quyên tiền làm học bổng
 차원 | thứ nguyên | phương diện, cấp | N 차원에서: ở cấp N, trên phương diện N
 형식 | hình thức | hình thức | ↔ 내용
 흔히 |  | thường, hay | Tính từ: 흔하다
@@ -155,8 +155,8 @@ window.TTHEM=`
 = 21
 # Từ hay gặp trong đề
 부위 | bộ vị | chỗ, vùng (cơ thể)
-보수 | bảo thủ | bảo thủ | 보수적: có tính bảo thủ. ↔ 진보 (tiến bộ)
-사상 | tư tưởng | tư tưởng
+보수 | bảo thủ | bảo thủ | 보수적: có tính bảo thủ. ↔ 진보 (tiến bộ). Khác 보수하다 (sửa chữa)
+사상 | tư tưởng | tư tưởng | Khác 사상 최대 (lớn nhất từ trước đến nay)
 기상 | khí tượng | thời tiết, khí tượng | Khác 기상 (thức dậy)
 들여다보다 |  | nhìn vào trong, xem kỹ
 믿음 |  | niềm tin | Động từ: 믿다
@@ -178,16 +178,16 @@ window.TTHEM=`
 수술 | thủ thuật | phẫu thuật
 = 32
 # Từ hay gặp trong đề
-최소한 | tối thiểu hạn | tối thiểu, ít nhất | ↔ 최대한
+최소한 | tối tiểu hạn | tối thiểu, ít nhất | ↔ 최대한
 펼쳐지다 |  | trải ra, mở ra
 바위 |  | tảng đá
 신기하다 | thần kỳ | lạ, kỳ thú
 지상 | địa thượng | mặt đất | ↔ 지하 (dưới lòng đất)
 던지다 |  | ném, đưa ra (câu hỏi) | 질문을 던지다: đặt câu hỏi
 과장되다 | khoa trương | bị phóng đại, nói quá
-철저하다 | triệt để | kỹ lưỡng, chu đáo | Trạng từ: 철저히
+철저하다 | triệt để | triệt để, kỹ lưỡng | Trạng từ: 철저히
 겨우 |  | chỉ, vỏn vẹn; mãi mới
-지문 | chỉ văn | vân tay
+지문 | chỉ văn | vân tay | Khác 지문 (đoạn văn trong đề)
 = 37
 # Từ hay gặp trong đề
 달려가다 |  | chạy đến
@@ -216,15 +216,15 @@ window.TTHEM=`
 변형 | biến hình | biến đổi, biến dạng | 변형되다: bị biến đổi
 도망치다 | đào vong | bỏ chạy, chạy trốn
 주고받다 |  | trao đổi qua lại
-해설 | giải thuyết | giải thích, thuyết minh | 해설자: người thuyết minh
+해설 | giải thuyết | giải thích, thuyết minh | 해설자: người thuyết minh, bình luận viên
 살아오다 |  | sống từ trước đến nay
 결론 | kết luận | kết luận
 이용료 | lợi dụng liệu | phí sử dụng
 임무 | nhiệm vụ | nhiệm vụ
-가사 | gia sự | việc nhà | Khác 가사 (lời bài hát)
+가사 | ca từ | lời bài hát | Khác 가사 (việc nhà)
 애쓰다 |  | cố gắng, bỏ công sức
 # Từ hay gặp trong đề 3
-가까이 |  | gần, lại gần | Vừa là phó từ vừa là danh từ
+가까이 |  | gần, lại gần | 절반 가까이: gần một nửa
 괴롭다 |  | khổ sở, đau khổ
 짜증 |  | bực bội, cáu kỉnh
 모색하다 | mô sách | tìm kiếm (cách)
@@ -244,7 +244,7 @@ window.TTHEM=`
 정성 | tinh thành | tấm lòng thành, sự tận tâm
 기술력 | kỹ thuật lực | năng lực công nghệ
 국내외 | quốc nội ngoại | trong và ngoài nước
-풍성하다 | phong thịnh | đầy đủ, sung túc
+풍성하다 | phong thịnh | phong phú, dồi dào
 통증 | thống chứng | cơn đau
 = 42
 # Từ hay gặp trong đề
@@ -262,7 +262,7 @@ window.TTHEM=`
 # Từ hay gặp trong đề
 비법 | bí pháp | bí quyết
 지원자 | chí nguyện giả | người ứng tuyển
-치열하다 | xí liệt | gay gắt, khốc liệt
+치열하다 | sí liệt | gay gắt, khốc liệt
 방어 | phòng ngự | phòng thủ, bảo vệ | ↔ 공격 (tấn công)
 우승 | ưu thắng | vô địch
 한동안 |  | một thời gian, một dạo
@@ -298,7 +298,7 @@ window.TTHEM=`
 # Từ hay gặp trong đề
 서양 | tây dương | phương Tây | ↔ 동양 (phương Đông)
 사용량 | sử dụng lượng | lượng sử dụng
-화성 | hỏa tinh | sao Hỏa
+화성 | hỏa tinh | sao Hỏa | Khác 수원 화성 (thành cổ ở Suwon)
 현실감 | hiện thực cảm | cảm giác chân thực
 각국 | các quốc | các nước
 치료법 | trị liệu pháp | phương pháp điều trị

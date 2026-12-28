@@ -3039,7 +3039,7 @@ window.HANHAN=`
 활성화|hoạt tính hóa|làm sôi động, kích hoạt|17
 문화재|văn hóa tài|di sản văn hóa|32
 진화|tiến hóa|tiến hóa, phát triển dần|35
-최소화|tối thiểu hóa|giảm đến mức thấp nhất|31
+최소화|tối tiểu hóa|giảm đến mức thấp nhất|31
 대중화|đại chúng hóa|phổ biến rộng rãi|16
 화장품|hóa trang phẩm|mỹ phẩm
 소화|tiêu hóa|tiêu hóa|22
@@ -9137,7 +9137,7 @@ window.HANHAN=`
 최근|tối cận|gần đây|8
 최대|tối đại|tối đa, lớn nhất|10
 최소|tối tiểu|tối thiểu
-최소화|tối thiểu hóa|giảm đến mức thấp nhất|31
+최소화|tối tiểu hóa|giảm đến mức thấp nhất|31
 최고|tối cao|tốt nhất, cao nhất|7
 최초|tối sơ|đầu tiên|43
 최대한|tối đại hạn|tối đa|24
