@@ -236,7 +236,7 @@ const doT=id=>{const d=dodang[id];return d&&d.qs?.length>d.i&&Date.now()-d.at<3*
 const giuDo=()=>{if(P?.kind!=='hoc'||P.end||!P.i)return;dodang[P.id]={...P,at:Date.now(),el:Date.now()-P.t0};for(const k of Object.keys(dodang).sort((a,b)=>dodang[b].at-dodang[a].at).slice(5))delete dodang[k];store('dodang',dodang)};
 const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${Math.min(20,words(L).length+soCau(L))} câu`;
 /* mỗi bài một màu: nền, bóng, biểu tượng trên nền sáng. Thanh bài màu gì thì mọi mục và trang học bên trong bài đó màu ấy (.mbai trong style.css, toMau gọi mỗi lần vẽ trang) */
-const COL=[['#58cc02','#46a302','#3a7d00'],['#9a4fd8','#7838b0','#7838b0'],['#00cd9c','#00a47d','#007a5e'],['#1cb0f6','#1899d6','#0a6da0'],['#ff86d0','#cc6ba6','#b0307f'],['#ff9600','#cc7800','#a85400']];
+const COL=[['#58cc02','#46a302','#3a7d00'],['#9a4fd8','#7838b0','#7838b0'],['#008468','#00614c','#00614c'],['#1cb0f6','#1899d6','#0a6da0'],['#cb3d8d','#9a2a69','#9a2a69'],['#d65f00','#a04700','#a04700']];
 const mauL=L=>{const[c,d,t]=COL[Math.max(0,L.b.lessons.indexOf(L))%6];return`--c:${c};--d:${d};--tl:${t}`};
 function toMau(h,L){const E=h.match(/^(?:(?:thi|luyen)-)?(dang-b\d.*)$/),w=h==='hoc'?P:h==='the'?S:null,k=h.match(/^nd-(\w+?)-(.+)$/);
   L=L||(E?LES['b-'+EX[E[1]]?.dang.bu]:w?LES[w.l]||(/^(giao-trinh|topik|topik-tu-vung)$/.test(w.back)?LES[cfg.op]:0):k?(n=>n&&LES[k[1]+'-'+n])(window.BK?.[k[1]]?.find(x=>x.i+''===k[2])?.n):0);
