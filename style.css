@@ -311,7 +311,7 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 .ltr i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;background:var(--line);color:var(--ink)}.ltr i svg{width:20px;height:20px}.ltr b{display:block;font-size:17px;line-height:1.3}.ltr small{display:block;font-size:14px;color:var(--mute)}.ltr .xo i{background:#58cc02;color:#fff}.ltr .nay{border-color:#58cc02}.ltr .nx1{width:20px;height:20px}
 .ltn{margin:14px 0 0}.mocd{margin:16px 0}.mocd p{margin:0 0 6px}.mocs b{font-size:34px;line-height:1.1}.mocp{margin:16px 0 14px}.pc .col .b{white-space:normal}
 /* bốn phần của một bài giáo trình */
-.phan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.phan{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:8px;margin:12px 0 16px}
 .phan button{display:grid;justify-items:center;align-content:center;gap:1px;min-height:84px;padding:8px 2px 7px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:var(--bg);color:var(--ink);font:inherit;line-height:1.25;cursor:pointer}
 .phan button:hover{background:var(--pale)}.phan button:active{transform:translateY(2px);border-bottom-width:2px;margin-bottom:2px}
 .phan button[aria-current]{background:var(--sel);border-color:var(--selb);color:var(--link)}
