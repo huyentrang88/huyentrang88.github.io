@@ -1,7 +1,7 @@
 // Từ vựng TOPIK II, theo bảng "Từ mới" trong sách học sinh: "= buổi | tên", "# nhóm", "từ | Hán Việt | nghĩa | ghi chú"
 // Buổi 47–100: từ và quán dụng ngữ rút từ các đề trên web, không có từ sơ cấp, khó dần, mỗi buổi 4 nhóm × 10
 window.TWORDS=`
-= 1 | Nghe 1–2, 4–7
+= 1 | Nghe 1–2, 4–7, Đọc 1–3
 # Từ mới
 내용 | nội dung | nội dung
 대화 | đối thoại | đối thoại
@@ -44,7 +44,7 @@ window.TWORDS=`
 보고서 | báo cáo thư | bản báo cáo
 결과 | kết quả | kết quả | ↔ 원인 (nguyên nhân)
 검토하다 | kiểm thảo | xem xét, rà soát (tài liệu, kế hoạch)
-= 2 | Nghe 1–2, 4–7
+= 2 | Nghe 1–2, 4–7, Đọc 1–4
 # Từ mới
 신청하다 | thân thỉnh | đăng ký, xin
 기간 | kỳ gian | thời gian, thời hạn (một khoảng)
@@ -84,7 +84,7 @@ window.TWORDS=`
 진행하다 | tiến hành | tiến hành, diễn ra
 예정 | dự định | dự định, kế hoạch (đã định trước)
 정보 | tình báo | thông tin
-= 3 | Nghe 1–2, 4–7
+= 3 | Nghe 1–2, 4–7, Đọc 1–4
 # Từ mới
 제품 | chế phẩm | sản phẩm
 구매하다 | cấu mãi | mua (văn viết, trang trọng)
@@ -128,7 +128,7 @@ window.TWORDS=`
 소문 | sở văn | tin đồn, lời đồn
 사인회 | sign hội | buổi ký tặng
 기온 | khí ôn | nhiệt độ
-= 4 | Nghe 9–12
+= 4 | Nghe 9–12, Đọc 1–4
 # Từ mới
 생활 | sinh hoạt | cuộc sống, sinh hoạt
 습관 | tập quán | thói quen
@@ -174,7 +174,7 @@ window.TWORDS=`
 시험장 | thí nghiệm trường | phòng thi, địa điểm thi
 등산로 | đăng sơn lộ | đường leo núi
 진찰 | chẩn sát | sự khám bệnh
-= 5 | Nghe 9–12
+= 5 | Nghe 9–12, Đọc 1–4
 # Từ mới
 상황 | trạng huống | tình hình, tình huống
 구체적 | cụ thể đích | cụ thể | ↔ 추상적 (trừu tượng)
@@ -218,7 +218,7 @@ window.TWORDS=`
 일단 | nhất đán | trước hết, tạm thời | = 우선
 설명회 | thuyết minh hội | buổi giới thiệu, buổi thuyết trình
 큰일 |  | chuyện lớn, chuyện nghiêm trọng
-= 6 | Nghe 8, 17–18
+= 6 | Nghe 8, 17–18, Đọc 3–4
 # Từ mới
 조사 | điều tra | điều tra, khảo sát
 설문 | thiết vấn | bảng hỏi, câu hỏi khảo sát
@@ -266,7 +266,7 @@ window.TWORDS=`
 동호회 | đồng hảo hội | câu lạc bộ (người cùng sở thích)
 선반 |  | cái kệ, giá để đồ
 먹구름 |  | mây đen
-= 7 | Nghe 18–20
+= 7 | Nghe 18–20, Đọc 1–4
 # Từ mới
 행동 | hành động | hành động, hành vi
 효과 | hiệu quả | hiệu quả, tác dụng

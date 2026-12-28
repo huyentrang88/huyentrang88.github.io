@@ -220,7 +220,7 @@ const ltB=L=>{if(L.b!==TB)return[[],[]];const n=L.n,p=LTR.b[n]||{},i=L.id,A=[],B
   if(duoc('dang'))for(const k of p.c||[])B.push({id:`${i}/c-${k}`,lt:'c',k,t:'Cách làm: '+DG[k].t});
   if(q)for(const s of'ndv')if(p[s]){const e=EX[`dang-b${n}-${SKT[s]}`];B.push({id:i+'/'+s,lt:'b',k:e.id,t:e.dang.t})}
   if(M&&duoc('de'))(n===60?A:B).push({id:i+'/m',lt:'m',t:`Thi thử sau buổi ${n}`});return[A,B].map(a=>a.map(x=>({...x,w:[],end:1})))};
-const ltXong=(L,s)=>s.lt==='g'?G.n['np-'+L.n]:s.lt==='c'?DG[s.k].s!=='viet'&&tienD(DG[s.k]).a>4&&1:s.lt==='e'?log.some(x=>x.e===s.k)&&1:s.lt==='m'?mocO(L.n).du&&1:0;
+const ltXong=(L,s)=>s.lt==='g'?G.n['np-'+L.n]:s.lt==='c'?(DG[s.k].s!=='viet'&&tienD(DG[s.k]).a>4||Object.keys(LTR.b).some(b=>G.n[`b-${b}/c-${s.k}`]))&&1:s.lt==='e'?log.some(x=>x.e===s.k)&&1:s.lt==='m'?mocO(L.n).du&&1:0;
 const idB=id=>id?.replace(/^np-(\d+)$/,'b-$1/g');
 const steps=L=>{const mine=(own[L.id]?.w||[]),[lt1,lt2]=ltB(L);return[...lt1,...xenChu(L,parts(L).map((p,i)=>({id:L.id+'/'+i,t:p.g.filter(Boolean).join(', ')||'Từ của bài',w:p.w}))),...(L.xt||[]).map((g,i)=>({id:L.id+'/x'+i,t:g,w:L.base.filter(w=>w[3]===g)})),...(mine.length?[{id:L.id+'/o',t:'Từ bạn thêm',w:mine}]:[]),{id:L.id+'/t',t:L.b===TB?'Kiểm tra từ của buổi':'Kiểm tra cuối bài',end:1},...onNam(L),...lt2]};
 /* cứ 5 bài có một bài ôn tổng hợp, nằm cuối bài thứ năm (hoặc bài cuối cùng nếu còn lẻ từ 2 bài) */
@@ -925,14 +925,21 @@ const DG={},cauDau=e=>isV(e)?51:1,nguon=x=>{const i=x.lastIndexOf('.');return[x.
 const dgOf=(id,n)=>{const e=EX[id],c=DML.d[id]?.[n-cauDau(e)];return c&&c!=='-'?DG[e.skill+'-'+DML.m[e.skill][c.toLowerCase().charCodeAt(0)-97]]:undefined};
 for(const d of DANG){d.L=[];DG[d.k]=d;EX['dang-'+d.k]={id:'dang-'+d.k,dang:d,skill:d.s,name:d.t,N:d.n}}
 for(const id in DML.d)if(EX[id])[...DML.d[id]].forEach((c,i)=>{const n=i+cauDau(EX[id]);if(c>='a')dgOf(id,n)?.L.push([id,n])});
+/* '35.21-22' -> [35,[21,22]]; '10' -> [0,[10]]. CAUCO: mọi câu cô chọn cho các buổi, câu lấy thêm thì tránh các câu này */
+const CAUCO=new Set(),tachB=x=>{const[e,r]=x.includes('.')?x.split('.'):[0,x],[a,z=a]=r.split('-').map(Number);return[+e,[...Array(z-a+1)].map((_,j)=>a+j)]};
 /* câu trong đề của từng buổi: đề ảo dang-b<buổi>-<kỹ năng>, chạy như một lượt luyện theo dạng */
-for(const b in LTR.b)for(const i in SKT){const p=LTR.b[b][i],s=SKT[i];if(!p)continue;const co=typeof p[1]==='number'&&p.length===3,V=s==='viet',u=V?[...new Set(p)].join(' '):co?`${p[1]}-${p[2]}`:p[0],dk=new Set(),k=`b${b}-${s}`,mau=EXAMS.find(e=>e.skill===s&&e.ky===(V?109:s==='nghe'?91:108));
+for(const b in LTR.b)for(const i in SKT){const p=LTR.b[b][i],s=SKT[i];if(!p)continue;const co=p.length===3&&typeof p[1]==='number',V=s==='viet',cd=typeof p==='string'?p.split(' ').map(tachB):0,u=cd?[...new Set(cd.flatMap(x=>x[1]))].join(' '):V?[...new Set(p)].join(' '):co?`${p[1]}-${p[2]}`:p[0],dk=new Set(),k=`b${b}-${s}`,mau=EXAMS.find(e=>e.skill===s&&e.ky===(V?109:s==='nghe'?91:108));
   for(const x of u.split(' ')){const[a,z=a]=x.split('-').map(Number);for(let n=a;n<=z;n++){const d=dgOf(mau.id,n);d&&dk.add(d.k)}}
+  if(cd)for(const[e,Q]of cd)if(e)for(const n of Q)CAUCO.add(s+'-'+e+'.'+n);
   EX['dang-'+k]={id:'dang-'+k,skill:s,name:`Luyện buổi ${b}`,N:0,dang:{k,s,bu:+b,sid:`b-${b}/${i}`,t:`${SKN[s]} trong đề: câu ${soC(u)}`,dk:[...dk],p}}}
-function chonB({s,p,bu}){if(typeof p[1]==='number'&&p.length===3){const R=[];for(let n=p[1];n<=p[2];n++)R.push(p[0]+'.'+n);return R}
-  const V=s==='viet',U=V?p:p[0].split(' '),N=V?p.length:p[1],bo=new Set(LTR.giu.concat(Object.values(LTR.b).flatMap(b=>['n','d'].map(i=>b[i]?.length===3&&SKT[i]===s?+b[i][0].split('-')[1]:0)))),D=EXAMS.filter(e=>e.skill===s&&!bo.has(e.ky)).sort((a,b)=>a.ky-b.ky),co=new Set(),R=[];
+/* câu cô chọn: mỗi lượt nhiều nhất 12 câu, chia đều các số câu, câu chưa làm trước rồi câu sai; làm lượt nữa thì sang câu còn lại */
+const LUOTB=12;
+function chonB({s,p,bu}){if(p.length===3&&typeof p[1]==='number'){const R=[];for(let n=p[1];n<=p[2];n++)R.push(p[0]+'.'+n);return R}
+  const V=s==='viet',cd=typeof p==='string',A=cd?p.split(' ').map(tachB):[],U=V?p:cd?A.filter(x=>!x[0]).map(x=>x[1][0]+'-'+x[1].at(-1)):p[0].split(' '),N=V||cd?U.length:p[1],bo=new Set(LTR.giu.concat(Object.values(LTR.b).flatMap(b=>['n','d'].map(i=>Array.isArray(b[i])&&b[i].length===3&&SKT[i]===s?+b[i][0].split('-')[1]:0)))),D=EXAMS.filter(e=>e.skill===s&&!bo.has(e.ky)).sort((a,b)=>a.ky-b.ky),co=new Set(),R=[];
+  if(cd){const G={};A.forEach(([e,Q],i)=>{if(e){const id=s+'-'+e;(G[Q[0]]??=[]).push([Math.min(...Q.map(n=>kqO(id,n))),i,id,Q])}});const H=Object.values(G).map(g=>g.sort((x,y)=>x[0]-y[0]||x[1]-y[1]));let c=U.length;
+    for(let i=0,het=0;!het;i++){het=1;for(const g of H)if(g[i]){het=0;const[,,id,Q]=g[i];if(c+Q.length<=LUOTB){c+=Q.length;co.add(id+'.'+Q[0]);R.push([Q[0],id,Q])}}}}
   for(let i=0;i<N;i++){const[a,z=a]=U[i%U.length].split('-').map(Number),Q=[...Array(z-a+1)].map((_,j)=>a+j);
-    const c=D.filter(e=>!co.has(e.id+'.'+a)&&Q.every(n=>dgOf(e.id,n))).map((e,j)=>[Math.min(...Q.map(n=>kqO(e.id,n))),(j+D.length-i%U.length)%D.length,e.id]).sort((x,y)=>x[0]-y[0]||x[1]-y[1])[0];if(c){co.add(c[2]+'.'+a);R.push([a,c[2],Q])}}
+    const c=D.filter(e=>!co.has(e.id+'.'+a)&&Q.every(n=>dgOf(e.id,n))).map((e,j)=>{const v=Math.min(...Q.map(n=>kqO(e.id,n)));return[!v&&CAUCO.has(e.id+'.'+a)?3:v,(j+D.length-i%U.length)%D.length,e.id]}).sort((x,y)=>x[0]-y[0]||x[1]-y[1])[0];if(c){co.add(c[2]+'.'+a);R.push([a,c[2],Q])}}
   return R.sort((x,y)=>x[0]-y[0]).flatMap(([,e,Q])=>Q.map(n=>e+'.'+n))}
 const kqO=(id,n)=>+(kq[id]?.[1][n-cauDau(EX[id])]||0);
 const ghiKQ=(e,q,v)=>{const[id,n]=q.goc||[e.id,q.n],i=n-cauDau(EX[id]),s=(kq[id]?.[1]||'').padEnd(i+1,'0');if(q.defect||+s[i]===v)return;kq[id]=[Date.now(),s.slice(0,i)+v+s.slice(i+1)];save('kq')};
@@ -983,7 +990,7 @@ function dang1(k){const d=DG[k];if(!d)return go('theo-dang');const e=EX['dang-'+
 const ltO=b=>!!b&&cfg.lt===b&&duoc('b'),ltVe=n=>`<a class="back" href="#buoi-${n}-de">‹ Về buổi ${n}</a>`,ltC=k=>ltO(cfg.lt)&&LTR.b[cfg.lt]?.c?.includes(k);
 const ltDe=(e,b)=>{const n=cfg.lt;if(!ltO(n))return'';const m=LTR.moc[n]===e.ky,x=m?`#moc-${n}`:LTR.de[n]===e.id?`#buoi-${n}-de`:'',t=m?'Về bài thi thử':'Về buổi '+n;return x&&(b?`<a class="back" href="${x}">‹ ${t}</a>`:`<a class="b" href="${x}">${t}</a>`)};
 const ltT=(L,s)=>{if(s.lt==='g'){const g=GRAMMAR.filter(g=>cuaB(g,L.n));return`${window.NPON?.[L.n]?'Ôn lại':'Đọc'} ${g.length} mẫu rồi luyện điền vào câu`}if(s.lt==='c')return'Đọc cách giải rồi làm thử một câu mẫu';if(s.lt==='m')return`Đề số ${LTR.moc[L.n]}, đủ Nghe, Viết, Đọc như thi thật`;const e=EX[s.k];
-  if(s.lt==='e')return`${e.N} câu, ${e.min} phút. Làm đề trước, học từ sau`;const p=e.dang.p;return isV(e)?`Viết ${p.length===1?'1 bài':p.length+' bài'}, viết xong xem đáp án mẫu`:`${chonB(e.dang).length} câu lấy từ các đề, chọn xong là có giải thích`};
+  if(s.lt==='e')return`${e.N} câu, ${e.min} phút. Làm đề trước, học từ sau`;const p=e.dang.p;return isV(e)?`Viết ${p.length===1?'1 bài':p.length+' bài'}, viết xong xem đáp án mẫu`:(n=>{const N=typeof p==='string'?p.split(' ').reduce((a,x)=>a+tachB(x)[1].length,0):n;return N>n?`${n} câu mỗi lượt trong ${N} câu của buổi, chọn xong là có giải thích`:`${n} câu lấy từ các đề, chọn xong là có giải thích`})(chonB(e.dang).length)};
 function ltMo(L,s){const n=L.n;cfg.lt=n;cfg.hl[L.id]=1;cfg.op=L.id;store('cfg',cfg);
   if(s.lt==='g')return A.phan({v:L.id+'|np'});if(s.lt==='e')return go('de-'+s.k);if(s.lt==='m')return go('moc-'+n);if(s.lt==='c')return go('dang-'+s.k);
   const e=EX[s.k],st=stOf(s.k,'luyen');st&&!st.done?go('luyen-'+s.k):luyenD(e.dang.k,chonB(e.dang))}
