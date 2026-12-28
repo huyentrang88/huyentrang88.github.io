@@ -266,7 +266,7 @@ dialog .mm p{margin:8px 0}dialog:has(.mm){max-width:min(560px,calc(100vw - 32px)
 
 /* câu ví dụ của từ TOPIK II, cách dùng của mẫu ngữ pháp */
 .vd{grid-column:1/-1;border-left:3px solid var(--line);padding:0 0 0 12px;margin:2px 0 8px;text-align:left;font-size:15px;line-height:1.55}.vd p{margin:2px 0;color:var(--mute)}.vd b{color:var(--ink);font-weight:700}.w .vd [lang=ko]{font-size:16px}
-.card+.vd{margin:0 0 14px}.nw .vd{margin:8px 0 0}
+.vd:has(>.ic){position:relative;padding-right:52px;min-height:44px}.vd>.ic,.nw .vd>.ic{position:absolute;right:0;bottom:0;grid-area:auto}.card+.vd{margin:0 0 14px}.nw .vd{margin:8px 0 0}
 .gng{margin:0 0 4px}.gcd b{font-weight:700}.gcd p{margin:4px 0 0;font-size:15px;color:var(--mute)}
 
 /* cô chấm bài viết */

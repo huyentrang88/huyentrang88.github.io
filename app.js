@@ -66,8 +66,9 @@ const hon=(a,b)=>{if(!a||!b)return a||b;const[n,o]=a.t>=b.t?[a,b]:[b,a];return n
  if(d)store('srs',srs)}
 const stat=L=>{const w=words(L);let k=0,d=0,s=0;for(const[x]of w){const c=card(cid(L,x),x);if(c){s++;if(known(c))k++;if(c.due<=Date.now())d++}}return{n:w.length,k,d,s}};
 /* câu ví dụ và cụm từ của từ TOPIK II (vi-du.js), chỉ tải khi mở phần này */
-const VD=new Map();let taiVD;const napVD=()=>taiVD??=nap('vi-du.js').then(()=>{for(const t of VIDU.trim().split('\n')){const[k,c,h,v]=t.split('|');VD.set(k,{c,h,v})}}).catch(()=>{taiVD=null});
-const coVD=x=>LES[x.o]?.b===TB?VD.get(x.k):null,viduH=(x,c)=>{const d=coVD(x);return d?`<div class="vd">${c&&d.c?`<p>${esc(d.c)}</p>`:''}<p><b lang="ko">${esc(d.h)}</b> <span>${esc(d.v)}</span></p></div>`:''};
+/* câu nào có file đọc trong vd/ thì ghi ở vd-am.js; VA: câu → file */
+const VD=new Map(),VA=new Map();let taiVD;const napVD=()=>taiVD??=Promise.all([nap('vi-du.js'),nap('vd-am.js').catch(()=>{})]).then(()=>{for(const t of VIDU.trim().split('\n')){const[k,c,h,v]=t.split('|');VD.set(k,{c,h,v})}for(const k of(window.VDAM||'').split('|'))if(VD.has(k))VA.set(VD.get(k).h,'vd/'+maF(k))}).catch(()=>{taiVD=null});
+const coVD=x=>LES[x.o]?.b===TB?VD.get(x.k):null,viduH=(x,c)=>{const d=coVD(x);return d?`<div class="vd">${c&&d.c?`<p>${esc(d.c)}</p>`:''}<p><b lang="ko">${esc(d.h)}</b> <span>${esc(d.v)}</span></p>${VA.has(d.h)?spk(d.h):''}</div>`:''};
 const item=(L,w)=>{const x=L.hh&&HK.get(w[0]),l=cid(L,w[0]);return x?{...x,l,o:x.l}:{l,o:L.id,k:w[0],v:w[1],h:w[2]||''}};   // l = nơi lưu tiến độ, o = bài có từ này
 const AL=new Map(),all=b=>{let a=AL.get(b);if(!a){const c=new Set();a=[...(b?b.lessons:Object.values(LES))].flatMap(L=>words(L).map(w=>item(L,w)).filter(x=>{const i=the(x);return!c.has(i)&&c.add(i)}));AL.set(b,a)}return a};
 const due=()=>all().filter(x=>card(x.l,x.k)?.due<=Date.now()).sort((a,b)=>card(a.l,a.k).due-card(b.l,b.k).due);
@@ -133,7 +134,7 @@ const amK=t=>{t=t.replace(/\(.*?\)/g,'').trim();return t.length===1&&(nguyen(t)|
 const TA=window.TUAM||{co:'',thieu:''},tuK=t=>t.replace(/\(.*?\)/g,'').replace(/[^가-힣A-Za-z0-9]/g,'');let tuS;
 const tuCo=k=>{if(!tuS){tuS=new Set();for(const id in LES)if((' '+TA.co+' ').includes(' '+LES[id].b.id+' '))for(const w of LES[id].base)tuS.add(tuK(w[0]));for(const x of TA.thieu.split('|'))tuS.delete(x)}return tuS.has(k)};
 const maF=k=>[...k].map(c=>c.charCodeAt(0).toString(16)).join('-')+'.mp3',amF=t=>{const a=amK(t),k=tuK(t);return amS.has(a)&&(!k||a===k)&&(a.length===1||!tuCo(k))?'am/'+maF(a):tuCo(k)?'tu/'+maF(k):''};
-function say(t){bkS();const f=amF(t);if(!f)return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src=f;amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError'&&amO.src.endsWith(f))doc(t)})}
+function say(t){bkS();const f=VA.get(t)||amF(t);if(!f)return doc(t);window.speechSynthesis?.cancel();amO??=new Audio;amO.src=f;amO.play()?.catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError'&&amO.src.endsWith(f))doc(t)})}
 let voice;function doc(t){amO?.pause();const s=window.speechSynthesis;if(!s)return toast('Trình duyệt này không hỗ trợ đọc.');s.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\(.*?\)/g,'').replace(/\b[AB]: /g,'').replace(/[·\/~]/g,', '));u.lang='ko-KR';u.rate=.9;voice=s.getVoices().find(v=>/^ko/i.test(v.lang));if(voice)u.voice=voice;else if(s.getVoices().length)toast('Máy chưa có giọng đọc tiếng Hàn. Hãy cài trong phần cài đặt giọng nói.');s.speak(u)}
 function toast(t){$('#msg').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#msg').textContent='',3500)}
 const spk=t=>`<button class="ic" data-a="say" data-v="${esc(t)}" aria-label="Nghe ${esc(t)}">${SPK}</button>`;
