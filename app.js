@@ -236,7 +236,7 @@ const doT=id=>{const d=dodang[id];return d&&d.qs?.length>d.i&&Date.now()-d.at<3*
 const giuDo=()=>{if(P?.kind!=='hoc'||P.end||!P.i)return;dodang[P.id]={...P,at:Date.now(),el:Date.now()-P.t0};for(const k of Object.keys(dodang).sort((a,b)=>dodang[b].at-dodang[a].at).slice(5))delete dodang[k];store('dodang',dodang)};
 const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${Math.min(20,words(L).length+soCau(L))} câu`;
 /* mỗi bài một màu: nền, bóng, biểu tượng trên nền sáng. Thanh bài màu gì thì mọi mục và trang học bên trong bài đó màu ấy (.mbai trong style.css, toMau gọi mỗi lần vẽ trang) */
-const COL=[['#58cc02','#46a302','#3a7d00'],['#9a4fd8','#7838b0','#7838b0'],['#008468','#00614c','#00614c'],['#1cb0f6','#1899d6','#0a6da0'],['#cb3d8d','#9a2a69','#9a2a69'],['#d65f00','#a04700','#a04700']];
+const COL=[['#3f9100','#2e6c00','#2e6c00'],['#9a4fd8','#7838b0','#7838b0'],['#008468','#00614c','#00614c'],['#2f66ab','#1f4a82','#1f4a82'],['#cb3d8d','#9a2a69','#9a2a69'],['#d65f00','#a04700','#a04700']];
 const mauL=L=>{const[c,d,t]=COL[Math.max(0,L.b.lessons.indexOf(L))%6];return`--c:${c};--d:${d};--tl:${t}`};
 function toMau(h,L){const E=h.match(/^(?:(?:thi|luyen)-)?(dang-b\d.*)$/),w=h==='hoc'?P:h==='the'?S:null,k=h.match(/^nd-(\w+?)-(.+)$/);
   L=L||(E?LES['b-'+EX[E[1]]?.dang.bu]:w?LES[w.l]||(/^(giao-trinh|topik|topik-tu-vung)$/.test(w.back)?LES[cfg.op]:0):k?(n=>n&&LES[k[1]+'-'+n])(window.BK?.[k[1]]?.find(x=>x.i+''===k[2])?.n):0);
@@ -277,9 +277,10 @@ function road(U){let cu=null;for(const L of U){const s=steps(L).find(s=>!stepDon
   const L=U.find(L=>L.id===cfg.op)||cu?.[0]||U[0],ui=U.indexOf(L),S=steps(L).filter(s=>!s.lt),n=S.filter(s=>stepDone(L,s)).length,A=coP(L)?phanL(L):[],cp=A.length>1,k=cp?phMo(L):'tu',xg=cp?A.every(p=>p[3]>=p[4]):n===S.length,cs=S.find(s=>!stepDone(L,s));
    dayB=[U,L];return`<section class="unit mbai" id="u-${L.id}" style="${mauL(L)}">${thanhB(U,L,xg)}
    ${cp?phTab(L,k):''}${k!=='tu'?`<div class="phb">${phanH(L,k)}</div>`:`<div class="phd">${n&&cs?`<button class="b p" data-a="step" data-v="${cs.id}">${cs.end?esc(cs.t):`Học tiếp bước ${S.indexOf(cs)+1}/${S.length}`}</button>`:`<span>${cs?`${S.length} bước`:'Đã xong từ vựng'}</span>`}<a href="${L.id==='s1-0'?'#bang-chu':'#bai-'+L.id}">${L.id==='s1-0'?'Bảng chữ cái':'Danh sách từ'}</a></div><div class="path${cs===S[0]?' p0':''}">${S.map((s,i)=>{const dn=stepDone(L,s),now=cs===s,x=WAVE[i%8],o=np===s.id;
-     return`<div class="nd ${dn?'dx':now?'now':'lk'} ${dn===2?'gold':''}" style="--x:${x}px" ${now?'id="cur"':''}>${now&&!o?'<span class="go">Bắt đầu</span>':''}<button data-a="node" data-v="${s.id}" aria-expanded="${o}" aria-label="${esc(s.t)}${dn?', đã xong':now?', bước tiếp theo':', chưa học'}">${dn?TICK:s.end?CUP:STAR}</button>${i%8===2?`<i class="mate r">${(ui+i>>3)%2?BIRD('hi'):TIGER(ui%2?'read':'hi')}</i>`:i%8===6?`<i class="mate">${ui%2?TIGER('yay'):BIRD('yay')}</i>`:''}
-     ${o?`<div class="pop" role="dialog" aria-label="${esc(s.t)}"><b>${esc(s.t)}</b><p>${s.end?`${cauKT(L,s)}, ưu tiên từ hay sai và từ chưa gõ được. Đúng 80% là qua.`:s.chu?`Bước ${i+1} trong ${S.length}. ${CHB[s.id].g}`:`Bước ${i+1} trong ${S.length}, ${s.w.length} từ.${dn?'':trungT(L,s)}`}${dn||now?'':' Bạn chưa học các bước trước, nhưng vẫn mở được.'}</p><button class="b wh" data-a="step" data-v="${s.id}">${doT(s.id)?`Học tiếp từ câu ${doT(s.id).i+1}`:`${dn?s.end?'Làm lại':'Học lại':'Bắt đầu'} +${s.end?20:10} điểm`}</button>${s.end||s.chu?'':`<button class="b o" data-a="flash" data-v="${s.id}">Học bằng thẻ</button>`}</div>`:''}</div>`}).join('')}</div>`}</section>`}
-const trungT=(L,s)=>{const n=s.w.length-tuBuoc(L,s).length;return n?` ${n} từ đã học hoặc trùng nhau (결혼 và 결혼하다 là một) nên không phải học lại.`:''};
+     return`<div class="nd ${dn?'dx':now?'now':'lk'} ${dn===2?'gold':''}" style="--x:${x}px" ${now?'id="cur"':''}>${now&&!o?'<span class="go">Bắt đầu</span>':''}<button data-a="node" data-v="${s.id}" aria-expanded="${o}" aria-label="${esc(tenBuoc(L,s))}${dn?', đã xong':now?', bước tiếp theo':', chưa học'}">${dn?TICK:s.end?CUP:STAR}</button>${i%8===2?`<i class="mate r">${(ui+i>>3)%2?BIRD('hi'):TIGER(ui%2?'read':'hi')}</i>`:i%8===6?`<i class="mate">${ui%2?TIGER('yay'):BIRD('yay')}</i>`:''}
+     ${o?`<div class="pop" role="dialog" aria-label="${esc(tenBuoc(L,s))}"><b>${esc(tenBuoc(L,s))}</b><button class="b wh" data-a="step" data-v="${s.id}">${doT(s.id)?`Học tiếp từ câu ${doT(s.id).i+1}`:`${dn?s.end?'Làm lại':'Học lại':'Bắt đầu'} +${s.end?20:10} điểm`}</button>${s.end||s.chu?'':`<button class="b o" data-a="flash" data-v="${s.id}">Học bằng thẻ</button>`}</div>`:''}</div>`}).join('')}</div>`}</section>`}
+/* ô mở ra khi bấm một bước chỉ có tên bước và nút, không chú thích (người dùng yêu cầu) */
+const tenBuoc=(L,s)=>s.lt?s.t:s.end?`${s.t}: ${cauKT(L,s)}`:`Bước ${steps(L).filter(x=>!x.lt).findIndex(x=>x.id===s.id)+1}: ${s.chu?s.t:s.w.length+' từ'}`;
 const toCur=()=>{const c=$('#cur');if(c&&c.getBoundingClientRect().bottom>innerHeight-90)c.scrollIntoView({block:'center'})};
 function course(){app.innerHTML=`<section class="band tb"><div class="in mid"><div class="gtd"><h1 class="h">Giáo trình tổng hợp</h1><a href="#danh-sach">Tra cứu</a></div>${road(book().lessons)}</div></section>`}
 /* trang chủ: chọn phần học, ai đang học dở thì học tiếp ngay */
@@ -289,8 +290,8 @@ const nextOf=U=>{const f=L=>steps(L).find(s=>!stepDone(L,s)),i=U.findLastIndex(d
 const cRow=(i,t,d,b)=>`<article class="pr ct">${ico(i)}<div><b>${t}</b><p>${d}</p></div>${b}</article>`;
 function home(){const B=book(),R=[],run=runEx(),d=due().length,W=B?.lessons||[],g=nextOf(W),t=duoc('b')&&nextOf(TB.lessons),tiep=x=>`<button class="b s" data-a="tiep" data-v="${x[1].id}">Học tiếp</button>`;
   if(run){const e=EX[run[0].replace(/\.\w+$/,'')];R.push(['tp',cRow('topik',`${esc(e.name)}, ${SK[e.skill][0]}`,`${ten1(run[1])}, đã làm ${nDone(e,run[1])}/${tong(e,run[1])} câu${run[1].end?`, còn ${conT(run[1])}`:''}.`,`<a class="b s" href="#${run[1].m}-${e.id}">Làm tiếp</a>`),1])}
-  if(g)R.push(['gt',cRow('book',`${B.name}, ${g[0].no.toLowerCase()}`,`${ko(g[0].k)} · ${esc(g[1].t)}`,tiep(g))]);
-  if(t)R.push(['tp',cRow('tile',`TOPIK II, ${t[0].no.toLowerCase()}`,`${esc(t[0].k)} · ${esc(t[1].t)}`,tiep(t))]);
+  if(g)R.push(['gt',cRow('book',`${B.name}, ${g[0].no.toLowerCase()}`,`${ko(g[0].k)} · ${esc(tenBuoc(...g))}`,tiep(g))]);
+  if(t)R.push(['tp',cRow('tile',`TOPIK II, ${t[0].no.toLowerCase()}`,esc(tenBuoc(...t)),tiep(t))]);
   R.sort((a,b)=>(run?.[1].m==='thi'?!!b[2]-!!a[2]:0)||(b[0]===cfg.ar)-(a[0]===cfg.ar));
   /* nhiều từ cần ôn thì ôn trước rồi mới học từ mới; đang thi có đồng hồ thì bài thi vẫn đứng đầu */
   if(d){const x=['',cRow('gym',`${num(d)} từ cần ôn`,d>=20?'Ôn xong rồi hãy học từ mới, để không quên từ cũ.':'Ôn đúng lúc sắp quên thì nhớ lâu hơn.','<button class="b s" data-a="review">Ôn ngay</button>')];d>=20?R.splice(run?.[1].m==='thi'&&R[0][2]?1:0,0,x):R.push(x)}
@@ -404,7 +405,7 @@ function choice(w){const L=LES[w.l];let t='',b='';
   else if(!w.id){const n=words(L).filter(x=>{const c=card(cid(L,x[0]),x[0]);return!c||c.due<=Date.now()}).length;if(n){t=`Bài này còn <b>${num(n)} từ</b> chưa học hoặc cần ôn.`;b=`<button class="b p" id="nx" data-a="cards" data-v="${L.id}">Học tiếp</button>`}}
   else if(w.qua===false){t='';b=w.bad.length?'<button class="b p" id="nx" data-a="onsai">Ôn từ sai</button>':`<button class="b p" id="nx" data-a="step" data-v="${w.id}">Làm lại</button>`}
   else if(w.v==='sai')b=`<button class="b p" id="nx" data-a="step" data-v="${w.id}">Kiểm tra lại</button>`;
-  else{const s=after(L,w.id);if(s){t=`Mục tiếp theo: <b>${esc(s.t)}</b>${s.end||s.chu?'':`, ${s.w.length} từ`}`;b=`<button class="b p" id="nx" data-a="${w.q&&!s.end&&!s.chu?'flash':'step'}" data-v="${s.id}">Học mục tiếp</button>`}
+  else{const s=after(L,w.id);if(s){t=`Mục tiếp theo: <b>${esc(tenBuoc(L,s))}</b>`;b=`<button class="b p" id="nx" data-a="${w.q&&!s.end&&!s.chu?'flash':'step'}" data-v="${s.id}">Học mục tiếp</button>`}
     else if(coP(L)){[t,b]=keP(L,phS(stepOf(w.id)[1]))}else{const n=L.b.lessons[L.b.lessons.indexOf(L)+1];t=`Bạn đã học xong ${esc(lname(L))}.`;if(n)b=`<button class="b p" id="nx" data-a="onto" data-v="${n.id}">Sang ${esc(lname(n))}</button>`}}
   return[(w.v==='sai'||w.qua===false||CHB[w.id]?'':moiT())+(t?`<p class="nxt">${t}</p>`:''),`<a class="b${b?'':' p'}" ${b?'':'id="nx"'} href="#${w.back}">Về ${esc(lname(L))}</a>${b}`]}
 
