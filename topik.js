@@ -105,6 +105,7 @@ window.EXAMS=[
 {"id":"doc-109","ky":109,"skill":"doc","min":70,"N":50,"f":"de-109.js"},
 {"id":"viet-109","ky":109,"skill":"viet","min":50,"N":4,"f":"de-viet.js"},
 {"id":"doc-201","ky":201,"name":"Đề luyện 1","skill":"doc","min":70,"N":50,"f":"de-201.js"},
+{"id":"nghe-201","ky":201,"name":"Đề luyện 1","skill":"nghe","min":60,"N":50,"f":"de-201.js"},
 {"id":"viet-201","ky":201,"name":"Đề luyện 1","skill":"viet","min":50,"N":4,"f":"de-201.js"},
 {"id":"doc-202","ky":202,"name":"Đề luyện 2","skill":"doc","min":70,"N":50,"f":"de-202.js"},
 {"id":"viet-202","ky":202,"name":"Đề luyện 2","skill":"viet","min":50,"N":4,"f":"de-202.js"},
