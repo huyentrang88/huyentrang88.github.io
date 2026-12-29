@@ -55,7 +55,7 @@ const TB={id:'b',name:'TOPIK II',back:'topik-tu-vung',lessons:[]};{let L,g;for(c
 const HB={id:'h',name:'Từ vựng Hán Hàn',back:'topik-han-han',lessons:[]},HK=new Map();{let L,g;for(const t of HANHAN.trim().split('\n')){
   if(t.startsWith('= ')){const[n,k]=t.slice(2).split(' | ');L={id:'h-'+n,n:+n,b:HB,k,no:'Âm '+k,base:[],han:[],hh:1};HB.lessons.push(L);LES[L.id]=L}
   else if(t.startsWith('# ')){const[c,hv,m]=t.slice(2).split(' | ');g=c;L.han.push({c,hv,m});L.v=[...new Set(L.han.map(h=>h.hv))].join(', ')}
-  else{const[k,h,v,b]=t.split('|');L.base.push([k,v,h,g,b?'Buổi '+b:'']);const x=HK.get(k);if(!x)HK.set(k,{l:L.id,k,v,h});else{if(!x.h.split(' / ').includes(h))x.h+=' / '+h;if(!x.v.split('; ').includes(v))x.v+='; '+v}}}}
+  else{const[k,h,v,b]=t.split('|');L.base.push([k,v,h,g,b?'Buổi '+b:'']);const x=HK.get(k);if(!x)HK.set(k,{l:L.id,k,v,h,n:[[v,h]]});else{x.n.push([v,h]);if(!x.h.split(' / ').includes(h))x.h+=' / '+h;if(!x.v.split('; ').includes(v))x.v+='; '+v}}}}
 let srs=load('srs',{}),own=load('own',{}),log=load('log',[]),cfg=load('cfg',{book:'s1',dir:'kv'}),ex=load('exam',{}),kq=load('kq',{}),S=null,find='',draft='';
 const words=L=>{const seen=new Set();return[...L.base,...(own[L.id]?.w||[])].filter(w=>!seen.has(w[0])&&seen.add(w[0]))};
 /* từ trùng: cùng chữ và cùng nghĩa ở nhiều bài (cả giáo trình, TOPIK II, Hán Hàn) thì tính chung tiến độ ở bài gặp đầu tiên.
@@ -90,7 +90,7 @@ const stat=L=>{const w=words(L);let k=0,d=0,s=0;for(const[x]of w){const c=card(c
 /* câu có file đọc trong vd/, từ chưa có thì ghi ở vd-am.js; VA: câu → file */
 const VD=new Map(),VA=new Map();let taiVD;const napVD=()=>taiVD??=Promise.all([nap('vi-du.js'),nap('vd-am.js').catch(()=>{})]).then(()=>{for(const t of VIDU.trim().split('\n')){const[k,c,h,v]=t.split('|');VD.set(k,{c,h,v})}if(window.VDT!=null){const T=new Set(VDT.split('|'));for(const[k,x]of VD)if(!T.has(k))VA.set(x.h,'vd/'+maF(k))}}).catch(()=>{taiVD=null});
 const coVD=x=>LES[x.o]?.b===TB?VD.get(x.k):null,viduH=(x,c)=>{const d=coVD(x);return d?`<div class="vd">${c&&d.c?`<p>${esc(d.c)}</p>`:''}<p><b lang="ko">${esc(d.h)}</b> <span>${esc(d.v)}</span></p>${VA.has(d.h)?spk(d.h):''}</div>`:''};
-const item=(L,w)=>{const x=L.hh&&HK.get(w[0]),l=cid(L,w[0]);return x?{...x,l,o:x.l}:{l,o:L.id,k:w[0],v:w[1],h:w[2]||''}};   // l = nơi lưu tiến độ, o = bài có từ này
+const item=(L,w)=>{const x=L.hh&&HK.get(w[0]),l=cid(L,w[0]);return x?{l,o:x.l,k:x.k,v:x.v,h:x.h}:{l,o:L.id,k:w[0],v:w[1],h:w[2]||''}};   // l = nơi lưu tiến độ, o = bài có từ này
 const AL=new Map(),all=b=>{let a=AL.get(b);if(!a){const c=new Set();a=[...(b?b.lessons:Object.values(LES))].flatMap(L=>words(L).map(w=>item(L,w)).filter(x=>{const i=the(x);return!c.has(i)&&c.add(i)}));AL.set(b,a)}return a};
 const due=()=>all().filter(x=>card(x.l,x.k)?.due<=Date.now()).sort((a,b)=>card(a.l,a.k).due-card(b.l,b.k).due);
 
@@ -429,7 +429,7 @@ const mean=v=>v.toLowerCase().replace(/\(.*?\)/g,'').split(/[,;\/]/).map(s=>s.tr
 /* phương án nhiễu: hai từ cùng bài rồi mới tới từ khác trong cuốn, ưu tiên cùng loại từ (đuôi 다) để không đoán được bằng loại trừ.
    Không lấy từ trùng chữ, trùng nghĩa hay gần nghĩa (quá nửa số tiếng giống nhau) với đáp án */
 const tieng=v=>new Set(mean(v).join(' ').split(/\s+/)),gan=(a,b)=>{const A=tieng(a),B=tieng(b);let n=0;for(const t of A)if(B.has(t))n++;return n>Math.min(A.size,B.size)/2};
-function others(x,pool,n=3){const m=mean(x.v),o=[],lay=(L,d)=>{for(const y of L){if(o.length>=d)return;if(y.k===x.k||y.v===x.v||mean(y.v).some(t=>m.includes(t))||gan(x.v,y.v)||o.some(z=>z.v===y.v||z.k===y.k||gan(z.v,y.v)))continue;o.push(y)}},da=y=>y.k.endsWith('다')===x.k.endsWith('다'),c=shuf(pool),D=c.filter(da);
+function others(x,pool,n=3){const m=mean(x.v+(x.vk?';'+x.vk:'')),o=[],lay=(L,d)=>{for(const y of L){if(o.length>=d)return;if(y.k===x.k||y.v===x.v||mean(y.v).some(t=>m.includes(t))||gan(x.v,y.v)||o.some(z=>z.v===y.v||z.k===y.k||gan(z.v,y.v)))continue;o.push(y)}},da=y=>y.k.endsWith('다')===x.k.endsWith('다'),c=shuf(pool),D=c.filter(da);
   lay(D.filter(y=>y.o===x.o),Math.min(2,n));lay(D,n);lay(c,n);return o}
 /* từ gõ được: chỉ có chữ Hàn và không quá 10 chữ (tục ngữ dài thì chỉ chọn, không bắt gõ) */
 const nsyl=k=>k.replace(/ /g,'').length,plain=k=>/^[가-힣]+( [가-힣]+)*$/.test(k)&&nsyl(k)<11;
@@ -455,10 +455,13 @@ const duR=x=>{const c=card(x.l,x.k);return hocR(c)&&(c.g||!plain(x.k))};
 const motL=w=>{const c=new Set();return w.filter(x=>!c.has(the(x))&&c.add(the(x)))};    // mỗi từ một lần, 결혼 và 결혼하다 tính là một
 /* từ đã học ở bài khác, hoặc đã học ở dạng kia (có 하다, không 하다) thì không dạy lại, đến hạn mới ôn */
 const daB=(L,x)=>duR(x)||hocR(card(x.l,x.k))&&(x.l!==L.id||ten(x.l,x.k)!==x.k);
-function tuBuoc(L,s){const w=motL(s.w.map(x=>item(L,x))),m=stepDone(L,s)?[]:w.filter(x=>!daB(L,x));return m.length?m:w}
-/* tối đa 5 từ cũ đến hạn, cùng phần đang học trước, từ hay sai trước */
-function tuCu(L,w){const k=new Set(w.map(the)),gt=BOOKS.includes(L.b),x1=x=>{const c=card(x.l,x.k);return[BOOKS.includes(LES[x.o].b)===gt?0:1,c.iv?1:0,c.ef,c.due]};
-  return due().filter(x=>!k.has(the(x))).map(x=>[x1(x),x]).sort(([p],[q])=>{for(let i=0;i<4;i++)if(p[i]!==q[i])return p[i]-q[i];return 0}).slice(0,5).map(p=>p[1])}
+/* Hán Hàn: trong một nhóm chữ Hán chỉ hỏi nghĩa thuộc chữ đó (장기 ở nhóm 期 là dài hạn); c = chữ Hán, vk = nghĩa của cùng mặt chữ ở nhóm khác */
+const itemH=(L,w)=>{const x=item(L,w),k=HK.get(w[0])?.n.filter(([v,h])=>v!==w[1]&&h!==w[2])||[];return L.han.some(h=>h.c===w[3])?{...x,v:w[1],h:w[2],c:w[3],...(k.length?{vk:[...new Set(k.map(([v,h])=>`${v} (${h})`))].join('; ')}:{})}:x};
+function tuBuoc(L,s){const w=motL(s.w.map(x=>L.hh?itemH(L,x):item(L,x))),m=stepDone(L,s)?[]:w.filter(x=>!daB(L,x));return m.length?m:w}
+/* tối đa 5 từ cũ đến hạn, chỉ của đúng cuốn đang học (từ cuốn khác ôn ở mục Ôn từ đến hạn), từ hay sai trước. Hán Hàn: từ cùng âm trước, rồi từ đã học ở âm khác */
+const THE=new Map(),cungL=(L,x)=>{if(L.hh)return LES[x.o]?.b===HB||L.base.some(w=>w[0]===x.k);const A=all(L.b);if(THE.get(L.b)?.A!==A)THE.set(L.b,{A,s:new Set(A.map(the))});return THE.get(L.b).s.has(the(x))};
+function tuCu(L,w){const k=new Set(w.map(the)),am=L.hh?new Set(L.base.map(w=>w[0])):0,x1=x=>{const c=card(x.l,x.k);return[am&&!am.has(x.k)?1:0,c.iv?1:0,c.ef,c.due]};
+  return due().filter(x=>!k.has(the(x))&&cungL(L,x)).map(x=>[x1(x),x]).sort(([p],[q])=>{for(let i=0;i<4;i++)if(p[i]!==q[i])return p[i]-q[i];return 0}).slice(0,5).map(p=>p[1])}
 const kieu=(x,i)=>!card(x.l,x.k)?.g&&i%2===0?'viet':['ghep','viet','ko','nghe','viet'][i%5];
 const cauCu=(w,o={})=>w.map((x,i)=>({...mk(kieu(x,i),x,all(LES[x.o].b)),...o}));
 /* một bước: từ cũ, rồi mỗi từ mới ba lượt: nhận nghĩa; ghép, nghe hoặc chọn chữ; tự gõ */
@@ -483,6 +486,8 @@ function npQs(b){const U=GRAMMAR.filter(g=>(b?cuaB(g,b):!cfg.nb?.length||cfg.nb.
   return[...shuf([...A,...shuf(B)].slice(0,12)).map(x=>mkNP(...x)),...(b?shuf(SENT.filter(s=>s.b===b)).slice(0,3).map(mkCau):[])]}
 function open(o){if(!o.qs.length)return toast('Chưa có từ nào để học.');P={i:0,done:0,n:o.qs.length,st:'',a:null,bad:[],sai:0,skip:0,rated:{},t0:Date.now(),...o};last=P.back;np='';const p=P;go('hoc');scrollTo(0,0);p.auto=1}
 function step(id){const[L,s]=stepOf(id);if(!s)return;if(s.lt)return ltMo(L,s);const back=from(L),d=doT(id);cfg.hl[L.id]=1;store('cfg',cfg);
+  // lượt dở từ bản cũ có thể còn từ của cuốn khác: bỏ những câu chưa tới
+  if(d?.qs.some(q=>q.cu)){d.qs=d.qs.filter((q,j)=>j<d.i||!q.cu||!q.x||cungL(L,q.x));d.n=d.qs.length}
   if(d){open({...d,back,st:'',sk:0,a:null,m:null,s:null,x:null,t0:Date.now()-d.el});return toast('Học tiếp từ câu đang dở.')}
   open({id,kind:'hoc',t:s.t,back,l:L.id,...(s.end?{thi:1}:{}),qs:s.chu?qsChu(CHB[s.id]):s.r?onQs(s):s.end?testQs(L):lessonQs(L,s)})}
 /* làm bài kiểm tra chưa đạt: ôn các từ vừa sai rồi kiểm tra lại */
@@ -620,7 +625,7 @@ const bub=(m,c)=>`<div class="say">${m}<div class="bb">${c}</div></div>`;
 const face=()=>{const f=P.i%3===2?BIRD:TIGER;return f(P.st==='ok'?'yay':P.st==='no'?f===TIGER?'sad':'hi':'hi')};
 const tile=(q,i,k,on)=>`<button class="tl" data-a="tl" data-i="${i}" data-k="${k}" ${q.t?`lang="ko"`:''} ${P.st?'disabled':''} ${on?`aria-label="${esc(q.b[i])}, bỏ ra"`:''}>${esc(q.b[i])}</button>`;
 function body(q){const x=q.x,d=P.st;if(q.t[0]==='b'&&q.t.length===2)return bodyC(q,d);if(q.t[0]==='h')return bodyB(q,d);
-  if(q.t==='moi')return`<div class="nw">${q.w.map(w=>`<div><span class="nk" lang="ko">${esc(w.k)}</span>${spk(w.k)}<span class="nv">${esc(w.v)}${w.h?`<small>Hán Việt: ${esc(w.h)}</small>`:''}${dangK(w.k)}</span>${viduH(w)}</div>`).join('')}</div>`;
+  if(q.t==='moi')return`<div class="nw">${q.w.map((w,i,a)=>`${w.c&&w.c!==a[i-1]?.c?`<h2 class="hzg">${gname(LES[P.l],w.c)}</h2>`:''}<div><span class="nk" lang="ko">${esc(w.k)}</span>${spk(w.k)}<span class="nv">${esc(w.v)}${w.h?`<small>Hán Việt: ${esc(w.h)}</small>`:''}${w.vk?`<small>Nghĩa khác: ${esc(w.vk)}</small>`:''}${dangK(w.k)}</span>${viduH(w)}</div>`).join('')}</div>`;
   if(q.t==='noi'){P.m??=[];const c=(s,i)=>P.m.includes(i)?'dx':P.x?.some(y=>y[0]===s&&y[1]===i)?'no':P.s?.[0]===s&&P.s[1]===i?'on':'';return`<div class="mt">${q.L.map((l,r)=>[['L',l],['R',q.R[r]]].map(([s,i])=>`<button class="op1 ${c(s,i)}" data-a="mt" data-s="${s}" data-i="${i}" ${s==='L'?'lang="ko"':''} ${P.m.includes(i)?'disabled':''}>${esc(s==='L'?q.w[i].k:q.w[i].v)}</button>`).join('')).join('')}</div>`}
   if(q.t==='mau')return`<div class="mm"><p class="mt1"><b lang="ko">${esc(q.d)}</b><span>${esc(q.m)}</span></p>${mauH(mauO(q.y))}</div>`;
   const opts=()=>`<div class="ops ${q.t==='chon'?'':q.t==='np'||q.t==='cd'||q.t==='cm'?'k2 np4':'k2'}" role="group">${q.o.map((o,i)=>{const good=o===(q.t==='cd'?q.ds[0]:q.t==='np'||q.t==='cm'?q.d:q.t==='chon'?x.v:x.k);return`<button class="op1 ${d?good?'ok':P.a===i?'no':'':P.a===i?'on':''}" data-a="pk" data-i="${i}" aria-pressed="${P.a===i}" ${d?'disabled':''} ${q.t==='chon'?'':'lang="ko"'}><i>${i+1}</i><span>${esc(o)}</span></button>`}).join('')}</div>`;
