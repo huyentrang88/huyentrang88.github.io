@@ -4,7 +4,7 @@
  ["I","anh/35.webp",số ô tranh,x,y,rộng,cao]     Phông trong in/: 0 Sans, 1 Sans đậm, 2 Serif, 3 Serif đậm */
 (function(){
 const FN=['sans.ttf','sans-dam.ttf','serif.ttf','serif-dam.ttf'],W=594.96,H=841.92,mem={},L1=s=>Uint8Array.from(s,c=>c.charCodeAt(0)&255);
-const get=(u,k)=>mem[u]??=fetch(u).then(r=>{if(!r.ok)throw Error('mang');return r[k]()}).catch(e=>{delete mem[u];throw e});
+const get=(u,k)=>mem[u]??=(TK.lay||fetch)(u).then(r=>{if(!r.ok)throw Error('mang');return r[k]()}).catch(e=>{delete mem[u];throw e});
 const zip=async b=>{if(!window.CompressionStream)return[b,''];return[new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new CompressionStream('deflate'))).arrayBuffer()),'/Filter/FlateDecode']};
 const col=h=>[0,2,4].map(i=>+(parseInt(h.slice(i,i+2),16)/255).toFixed(3)).join(' '),h4=n=>n.toString(16).padStart(4,'0'),n2=x=>+x.toFixed(2);
 // đọc phông: chữ → số thứ tự hình, độ rộng; chỉ giữ hình của chữ có dùng
@@ -19,7 +19,7 @@ function font(buf){const d=new DataView(buf),T={};for(let i=0;i<d.getUint16(4);i
    const K=[['glyf',gl],['head',hd],['hhea',raw('hhea')],['hmtx',raw('hmtx')],['loca',new Uint8Array(lo.buffer)],['maxp',raw('maxp')]];let o=12+K.length*16,sz=o;K.forEach(k=>sz+=(k[1].length+3)&~3);const out=new Uint8Array(sz),v=new DataView(out.buffer);v.setUint32(0,65536);v.setUint16(4,K.length);v.setUint16(6,64);v.setUint16(8,2);v.setUint16(10,K.length*16-64);
    K.forEach(([k,b],i)=>{out.set(L1(k),12+i*16);out.set(b,o);let s=0;const p=(b.length+3)&~3;for(let j=0;j<p;j+=4)s=(s+v.getUint32(o+j))>>>0;v.setUint32(16+i*16,s);v.setUint32(20+i*16,o);v.setUint32(24+i*16,b.length);o+=p});return out}}}
 // tranh câu nghe: cắt một ô trong ảnh ghép
-const tranh=(u,k)=>new Promise((ok,no)=>{const m=new Image;m.onload=()=>{const c=document.createElement('canvas'),h=m.naturalHeight/8;c.width=m.naturalWidth;c.height=Math.round(h);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(m,0,k*h,m.naturalWidth,h,0,0,c.width,c.height);c.toBlob(b=>b?b.arrayBuffer().then(a=>ok({b:new Uint8Array(a),w:c.width,h:c.height}),no):no(Error('anh')),'image/jpeg',.82)};m.onerror=()=>no(Error('mang'));m.src=u});
+const tranh=(u,k)=>new Promise((ok,no)=>{const m=new Image;m.onload=()=>{const c=document.createElement('canvas'),h=m.naturalHeight/8;c.width=m.naturalWidth;c.height=Math.round(h);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(m,0,k*h,m.naturalWidth,h,0,0,c.width,c.height);c.toBlob(b=>b?b.arrayBuffer().then(a=>ok({b:new Uint8Array(a),w:c.width,h:c.height}),no):no(Error('anh')),'image/jpeg',.82)};m.onerror=()=>no(Error('mang'));TK.lay?TK.lay(u).then(r=>r.blob()).then(b=>{m.src=URL.createObjectURL(b)}).catch(()=>no(Error('mang'))):m.src=u});
 window.taoPDF=async function(ky,id,ten,buoc=()=>{}){
  const D=(await get('in/'+ky+'.json','json'))[id];if(!D)throw Error('thieu');buoc(1);
  const need=[...new Set(D.flat().filter(a=>a[0]==='T').map(a=>a[1]).concat(1))],F={};await Promise.all(need.map(async i=>F[i]=font(await get('in/'+FN[i],'arrayBuffer'))));buoc(2);

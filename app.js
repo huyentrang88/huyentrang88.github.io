@@ -1005,7 +1005,7 @@ const scoreT=x=>x.v&&!x.u?'Chưa chấm':pct(x)+'/100';
 
 /* danh sách đề */
 const DLI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-let DL;const useDL=window.claude?.use?window.claude.use('downloads').then(x=>DL=x,()=>DL=null):null,nap=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u+(window.TK_V||'');s.onload=ok;s.onerror=()=>{s.remove();no(Error('mang'))};document.head.append(s)});
+let DL;const useDL=window.claude?.use?window.claude.use('downloads').then(x=>DL=x,()=>DL=null):null,nap=u=>TK.nap?TK.nap(u):new Promise((ok,no)=>{const s=document.createElement('script');s.src=u+(window.TK_V||'');s.onload=ok;s.onerror=()=>{s.remove();no(Error('mang'))};document.head.append(s)});
 const hoi=(t,p,b='')=>{const d=$('#dlg');dlgF=[()=>{}];d.innerHTML=`<h2>${t}</h2><p>${p}</p><div class="row">${b}<button class="b p" data-a="dlg" data-v="0" autofocus>Đã hiểu</button></div>`;d.showModal()};
 /* tạo PDF rồi đưa cho người xem lưu: trên claude.ai qua cửa sổ xác nhận, ở nơi khác tải thẳng */
 let dangTai=0;async function taiPDF(id,btn){if(dangTai)return;dangTai=1;const e=EX[id],full=EX['doc-'+e.ky],h=btn.innerHTML;btn.disabled=true;btn.setAttribute('aria-busy','true');btn.innerHTML='<i class="quay" aria-hidden="true"></i><span>Đang tạo</span>';
@@ -1064,7 +1064,7 @@ function resHTML(e,st,q){if(e.vd)return vdRes(e,st,q);const v=st.a[q.n],Q=st.onl
   ${T&&!S?`<details ${all&&q===Q[0]?'open':''}><summary>Dịch bài đọc</summary><p>${gc(T)}</p></details>`:''}
   ${q.dq?`<h4>${q.dd?'Dịch câu hỏi và đáp án':'Dịch câu hỏi'}</h4><p>${esc(q.dq)}</p>${q.dd?`<div class="dda">${q.dd.map((x,j)=>`<p class="${j+1===q.a?'ok':''}"><span>${C4[j]}</span><span>${esc(x)}</span></p>`).join('')}</div>`:''}${tbl('Chữ trong biểu đồ',q.bd)}`:''}${q.tr?`<h4>${S?'Dịch các đáp án':'Dịch'}</h4><p>${gc(q.tr)}</p>`:''}${q.why?`<h4>Cách chọn đáp án</h4><p>${esc(q.why)}</p>`:''}${q.vocab?.length||q.gram?.length?`<div class="two">${tbl('Từ vựng',q.vocab)}${tbl('Ngữ pháp',q.gram)}</div>`:''}</div>`}
 /* 8 tranh của câu 1–2 xếp dọc trong một tệp: anh/NN.webp#0…7 */
-const pic=(o,k)=>{const[f,i]=o.split('#');return i?`<i class="pic" role="img" aria-label="Tranh ${k}" style="background-image:url('${esc(f)}');background-position:0 ${i/7*100}%"></i>`:`<img src="${esc(f)}" alt="Tranh ${k}" loading="lazy">`};
+const pic=(o,k)=>{const[f,i]=o.split('#');return i?`<i class="pic" data-anh="${esc(f)}" role="img" aria-label="Tranh ${k}" style="background-image:url('${TK.anh?TK.anh(f):esc(f)}');background-position:0 ${i/7*100}%"></i>`:`<img src="${esc(f)}" alt="Tranh ${k}" loading="lazy">`};
 const isPic=o=>typeof o!=='string'||/\.(png|jpe?g|webp|svg)(#\d)?$/i.test(o);
 const cols=q=>{if(isPic(q.o[0]))return 2;const m=Math.max(...q.o.map(o=>o.replace(/__/g,'').length));return q.cols||(m<=9?4:m<=20?2:1)};
 const cnt=(t,l)=>`${num(t.length)} / ${l[0]}–${l[1]} chữ`;
