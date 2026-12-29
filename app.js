@@ -1009,7 +1009,7 @@ let DL;const useDL=window.claude?.use?window.claude.use('downloads').then(x=>DL=
 const hoi=(t,p,b='')=>{const d=$('#dlg');dlgF=[()=>{}];d.innerHTML=`<h2>${t}</h2><p>${p}</p><div class="row">${b}<button class="b p" data-a="dlg" data-v="0" autofocus>Đã hiểu</button></div>`;d.showModal()};
 /* tạo PDF rồi đưa cho người xem lưu: trên claude.ai qua cửa sổ xác nhận, ở nơi khác tải thẳng */
 let dangTai=0;async function taiPDF(id,btn){if(dangTai)return;dangTai=1;const e=EX[id],full=EX['doc-'+e.ky],h=btn.innerHTML;btn.disabled=true;btn.setAttribute('aria-busy','true');btn.innerHTML='<i class="quay" aria-hidden="true"></i><span>Đang tạo</span>';
-  try{const LU=e.ky>200,ten=`${LU?e.name:'Đề '+e.ky} TOPIK II ${SK[e.skill][0]}`,tep=`TOPIK-II-de-${LU?'luyen-'+(e.ky-200):e.ky}-${{doc:'doc',nghe:'nghe',viet:'viet'}[e.skill]}.pdf`;
+  try{const LU=e.ky>200,ten=`${LU?e.name:'Đề '+e.ky} TOPIK II ${SK[e.skill][0]}`,tep=`TOPIK-II-${e.ky===300?'tap-cau-53':'de-'+(LU?'luyen-'+(e.ky-200):e.ky)}-${{doc:'doc',nghe:'nghe',viet:'viet'}[e.skill]}.pdf`;
     if(useDL&&DL===undefined)await Promise.race([useDL,new Promise(r=>setTimeout(r,12000))]);
     if(useDL&&!DL)return hoi('Chưa tải được ở đây','Trang này đang mở ở chế độ không cho lưu tệp về máy. Bạn nhắn cô Huyền Trang qua Zalo để nhận file PDF của đề.','<a class="b" href="https://zaloapp.com/qr/p/1hnxwb83sk99q" target="_blank" rel="noopener">Mở Zalo</a>');
     if(!window.taoPDF)await nap('tai-pdf.js');const b=await taoPDF(full||LU?e.ky:e.ky<88?'viet-a':'viet-b',id,ten);
