@@ -109,7 +109,7 @@ let col=null,ready=false,busy=false;const dirty=new Set();
 /* bài làm đề: ex = đọc, nghe, luyện theo dạng; exv = bài viết (cô đọc và chấm). laV: mã bài làm có phải bài viết không */
 const laV=k=>{const e=EX[k.replace(/\.\w+$/,'')];return e?isV(e):/^viet-/.test(k)},exP=k=>Object.fromEntries(Object.entries(ex).filter(([i])=>laV(i)===(k==='exv')));
 /* gộp bài làm của hai máy: lượt làm mới hơn thắng; cùng một lượt thì gộp câu trả lời, bản đã nộp thắng bản đang làm. x = câu đã bỏ chọn */
-const gopB=(a,b)=>{if(a.t0!==b.t0)return{...(a.t0>b.t0?a:b)};const[n,o]=!a.done===!b.done?(a.u||0)>=(b.u||0)?[a,b]:[b,a]:a.done?[a,b]:[b,a],g={...o,...n,u:Math.max(a.u||0,b.u||0),el:Math.max(a.el||0,b.el||0)};
+const gopB=(a,b)=>{if(a.t0!==b.t0)return{...(a.t0>b.t0?a:b)};if(a.L&&b.L&&''+a.L!==''+b.L){/* một máy đã xếp lại câu, máy kia chưa: đưa về cùng thứ tự */const L=b.L.length>a.L.length?b.L:a.L;[a,b]=[a,b].map(x=>{x={...x};xepL(x,L);return x})}const[n,o]=!a.done===!b.done?(a.u||0)>=(b.u||0)?[a,b]:[b,a]:a.done?[a,b]:[b,a],g={...o,...n,u:Math.max(a.u||0,b.u||0),el:Math.max(a.el||0,b.el||0)};
   if(!n.done){g.a={...o.a,...n.a};for(const i in n.x||{})if(n.a[i]===undefined)delete g.a[i];if(o.r||n.r)g.r={...o.r,...n.r};if(o.s||n.s)g.s={...o.s,...n.s}}return g};
 /* so hai bài làm, bỏ qua thứ chỉ có nghĩa trên từng máy: đồng hồ, bài nghe đang phát, chỉ xem câu sai */
 const chuB=o=>JSON.stringify({...o,el:0,tr:0,w:0,u:0},(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort(([p],[q])=>p<q?-1:1)):v);
@@ -954,13 +954,14 @@ const ghiCau=(e,st,q)=>{if(did(e,st,q)&&shown(e,st,q))ghiKQ(e,q,isV(e)?chamV(st,
 const buKQ=e=>{if(!kq[e.id])for(const m of['thi','luyen']){const st=stOf(e.id,m);if(st)for(const q of e.qs)if(!kqO(e.id,q.n))ghiCau(e,st,q)}};
 const buHet=()=>{const L=[...new Set(Object.keys(ex).filter(k=>ex[k].m==='luyen'||ex[k].done).map(k=>k.replace(/\.\w+$/,'')))].filter(id=>EX[id]&&!EX[id].dang&&!EX[id].qs&&!kq[id]);return L.length?Promise.all(L.map(id=>tai(EX[id]))).then(()=>1,()=>0):Promise.resolve(0)};
 const tienD=d=>{let a=0,b=0;for(const[id,n]of d.L){const v=kqO(id,n);if(v)a++;if(v===2)b++}return{n:d.L.length,a,b}};
-/* câu của một lượt: mọi câu của dạng, không chia nhỏ (người dùng yêu cầu). Chưa làm trước, rồi câu sai, rồi câu đã đúng; trong mỗi phần theo thứ tự đề, câu chung một bài đứng cạnh nhau */
-const chonD=d=>d.L.map(([id,n])=>[id,n,kqO(id,n)]).sort((a,b)=>a[2]-b[2]||EX[a[0]].ky-EX[b[0]].ky||a[1]-b[1]).map(x=>x[0]+'.'+x[1]);
+/* câu của một lượt: mọi câu của dạng, không chia nhỏ, đề số thấp đến cao rồi Đề luyện 1, 2, 3… (người dùng yêu cầu cả hai) */
+const thuD=(a,b)=>EX[a[0]].ky-EX[b[0]].ky||a[1]-b[1],chonD=d=>[...d.L].sort(thuD).map(x=>x[0]+'.'+x[1]);
 function dungD(e,st){e.groups=[];e.qs=[];let cu;st.L.forEach((x,i)=>{const[id,n]=nguon(x),o=EX[id]?.Q[n];if(!o)return;/* hai câu chung một bài thì để chung */const chung=cu?.g===o.g&&!(cu.p||cu.script||o.p||o.script),g=chung?e.groups.at(-1):{...o.g,au:EX[id].audio,qs:[]},q={...o,n:i+1,g,gi:e.groups.length-(chung?1:0),goc:[id,n],au:EX[id].audio};g.qs.push(q);if(!chung)e.groups.push(g);cu=o;e.qs.push(q)});e.Q=Object.fromEntries(e.qs.map(q=>[q.n,q]));e.N=e.qs.length}
-/* lượt đang dở mà dạng có thêm câu (lượt 10 câu kiểu cũ, hay web vừa thêm đề) thì nối câu mới vào cuối */
-const noiL=(e,st)=>{if(!e.dang||e.dang.bu||!st||st.done||st.sai)return;const co=new Set(st.L),them=e.dang.L.length>st.L.length?chonD(e.dang).filter(x=>!co.has(x)):[];if(them.length){st.L=[...st.L,...them];store('exam',ex)}};
+/* lượt đang dở mà dạng có thêm câu, hoặc còn xếp kiểu cũ, thì xếp lại theo thứ tự đề; bài đã làm ghi theo số thứ tự nên dời theo câu */
+const xepL=(st,L)=>{const m=new Map(L.map((x,i)=>[x,i+1])),doi=st.L.map(x=>m.get(x));for(const f of['a','s','r','x'])if(st[f])st[f]=Object.fromEntries(Object.entries(st[f]).map(([k,v])=>{const[n,...c]=k.split('.');return[[doi[n-1],...c].join('.'),v]}).filter(([k])=>k&&k[0]!=='.'));if(st.q)st.q=doi[st.q-1]||0;st.L=L};
+const noiL=(e,st)=>{if(!e.dang||e.dang.bu||!st||st.done)return;const L=st.sai?[...new Set(st.L)].map(nguon).filter(x=>EX[x[0]]).sort(thuD).map(x=>x.join('.')):chonD(e.dang);if(''+L!==''+st.L){xepL(st,L);store('exam',ex)}};
 /* mở lượt mới mà lượt cũ đang dở thì hỏi trước, vì một lượt có thể dài hàng trăm câu */
-const hoiD=(e,lam)=>{const st=stOf(e.id,'luyen'),n=st&&!st.done&&!st.sai?nDone(e,st):0;n?ask(isV(e)?'Bỏ bài đang viết dở?':'Bỏ bài đang làm dở?',isV(e)?'Phần bạn đã viết trong lượt này sẽ bị xóa.':`Bạn đã làm ${n}/${tong(e,st)} câu. Lượt mới bắt đầu lại từ câu 1, những câu chưa làm xếp lên trước.`,[[isV(e)?'Viết lượt mới':'Làm lượt mới',lam],['Giữ bài cũ',()=>{},1]]):lam()};
+const hoiD=(e,lam)=>{const st=stOf(e.id,'luyen'),n=st&&!st.done&&!st.sai?nDone(e,st):0;n?ask(isV(e)?'Bỏ bài đang viết dở?':'Bỏ bài đang làm dở?',isV(e)?'Phần bạn đã viết trong lượt này sẽ bị xóa.':`Bạn đã làm ${n}/${tong(e,st)} câu. Lượt mới bắt đầu lại từ câu 1.`,[[isV(e)?'Viết lượt mới':'Làm lượt mới',lam],['Giữ bài cũ',()=>{},1]]):lam()};
 function luyenD(k,L,sai){const id='dang-'+k;ex[id+'.luyen']={m:'luyen',a:{},t0:Date.now(),end:0,done:0,el:0,L,...(sai?{sai:1}:{})};saveEx(ex[id+'.luyen']);const h='luyen-'+id;if(location.hash==='#'+h){draw();scrollTo(0,0)}else go(h)}
 /* chữ Hàn trong lời tiếng Việt: bọc riêng; chèn \u2060 để không ngắt dòng giữa -(으)ㄴ/는, [N]을/를, 14배 */
 const kv=s=>esc(s).replace(/[-…](?=[가-힣ㄱ-ㅣ(])|[)\]\/\d](?=[가-힣ㄱ-ㅣ])|[가-힣ㄱ-ㅣ\]](?=\()/g,'$&\u2060').replace(/[-(\[\u2060]*(?:\d[\d.,]*\u2060)?[가-힣ㄱ-ㅣ](?:[가-힣ㄱ-ㅣ ‘’…\/·()\[\]\d\u2060-]*[가-힣ㄱ-ㅣ)\]])?/g,m=>`<span lang="ko">${m}</span>`);
