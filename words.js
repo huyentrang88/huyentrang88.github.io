@@ -3152,7 +3152,7 @@ N일간 | gian | trong N ngày
 주변 환경 | chu biên hoàn cảnh | môi trường xung quanh
 # Tìm và thuê nhà
 부동산 소개소 | bất động sản thiệu giới sở | văn phòng bất động sản
-중개소 | trung giới sở | văn phòng môi giới
+중개소 | trọng giới sở | văn phòng môi giới
 집을 구하다 |  | tìm nhà
 집이 나가다 |  | nhà đã có người thuê, mua
 전세 | truyền thế | thuê nhà bằng tiền cọc lớn (không trả tiền tháng)
@@ -4869,7 +4869,7 @@ IT 회사 |  | công ty công nghệ thông tin
 상견례 | tương kiến lễ | buổi gặp mặt hai gia đình
 예식장 | lễ thức trường | nơi tổ chức lễ cưới
 웨딩홀 |  | sảnh cưới
-청첩장 | thỉnh thiếp trạng | thiệp cưới
+청첩장 | thỉnh điệp trạng | thiệp cưới
 축의금 | chúc ý kim | tiền mừng cưới
 신랑 | tân lang | chú rể
 주례 | chủ lễ | người chủ hôn
