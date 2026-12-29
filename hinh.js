@@ -128,7 +128,7 @@ function axis(f,ln){const S=f.series||[['',f.data]],en=ln&&f.val&&S.length>1,gr=
 const FIG=window.FIG=f=>T[f.t](f);
 /* bản gọn cho biểu đồ ở đáp án: xếp 2×2 như đề giấy, chữ không nhỏ theo hình. Loại nào chưa có bản gọn thì trả về rỗng */
 const M4=['#333','#858585','#bdbdbd','#f2f2f2'],M6=['#262626','#5c5c5c','#8c8c8c','#b4b4b4','#d8d8d8','#fafafa'],rong=t=>[...String(t)].reduce((a,x)=>a+(x>'~'?12.6:/[ ().,]/.test(x)?4.2:x==='%'?11.5:7.4),0);
-const vua=(h,b,al)=>`<svg viewBox="0 0 132 ${h}" font-size="13" role="img" aria-label="${E(al)}">${b}</svg>`;
+const vua=(h,b,al)=>`<svg viewBox="0 0 148 ${h}" font-size="13" role="img" aria-label="${E(al)}">${b}</svg>`;
 const N={
  donut(f){const tot=f.data.reduce((s,d)=>s+d[1],0),p=(q,z)=>n1(50+q*Math.cos(z))+' '+n1(50+q*Math.sin(z));let a=-Math.PI/2,s='';
   f.data.forEach((d,i)=>{const b=a+d[1]/tot*2*Math.PI,g=b-a>Math.PI?1:0;s+=`<path d="M${p(48,a)}A48 48 0 ${g} 1 ${p(48,b)}${f.t==='pie'?'L50 50':`L${p(19,b)}A19 19 0 ${g} 0 ${p(19,a)}`}Z" fill="${(f.data.length>4?M6:M4)[i]}" stroke="#333" stroke-width="1.2"/>`;a=b});
@@ -136,22 +136,24 @@ const N={
  hbar(f){if(f.stack||f.series)return'';const mx=Math.max(...f.data),u=f.unit??'%';return`<div class="tn">${f.cats.map((c,i)=>`<p>${E(c+(f.rt?' '+f.rt[i]:''))}</p><div><i style="width:${f.rt||f.nov?n1(f.data[i]/mx*100)+'%':`calc((100% - ${Math.ceil(Math.max(...f.data.map(x=>rong(so(x)+u)))*1.1)+7}px)*${n1(f.data[i]/mx*100)/100})`}"></i>${f.rt||f.nov?'':`<b>${so(f.data[i])}${u}</b>`}</div>`).join('')}</div>`},
  line(f){return f.min||f.val||f.lab?'':truc(f,1)},vbar(f){return f.min||f.mul?'':truc(f,0)}};
 N.pie=N.donut;
-function truc(f,ln){const S=f.series||[['',f.data]],W=132,all=S.flatMap(s=>s[1]),mx=f.max||(ln?100:Math.max(...all)*1.12),so=!ln&&(f.val||!f.grid),sp=f.grid||mx/5,ph=82,b=Math.round(mx/sp),ke=ph/b<14?2:1,u=f.unit??'%',ax=so?'':f.axis||(u?'('+u+')':''),
+function truc(f,ln){const S=f.series||[['',f.data]],W=148,all=S.flatMap(s=>s[1]),mx=f.max||(ln?100:Math.max(...all)*1.12),so=!ln&&(f.val||!f.grid),sp=f.grid||mx/5,ph=88,b=Math.round(mx/sp),ke=ph/b<14?2:1,u=f.unit??'%',ax=so?'':f.axis||(u?'('+u+')':''),
   L=so?3:Math.ceil(rong(mx))+5,T0=so?17:ax?21:8,pw=W-L-2,st=pw/f.cats.length,X=i=>n1(L+st*(i+.5)),Y=v=>n1(T0+ph-v/mx*ph);
  let g=ax?`<text x="0" y="11">${E(ax)}</text>`:'';
  if(!so)for(let k=0;k<=b;k++){const y=Y(k*sp);g+=`<path d="M${L} ${y}H${W-1}" stroke="${k?'#b5b5b5':'#111'}" ${k?'stroke-dasharray="3 3"':''}/>${k%ke?'':`<text x="${L-3}" y="${n1(y+4.5)}" text-anchor="end">${n1(k*sp)}</text>`}`}
  else g+=`<path d="M${L} ${T0+ph}H${W-1}" stroke="#111"/>`;
  if(!so)g+=`<path d="M${L} ${T0-3}V${T0+ph}" stroke="#111"/>`;
  // nhãn trục ngang: vừa một hàng thì để một hàng, có dấu cách thì xuống dòng, chật quá thì so le hai hàng
- const C=f.cats.map((c,i)=>[c,i]).filter(c=>c[0]),kc=C.length>1?X(C[1][1])-X(C[0][1]):pw,yn=T0+ph,tach=C.map(([c,i])=>[i,c.replace('(',' (').split(' ')]);let hang=1;
- const net=t=>Math.max(...t.map(rong)),mot=C.every(([c])=>rong(c)<=kc-2),be=C.every(([c])=>rong(c)*.93<=kc-1),chia=tach.some(t=>t[1].length>1)&&tach.every(t=>net(t[1])<=kc+1);
+ const cn=f.cats.filter(Boolean),dai=cn.length>2&&cn.every(c=>/^(19|20)\d\d년?$/.test(c))&&rong(cn[0])>pw/cn.length*.72;
+ // năm đứng sát nhau rất rối: năm đầu ghi đủ, các năm sau chỉ ghi hai số cuối
+ const C=f.cats.map((c,i)=>[dai&&c!==cn[0]?c.slice(2):c,i]).filter(c=>c[0]),kc=C.length>1?X(C[1][1])-X(C[0][1]):pw,yn=T0+ph,tach=C.map(([c,i])=>[i,c.replace('(',' (').split(' ')]);let hang=1;
+ const net=t=>Math.max(...t.map(rong)),mot=dai?rong(C[0][0])+rong(C[1][0])<2*kc-5:C.every(([c])=>rong(c)<=kc-2),be=C.every(([c])=>rong(c)*.93<=kc-1),chia=tach.some(t=>t[1].length>1)&&tach.every(t=>net(t[1])<=kc+1);
  const dat=(i,w)=>Math.max(w/2,Math.min(W-w/2,X(i)));
  if(mot||be)g+=C.map(([c,i])=>`<text x="${n1(dat(i,rong(c)))}" y="${yn+15}" text-anchor="middle"${mot?'':' font-size="12.1"'}>${E(c)}</text>`).join('');
  else if(chia){hang=2;g+=tach.map(([i,t])=>t.map((x,j)=>`<text x="${n1(dat(i,net(t)))}" y="${yn+15+j*15}" text-anchor="middle">${E(x)}</text>`).join('')).join('')}
  else{hang=2;g+=C.map(([c,i],k)=>`${k%2?`<path d="M${X(i)} ${yn}v17" stroke="#999"/>`:''}<text x="${n1(dat(i,rong(c)))}" y="${yn+15+k%2*15}" text-anchor="middle">${E(c)}</text>`).join('')}
  if(S.length>2)g+='<defs><pattern id="hsn" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0h4v4H0z" fill="#fff"/><path d="M0 0v4" stroke="#555" stroke-width="2"/></pattern></defs>';
  const moc=(x,y,k)=>k?`<path d="M${x} ${n1(y-4.5)}l4.5 4.5-4.5 4.5-4.5-4.5z" fill="#888" stroke="#222"/>`:`<circle cx="${x}" cy="${y}" r="3.6" fill="#fff" stroke="#222" stroke-width="1.6"/>`;
- S.forEach((s,k)=>{if(ln){const q=s[1].map((v,i)=>[X(i),v==null?null:Y(v)]).filter(p=>p[1]!=null);g+=`<polyline points="${q.map(p=>p.join()).join(' ')}" fill="none" stroke="#222" stroke-width="2.4" ${k?'stroke-dasharray="5 3"':''}/>${q.map(([x,y])=>S.length>1||f.dot||q.length<4?moc(x,y,k):'').join('')}`}
+ S.forEach((s,k)=>{if(ln){const q=s[1].map((v,i)=>[X(i),v==null?null:Y(v)]).filter(p=>p[1]!=null);g+=`<polyline points="${q.map(p=>p.join()).join(' ')}" fill="none" stroke="#222" stroke-width="2.2" ${k?'stroke-dasharray="5 3"':''}/>${q.map(([x,y])=>S.length>1||f.dot||q.length<4?moc(x,y,k):'').join('')}`}
   else{const w=Math.min(26,st*.8/S.length);s[1].forEach((v,i)=>{const x=X(i)-w*S.length/2+w*k;g+=`<rect x="${n1(x)}" y="${Y(v)}" width="${n1(w-1.5)}" height="${n1(T0+ph-Y(v))}" fill="${k===2?'url(#hsn)':G[S.length>1?k*3:1]}" ${k===2?'stroke="#555"':''}/>${so?`<text x="${n1(x+w/2)}" y="${n1(Y(v)-4)}" text-anchor="middle">${v}${u}</text>`:''}`})}});
  const ten=S.length<2?'':ln?`<ul class="cg">${S.map((s,k)=>`<li><svg viewBox="0 0 26 12" aria-hidden="true"><path d="M0 6H26" stroke="#222" stroke-width="2.4" ${k?'stroke-dasharray="5 3"':''}/>${moc(13,6,k)}</svg><span>${E(s[0])}</span></li>`).join('')}</ul>`:`<ul class="cg">${S.map((s,k)=>`<li><i style="background:${k===2?HAT:G[k*3]}"></i><span>${E(s[0])}</span></li>`).join('')}</ul>`;
  return vua(T0+ph+4+hang*15,g,(f.title||'')+(so?': '+f.cats.map((c,i)=>c+' '+S.map(s=>s[1][i]+u).join('/')).join(', '):''))+ten}
