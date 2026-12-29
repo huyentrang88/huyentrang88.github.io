@@ -27,3 +27,6 @@ button.lk{border:0;background:none;color:var(--link);font-weight:800;min-height:
 .tbf .loc{margin:0}.tbf .row{margin-top:2px}.tbd{margin-top:12px}.tbd small{overflow-wrap:anywhere}
 @media(max-width:420px){.hsr .row{gap:8px;flex-wrap:nowrap}.hsr .row .b,.hsr .row a.b{padding-inline:9px;font-size:15px;white-space:nowrap}}
 .gioh1{margin-top:12px}
+/* tài liệu PDF của cô */
+.tlb{display:flex;width:100%;justify-content:center;gap:8px;margin:10px 0 0}.tlb svg{width:20px;height:20px;flex:none}
+#tkd>.tlp{margin:2px 0 0}.tld{display:grid;margin:14px 0 0}.tld>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 0;border-top:2px solid var(--line)}.tld>div>b{flex:1 1 110px}.tld>div>span{display:flex;flex-wrap:wrap;gap:8px}.tld .b{flex:none;padding-inline:14px;min-width:68px}#tkd>.bao{margin:4px 0 12px;font-size:14px;min-height:20px;overflow-wrap:anywhere}#tkd>.bao:empty{display:block}
