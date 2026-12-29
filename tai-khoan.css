@@ -30,3 +30,4 @@ button.lk{border:0;background:none;color:var(--link);font-weight:800;min-height:
 /* tài liệu PDF của cô */
 .tlb{display:flex;width:100%;justify-content:center;gap:8px;margin:10px 0 0}.tlb svg{width:20px;height:20px;flex:none}
 #tkd>.tlp{margin:2px 0 0}.tld{display:grid;margin:14px 0 0}.tld>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 0;border-top:2px solid var(--line)}.tld>div>b{flex:1 1 110px}.tld>div>span{display:flex;flex-wrap:wrap;gap:8px}.tld .b{flex:none;padding-inline:14px;min-width:68px}#tkd>.bao{margin:4px 0 12px;font-size:14px;min-height:20px;overflow-wrap:anywhere}#tkd>.bao:empty{display:block}
+.kpl{display:grid;margin:0 0 6px}.kpl label{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 0;border-top:2px solid var(--line);cursor:pointer}.kpl input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--gr)}.kpl small{display:block;font-size:14px;overflow-wrap:anywhere}#tkd p+p{margin-top:0}
