@@ -234,7 +234,7 @@ const stepDone=(L,s)=>G.n[s.id]||(s.lt?ltXong(L,s)||0:s.chu?chuXong(L,s):!s.end&
 let dodang=load('dodang',{});
 const doT=id=>{const d=dodang[id];return d&&d.qs?.length>d.i&&Date.now()-d.at<3*DAY?d:null};
 const giuDo=()=>{if(P?.kind!=='hoc'||P.end||!P.i)return;dodang[P.id]={...P,at:Date.now(),el:Date.now()-P.t0};for(const k of Object.keys(dodang).sort((a,b)=>dodang[b].at-dodang[a].at).slice(5))delete dodang[k];store('dodang',dodang)};
-const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${Math.min(20,words(L).length+soCau(L))} câu`;
+const cauKT=(L,s)=>s.r?`25 câu lấy từ ${s.r.length} ${L.b===TB?'buổi':'bài'} vừa học`:`${Math.min(20,words(L).length)} câu`;
 /* mỗi bài một màu: nền, bóng, biểu tượng trên nền sáng. Thanh bài màu gì thì mọi mục và trang học bên trong bài đó màu ấy (.mbai trong style.css, toMau gọi mỗi lần vẽ trang) */
 const COL=[['var(--nv)','var(--nvd)','var(--nvd)'],['#9a4fd8','#7838b0','#7838b0'],['#008468','#00614c','#00614c'],['#2f66ab','#1f4a82','#1f4a82'],['#ca3d8c','#9a2a69','#9a2a69'],['#c05500','#a04700','#a04700']];
 const mauL=L=>{const[c,d,t]=COL[Math.max(0,L.b.lessons.indexOf(L))%6];return`--c:${c};--d:${d};--tl:${t}`};
@@ -476,9 +476,8 @@ const uuT=x=>{const c=card(x.l,x.k);return!c?1:!c.iv||c.ef<2.5?3:!c.g&&plain(x.k
 const dangK=k=>{const r=goc(k),o=r===k?k+'하다':r;return CAPD.has(r)&&!/ /.test(k)?`<small>${r===k?'Thêm 하다 thành động từ, tính từ':'Danh từ'}: <b lang="ko">${o}</b></small>`:''};
 function chonTu(w,n){const a=shuf(w).map(x=>[uuT(x),x]).sort((p,q)=>q[0]-p[0]).map(p=>p[1]),m=Math.round(n*.7);return a.length<=n?a:[...a.slice(0,m),...shuf(a.slice(m)).slice(0,n-m)]}
 function hoiKT(w){let v=0;const T=['chon','ghep','ko','viet','nghe'];return w.map((x,i)=>{const c=card(x.l,x.k);let t=T[i%5];if(c&&!c.g&&plain(x.k))t='viet';if(t==='viet'&&v++>=w.length/2)t='ghep';return mk(t,x,all(LES[x.o].b))})}
-/* số câu xếp từ trong bài kiểm tra: tối đa 3, buổi không có câu ngữ pháp thì hỏi đủ 20 từ */
-function soCau(L){return L.b===TB?Math.min(3,SENT.filter(s=>s.b===L.n).length):0}
-function testQs(L){const n=soCau(L),Q=hoiKT(chonTu(motL(words(L).map(x=>item(L,x))),20-n));if(n)Q.push(...shuf(SENT.filter(s=>s.b===L.n)).slice(0,n).map(mkCau));return shuf(Q)}
+/* kiểm tra từ của bài, của buổi: chỉ hỏi từ, không trộn câu ngữ pháp (người dùng yêu cầu); câu ngữ pháp của buổi nằm ở phần Ngữ pháp (npQs) */
+function testQs(L){return shuf(hoiKT(chonTu(motL(words(L).map(x=>item(L,x))),20)))}
 function onQs(s){const n=Math.ceil(25/s.r.length),c=new Set();return shuf(hoiKT(s.r.flatMap(L=>{const w=words(L).map(x=>item(L,x)).filter(x=>!c.has(the(x))&&c.add(the(x))),h=w.filter(x=>card(x.l,x.k));return chonTu(h.length<n?w:h,n)}).slice(0,25)))}
 /* ngữ pháp: câu ví dụ khuyết mẫu, chọn mẫu đúng theo nghĩa câu; mẫu gần nghĩa (chung chữ trong z) không làm phương án nhiễu */
 const loaiNP=(g,e)=>g.p==='l'?'l':(/^N|^-에 |^-처럼/.test(e[3]||g.l)?'n':'v')+(/_[.?!]*$/.test(e[2])?'c':'');
